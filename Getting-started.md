@@ -97,11 +97,11 @@ Defines APIs used to pull data and related records for an address.
           // address feature. use attributes from this feature to form data queries. 
           // in this case, a param of `?parcel_number=<opa_account_num>` will be
           // appended to the url.
-          parcel_number: feature => feature.properties.opa_account_num
+          parcel_number: function (feature) { return feature.properties.opa_account_num; }
         },
         // a callback that unpacks the desired record(s) from the api. this
         // data will be kept in state and made available in the topic panel.
-        success(data) {
+        success: function (data) {
           return data[0];
         }
       }
@@ -153,15 +153,13 @@ The basic pattern for components is:
       }
     }
 
-Each component contains named placeholders, called *slots*, that tell Mapboard how to source the actual data to be rendered. In the example above, there's just one slot with a static block of text. Slots can also be mapped to a function that receives the app state, which in turn provides access to API responses (see `dataSources` section above). For example, if we wanted to have a badge showing the property assessment account number:
+Each component contains named placeholders, called *slots*, that tell Mapboard how to source the actual data to be rendered. In the example above, there's just one slot with a static block of text. Slots can also be mapped to a function that receives the app state, which in turn provides access to API responses (see `dataSources` section above). For example, to show a badge with the property assessment account:
 
     {
       type: 'badge',
       slots: {
-        value(state) {
+        value: function (state) {
           return state.topicData.opa.account_num;
         }
       }
     }
-
-Since slot functions are regular JavaScript functions, you can also add any logic necessary to compute the value you want to show to the end user.
