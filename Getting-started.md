@@ -26,7 +26,7 @@ To get started, you'll need to add the following tags to your HTML file.
     <script src="//cdnjs.cloudflare.com/ajax/libs/foundation/6.1.2/foundation.min.js"></script>
     <script src="//cityofphiladelphia.github.io/patterns/dist/1.4.1/js/patterns.min.js"></script>
 
-    <!-- JS: Mapboard -->
+    <!-- JS: Mapboard dependencies -->
     <script src="//cdnjs.cloudflare.com/ajax/libs/vue/2.2.1/vue.js"></script>
     <script src="//unpkg.com/vue-resource@1.3.1/dist/vue-resource.min.js"></script>
     <script src="//cdnjs.cloudflare.com/ajax/libs/leaflet/1.0.3/leaflet.js"></script>
@@ -40,8 +40,8 @@ To get started, you'll need to add the following tags to your HTML file.
     <script type="text/javascript" src="https://streetsmart.cyclomedia.com/api/v16.1/Aperture.js"></script>
     <!-- <script type="text/javascript" src="https://streetsmart.cyclomedia.com/api/v16.1/StreetSmartApi.js"></script> -->
 
-    <!-- JS: Local -->
-    <script src="../../dist/build.js"></script>
+    <!-- JS: Mapboard core -->
+    <script src="//mapboard-develop.s3-website-us-east-1.amazonaws.com/dist/build.js"></script>
 
 ### Mapboard container
 
