@@ -65,4 +65,22 @@ You can add that to your existing JavaScript, or create a new file (e.g. `mapboa
 
 ## Configuration
 
-Mapboard provides a rich library of options and pre-built components for displaying your data.
+Mapboard provides a library of options and pre-built components for displaying your data.
+
+### Basic options
+
+#### `baseConfig`
+
+Allows you to specify the URL of a "base" config file with common settings for your organization. Any settings you provide will override these. This removes the need to define basemaps, data sources, and other frequently-needed options in every application.
+
+    baseConfig: 'https://gist.githubusercontent.com/githubuser/09b4f35396f97499c4297e2fecaed8e7/raw/3c068090d544f3b6e0e31a94acea652a30621c7e/config.js',
+
+#### `rootStyle`
+
+This can be used to pass in CSS styles to be applied to the Mapboard container.
+
+    rootStyle: {
+      // give the container a height of 600 pixels
+      height: '600px'
+    }
+
