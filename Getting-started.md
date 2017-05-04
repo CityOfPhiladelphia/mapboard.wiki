@@ -1,0 +1,68 @@
+# Getting started
+
+This tutorial will walk you through the basic steps of adding a Mapboard component to an existing application.
+
+## What is Mapboard?
+
+Mapboard is a drop-in JavaScript component for visualizing and exploring data about addresses. It has two side-by-side elements: the *map panel* and *topic panel*. The map panel is an interactive map for 1) navigating to an address and 2) displaying features of interest such as the bounds of the property, nearby facilities, etc. The topic panel is used to display sections of data grouped by subject matter into "topics". A topic could be property ownership, building permits, nearby schools, or recent crime in the area.
+
+## Setup
+
+To get started, you'll need to add the following tags to your HTML file.
+
+> Full working examples can be found in the `/examples` folder in the code base. The following snippets are provided for convenience but may change over time.
+
+### CSS
+
+    <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="//cityofphiladelphia.github.io/patterns/dist/1.4.1/css/patterns.css">
+    <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/leaflet/1.0.3/leaflet.css">
+    <link rel="stylesheet" href="//unpkg.com/Leaflet.vector-markers@0.0.6/dist/leaflet-vector-markers.css">
+
+### JavaScript
+
+> These are best added to the bottom of the HTML file, just before the closing `</body>` tag.
+
+    <!-- JS: Philadelphia Patterns Library -->
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/2.2.0/jquery.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/foundation/6.1.2/foundation.min.js"></script>
+    <script src="//cityofphiladelphia.github.io/patterns/dist/1.4.1/js/patterns.min.js"></script>
+
+    <!-- JS: Mapboard -->
+    <script src="//cdnjs.cloudflare.com/ajax/libs/vue/2.2.1/vue.js"></script>
+    <script src="//unpkg.com/vue-resource@1.3.1/dist/vue-resource.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/leaflet/1.0.3/leaflet.js"></script>
+    <script src="//unpkg.com/esri-leaflet@2.0.7"></script>
+    <script src="//unpkg.com/Leaflet.vector-markers@0.0.6"></script>
+
+    <!-- JS: Cyclomedia [optional, only if using Cyclomedia integration] -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/react/15.3.0/react.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/react/15.3.0/react-dom.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ol3/3.17.1/ol.js"></script>
+    <script type="text/javascript" src="https://streetsmart.cyclomedia.com/api/v16.1/Aperture.js"></script>
+    <!-- <script type="text/javascript" src="https://streetsmart.cyclomedia.com/api/v16.1/StreetSmartApi.js"></script> -->
+
+    <!-- JS: Local -->
+    <script src="../../dist/build.js"></script>
+
+### Mapboard container
+
+Before we start configuring a Mapboard, we'll need an empty DOM element for it to mount to. Add a tag like this wherever you'd like your Mapboard to appear:
+
+    <div id="mapboard"></div>
+
+> You can use a different `id` and specify it in the config. See below for details.
+
+## Initialization
+
+Now that we've added the Mapboard JavaScript library to our HTML, we have access to the `Mapboard` global variable which allows us to create and configure the Mapboard itself. The basic pattern is:
+
+    Mapboard.default({
+      // config options will go here
+    });
+
+You can add that to your existing JavaScript, or create a new file (e.g. `mapboard.js`) and reference it in your HTML. Note that Mapboard won't initialize without some required options, so if you run that code you might get a few errors at this point. See below for available options.
+
+## Configuration
+
+Mapboard provides a rich library of options and pre-built components for displaying your data.
