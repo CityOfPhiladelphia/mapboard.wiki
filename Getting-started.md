@@ -1,5 +1,3 @@
-# Getting started
-
 This tutorial will walk you through the basic steps of adding a Mapboard component to an existing application.
 
 ## What is Mapboard?
@@ -86,7 +84,7 @@ Used to pass in CSS styles for the Mapboard container.
 
 #### `dataSources`
 
-Defines APIs used to pull data about an address.
+Defines APIs used to pull data and related records for an address.
 
     dataSources: {
       // each source has a unique key, e.g. `opa`
@@ -108,3 +106,25 @@ Defines APIs used to pull data about an address.
         }
       }
     }
+
+#### `topics`
+
+Defines topics to be rendered in the topic panel. This takes an array of objects.
+
+    topics: [
+      {
+        // a unique key for the topic
+        key: 'property-assessments',
+        // the icon displayed in the topic header. this can be any Font Awesome
+        // class, minus the `fa-` prefix. see http://fontawesome.io/
+        icon: 'map-marker',
+        // the full name of the topic
+        label: 'Property Assessments',
+        // keys for all of the data sources required for this topic (see 
+        `dataSources` option above).
+        dataSources: ['opa'],
+        // a list of components to display. see below for details.
+        components: []
+      }
+    ]
+
