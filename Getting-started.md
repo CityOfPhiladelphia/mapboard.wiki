@@ -123,6 +123,14 @@ Defines topics to be rendered in the topic panel. This takes an array of objects
         // keys for all of the data sources required for this topic (see 
         `dataSources` option above).
         dataSources: ['opa'],
+        // the key for the basemap to show with this topic. basemaps are
+        // usually defined in the base config file.
+        basemap: 'pwd',
+        // the type of map feature used to show the location of the address
+        // e.g. address-marker, pwd-parcel, dor-parcel
+        identifyFeature: 'address-marker',
+        // the parcel (aka property boundary) layer to use with this topic
+        parcels: 'pwd',
         // a list of components to display. see below for details.
         components: []
       }
@@ -155,3 +163,5 @@ Each component contains named placeholders, called *slots*, that tell Mapboard h
         }
       }
     }
+
+Since slot functions are regular JavaScript functions, you can also add any logic necessary to compute the value you want to show to the end user.
