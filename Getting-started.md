@@ -8,7 +8,7 @@ Mapboard is a drop-in JavaScript component for visualizing and exploring data ab
 
 To get started, you'll need to add the following tags to your HTML file.
 
-> Full working examples can be found in the `/examples` folder in the code base. The following snippets are provided for convenience but may change over time.
+> Full working examples can be found in the `/examples` folder in the code base. The following snippets are provided for convenience but may not be as up-to-date as the code.
 
 ### CSS
 
