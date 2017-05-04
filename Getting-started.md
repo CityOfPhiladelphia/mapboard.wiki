@@ -77,10 +77,33 @@ Allows you to specify the URL of a "base" config file with common settings for y
 
 #### `rootStyle`
 
-This can be used to pass in CSS styles to be applied to the Mapboard container.
+Used to pass in CSS styles for the Mapboard container.
 
     rootStyle: {
-      // give the container a height of 600 pixels
+      // give the mapboard a height of 600 pixels
       height: '600px'
     }
 
+#### `dataSources`
+
+Defines APIs used to pull data about an address.
+
+    dataSources: {
+      // each source has a unique key, e.g. `opa`
+      opa: {
+        // the base url of the api
+        url: 'https://data.phila.gov/resource/w7rb-qrn8.json',
+        // query string parameters to be added to the url
+        params: {
+          // each param is mapped to a function that gets passed the current 
+          // address feature. use attributes from this feature to form data queries. 
+          // in this case, a param of `?parcel_number=<opa_account_num>` will be
+          // appended to the url.
+          parcel_number: feature => feature.properties.opa_account_num
+        },
+        // a callback that unpacks the desired record(s) from the api
+        success(data) {
+          return data[0];
+        }
+      }
+    },
