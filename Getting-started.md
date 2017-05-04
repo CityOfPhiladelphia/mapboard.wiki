@@ -71,7 +71,7 @@ Mapboard provides a library of options and pre-built components for displaying y
 
 #### `baseConfig`
 
-Allows you to specify the URL of a "base" config file with common settings for your organization. Any settings you provide will override these. This removes the need to define basemaps, data sources, and other frequently-needed options in every application.
+Allows you to specify the URL of a "base" config file with common settings for your organization. Any settings you provide will override these. This removes the need to define basemaps, data sources, and other frequently-used options in every application.
 
     baseConfig: 'https://gist.githubusercontent.com/githubuser/09b4f35396f97499c4297e2fecaed8e7/raw/3c068090d544f3b6e0e31a94acea652a30621c7e/config.js',
 
@@ -101,9 +101,10 @@ Defines APIs used to pull data about an address.
           // appended to the url.
           parcel_number: feature => feature.properties.opa_account_num
         },
-        // a callback that unpacks the desired record(s) from the api
+        // a callback that unpacks the desired record(s) from the api. this
+        // data will be kept in state and made available in the topic panel.
         success(data) {
           return data[0];
         }
       }
-    },
+    }
