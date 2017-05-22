@@ -163,3 +163,9 @@ Each component contains named placeholders, called *slots*, that tell Mapboard h
         }
       }
     }
+
+#### `defaultAddress`
+
+Specifies which address to open Mapboard to after initialization.
+
+    defaultAddress: '1234 MARKET ST'
