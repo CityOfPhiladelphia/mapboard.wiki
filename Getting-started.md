@@ -41,7 +41,7 @@ To get started, you'll need to add the following tags to your HTML file.
     <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/react/15.3.0/react-dom.min.js"></script>
     <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/ol3/3.17.1/ol.js"></script>
     <script type="text/javascript" src="//streetsmart.cyclomedia.com/api/v16.1/Aperture.js"></script>
-    <!-- <script type="text/javascript" src="//streetsmart.cyclomedia.com/api/v16.1/StreetSmartApi.js"></script> -->
+    <script type="text/javascript" src="//streetsmart.cyclomedia.com/api/v16.1/StreetSmartApi.js"></script>
 
     <!-- JS: Mapboard core -->
     <script src="//unpkg.com/@cityofphiladelphia/mapboard@0.0.8/dist/build.js"></script>
