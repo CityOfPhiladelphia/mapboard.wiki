@@ -27,21 +27,24 @@ To get started, you'll need to add the following tags to your HTML file.
     <script src="//cityofphiladelphia.github.io/patterns/dist/1.4.1/js/patterns.min.js"></script>
 
     <!-- JS: Mapboard dependencies -->
-    <script src="//cdnjs.cloudflare.com/ajax/libs/vue/2.2.1/vue.js"></script>
+    <script src="//unpkg.com/vue@2.3.3"></script>
+    <script src="//unpkg.com/vue-router@2.5.3"></script>
     <script src="//unpkg.com/vue-resource@1.3.1/dist/vue-resource.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/moment.js/2.18.1/moment.min.js"></script>
     <script src="//cdnjs.cloudflare.com/ajax/libs/leaflet/1.0.3/leaflet.js"></script>
     <script src="//unpkg.com/esri-leaflet@2.0.7"></script>
+    <script src="//unpkg.com/leaflet-easybutton@2.0.0/src/easy-button.js"></script>
     <script src="//unpkg.com/Leaflet.vector-markers@0.0.6"></script>
 
     <!-- JS: Cyclomedia [optional, only if using Cyclomedia integration] -->
-    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/react/15.3.0/react.min.js"></script>
-    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/react/15.3.0/react-dom.min.js"></script>
-    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ol3/3.17.1/ol.js"></script>
-    <script type="text/javascript" src="https://streetsmart.cyclomedia.com/api/v16.1/Aperture.js"></script>
-    <!-- <script type="text/javascript" src="https://streetsmart.cyclomedia.com/api/v16.1/StreetSmartApi.js"></script> -->
+    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/react/15.3.0/react.min.js"></script>
+    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/react/15.3.0/react-dom.min.js"></script>
+    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/ol3/3.17.1/ol.js"></script>
+    <script type="text/javascript" src="//streetsmart.cyclomedia.com/api/v16.1/Aperture.js"></script>
+    <!-- <script type="text/javascript" src="//streetsmart.cyclomedia.com/api/v16.1/StreetSmartApi.js"></script> -->
 
     <!-- JS: Mapboard core -->
-    <script src="//mapboard-develop.s3-website-us-east-1.amazonaws.com/dist/build.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/mapboard@0.0.8/dist/build.js"></script>
 
 ### Mapboard container
 
