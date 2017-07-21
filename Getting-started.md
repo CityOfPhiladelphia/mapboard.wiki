@@ -44,7 +44,7 @@ To get started, you'll need to add the following tags to your HTML file.
     <script type="text/javascript" src="//streetsmart.cyclomedia.com/api/v16.1/StreetSmartApi.js"></script>
 
     <!-- JS: Mapboard core -->
-    <script src="//unpkg.com/@cityofphiladelphia/mapboard@0.0.8/dist/build.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/mapboard@0.1.1/dist/build.js"></script>
 
 ### Mapboard container
 
