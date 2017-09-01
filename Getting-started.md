@@ -40,15 +40,18 @@ To get started, you'll need to add the following tags to your HTML file.
     <script src="//unpkg.com/leaflet-rotatedmarker@0.2.0"></script>
     <script src="//unpkg.com/leaflet-measure@2.1.7/dist/leaflet-measure.min.js"></script>
 
-    <!-- JS: Cyclomedia -->
+    <!-- JS: Cyclomedia (optional) -->
     <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/react/15.3.0/react.min.js"></script>
     <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/react/15.3.0/react-dom.min.js"></script>
     <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/ol3/3.17.1/ol.js"></script>
     <script type="text/javascript" src="//streetsmart.cyclomedia.com/api/v16.1/Aperture.js"></script>
     <script type="text/javascript" src="//streetsmart.cyclomedia.com/api/v16.1/StreetSmartApi.js"></script>
 
+    <!-- JS: Pictometry (optional) -->
+    <script src="//unpkg.com/blueimp-md5@2.10.0/js/md5.min.js"></script>
+
     <!-- JS: Mapboard core -->
-    <script src="//unpkg.com/@cityofphiladelphia/mapboard@1.0.0/dist/build.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/mapboard@1.0.1/dist/build.js"></script>
 
 ### Mapboard container
 
