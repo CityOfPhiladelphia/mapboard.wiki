@@ -65,7 +65,6 @@ Example:
         {
           type: 'vertical-table',
           slots: {
-            // title: 'Account',
             fields: [
               {
                 label: 'OPA Account #',
@@ -128,8 +127,6 @@ Example:
               name: 'Property Search',
               href: function(state) {
                 var id = state.geocode.data.properties.opa_account_num;
-                // var addressEncoded = encodeURIComponent(address);
-                // return `//property.phila.gov/?p=${id}`;
                 return '//property.phila.gov/?p=' + id;
               }
             }
