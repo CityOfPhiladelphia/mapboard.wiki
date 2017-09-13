@@ -28,6 +28,7 @@ Example:
 ![](https://s3.amazonaws.com/mapboard-images/TopicPanel/Callout.JPG)
 
 Example:
+
         {
           type: 'callout',
           slots: {
@@ -38,4 +39,20 @@ Example:
 ***
 ### List
 ![](https://s3.amazonaws.com/mapboard-images/TopicPanel/List.JPG)
+
+Example:
+
+        {
+          type: 'list',
+          slots: {
+            // text: 'test text in list',
+            relatedAddresses: function(state) {
+              if (state.geocode.related.length > 0) {
+                return state.geocode.related;
+              } else {
+                return false;
+              }
+            }
+          }
+        }
 
