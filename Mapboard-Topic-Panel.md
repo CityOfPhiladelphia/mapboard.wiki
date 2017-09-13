@@ -45,7 +45,6 @@ Example:
         {
           type: 'list',
           slots: {
-            // text: 'test text in list',
             relatedAddresses: function(state) {
               if (state.geocode.related.length > 0) {
                 return state.geocode.related;
