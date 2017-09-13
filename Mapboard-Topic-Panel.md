@@ -5,7 +5,8 @@
 ![](https://s3.amazonaws.com/mapboard-images/TopicPanel/Badge.JPG)
 
 Example:
-    `{
+
+    {
       type: 'badge',
       options: {
         titleBackground: '#58c04d'
@@ -20,7 +21,7 @@ Example:
           return ZONING_CODE_MAP[code];
         },
       }
-    }`
+    }
 
 ***
 ### Callout
