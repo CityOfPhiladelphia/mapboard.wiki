@@ -5,6 +5,17 @@
 
 ### [Base Configuration](https://github.com/CityOfPhiladelphia/mapboard/wiki/Base-Configuration)
 
+* [Geocoder](https://github.com/CityOfPhiladelphia/mapboard/wiki/Geocoder)
+* [Basemaps](https://github.com/CityOfPhiladelphia/mapboard/wiki/Basemaps)
+* [Imagery Types](https://github.com/CityOfPhiladelphia/mapboard/wiki/Imagery-Types)
+* Tiled Layers
+* Dynamic Map Layers
+* Feature Layers
+* Tools
+* Cyclomedia
+* Pictometry
+
+
 ### [Topic Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Topic-Panel)
 
 Components:
