@@ -3,6 +3,8 @@
 
 ### [Getting Started](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started)
 
+### [Base Configuration](https://github.com/CityOfPhiladelphia/mapboard/wiki/Base-Configuration)
+
 ### [Topic Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Topic-Panel)
 
 Components:
