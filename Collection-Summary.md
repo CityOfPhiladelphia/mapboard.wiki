@@ -1,5 +1,7 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 
+### Collection Summary
+
 ![](https://s3.amazonaws.com/mapboard-images/TopicPanel/CollectionSummary.JPG)
 
 Example:
