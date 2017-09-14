@@ -21,8 +21,6 @@ Example:
          ... ] // end parcel tab content comps
           }, // end parcel tab options
           slots: {
-            // REVIEW should this go in options? maybe not, since it should be
-            // reactive.
             items: function(state) {
               return state.dorParcels.data;
             }
