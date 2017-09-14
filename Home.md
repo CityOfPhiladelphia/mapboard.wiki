@@ -1,9 +1,10 @@
-Welcome to the mapboard wiki!
+### Welcome to the mapboard wiki!
 
 
-[Getting Started](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started)
+### [Getting Started](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started)
 
-[Topic Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Topic-Panel)
+### [Topic Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Topic-Panel)
+
 Components:
 
 * [Badge](https://github.com/CityOfPhiladelphia/mapboard/wiki/Badge)
@@ -14,4 +15,4 @@ Components:
 
 
 
-[Map Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
+### [Map Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
