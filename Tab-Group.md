@@ -12,7 +12,7 @@ Example:
             getTitle: function(item) {
               return item.properties.MAPREG;
             },
-            // components for the content pane. this essentially a topic body.
+            // components for the content pane.
             components: [
               {
                 type: 'vertical-table',
