@@ -12,6 +12,7 @@ Components:
 * [List](https://github.com/CityOfPhiladelphia/mapboard/wiki/List)
 * [Vertical Table](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vertical-Table)
 * [Horizontal Table](https://github.com/CityOfPhiladelphia/mapboard/wiki/Horizontal-Table)
+* [Collection Summary](https://github.com/CityOfPhiladelphia/mapboard/wiki/Collection-Summary)
 
 
 
