@@ -53,7 +53,7 @@ To get started, you'll need to add the following tags to your HTML file.
     <script src="//unpkg.com/blueimp-md5@2.10.0/js/md5.min.js"></script>
 
     <!-- JS: Mapboard core -->
-    <script src="//unpkg.com/@cityofphiladelphia/mapboard@1.0.16/dist/build.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/mapboard@1.0.17/dist/build.js"></script>
 
 ### Mapboard container
 
