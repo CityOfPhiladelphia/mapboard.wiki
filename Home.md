@@ -6,11 +6,13 @@ Mapboard is a drop-in JavaScript component for visualizing and exploring data ab
 
 ## Tutorials
 
-The following 2 tutorials will walk you through the basic steps of adding a Mapboard component to existing applications:
+The following tutorials will walk you through the basic steps of adding a Mapboard component to existing applications:
 
 ### [Getting started with a non-bundled project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started-with-a-non-bundled-project)
 
 ### [Getting started with a bundled project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started-with-a-bundled-project)
+
+### [How to fill out main.js](https://github.com/CityOfPhiladelphia/mapboard/wiki/How-to-fill-out-mainjs)
 
 
 ## Guide
