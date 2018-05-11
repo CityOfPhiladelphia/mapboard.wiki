@@ -3,6 +3,8 @@
 
 ### [Getting started with a non-bundled project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started-with-a-non-bundled-project)
 
+### [Getting started with a bundled project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started-with-a-bundled-project)
+
 ### [Base Configuration](https://github.com/CityOfPhiladelphia/mapboard/wiki/Base-Configuration)
 
 * [Geocoder](https://github.com/CityOfPhiladelphia/mapboard/wiki/Geocoder)
