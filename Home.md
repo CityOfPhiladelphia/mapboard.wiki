@@ -1,7 +1,7 @@
 ### Welcome to the mapboard wiki!
 
 
-### [Getting Started](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started)
+### [Getting started with a non-bundled project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started)
 
 ### [Base Configuration](https://github.com/CityOfPhiladelphia/mapboard/wiki/Base-Configuration)
 
