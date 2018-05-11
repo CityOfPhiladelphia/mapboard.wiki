@@ -22,11 +22,11 @@ yarn add babel-core babel-loader babel-preset-env cross-env css-loader file-load
 
 Create the file webpack.config.js.  Paste in this content:
 
-const path = require('path');
-const webpack = require('webpack');
+    const path = require('path');
+    const webpack = require('webpack');
 
-const env = process.env.NODE_ENV;
-const isDevelopment = env === 'development';
+    const env = process.env.NODE_ENV;
+    const isDevelopment = env === 'development';
 
 module.exports = {
   entry: {
