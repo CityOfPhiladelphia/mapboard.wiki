@@ -12,7 +12,7 @@ The following tutorials will walk you through the basic steps of adding a Mapboa
 
 ### [Getting started with a bundled project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started-with-a-bundled-project)
 
-### [How to fill out main.js](https://github.com/CityOfPhiladelphia/mapboard/wiki/How-to-fill-out-mainjs)
+### [How to fill out main.js](https://github.com/CityOfPhiladelphia/mapboard/wiki/How-to-fill-out-main.js)
 
 
 ## Guide
