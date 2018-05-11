@@ -1,7 +1,5 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 
-This tutorial will walk you through the basic steps of adding a Mapboard component to an existing application.
-
 ## Setup
 
 To get started, you'll need to add the following tags to your HTML file.
