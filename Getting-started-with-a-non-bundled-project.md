@@ -4,7 +4,7 @@
 
 To get started, you'll need to add the following tags to your HTML file.
 
-> Full working examples can be found in the `/examples` folder in the code base. The following snippets are provided for convenience but may not be as up-to-date as the code.
+> A full working example can be found in the `/example` folder in the code base. The following snippets are provided for convenience but may not be as up-to-date as the code.
 
 ### CSS
 
