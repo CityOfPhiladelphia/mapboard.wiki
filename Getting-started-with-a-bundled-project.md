@@ -1,8 +1,98 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 
+## Software Installations Needed
+
+Node for using the command line for downloading modules and hosting a development endpoint - https://nodejs.org/en/
+Yarn for downloading modules and running webpack - https://yarnpkg.com/en/
+
+## Yarn
+
+To get started you'll need to create a folder for an app project, and in a command console, from that folder, run:
+yarn init
+
+This will create a package.json file within the project folder.
+
+You will then need to install packages with yarn which are dependencies and development dependencies for the project:
+
+yarn add @cityofphiladelphia/mapboard account moment
+
+yarn add babel-core babel-loader babel-preset-env cross-env css-loader file-loader style-loader webpack webpack-cli webpack-dev-server --dev
+
+## Webpack
+
+Create the file webpack.config.js.  Paste in this content:
+
+const path = require('path');
+const webpack = require('webpack');
+
+const env = process.env.NODE_ENV;
+const isDevelopment = env === 'development';
+
+module.exports = {
+  entry: {
+    app: './src/main.js',
+  },
+  resolve: {
+    mainFields: ['module', 'main', 'browser'],
+  },
+  devtool: isDevelopment ? 'inline-source-map' : 'source-map',
+  devServer: {
+    contentBase: './public',
+    host: process.env.WEBPACK_DEV_HOST,
+    port: process.env.WEBPACK_DEV_PORT
+  },
+  output: {
+    path: path.resolve(__dirname, 'public'),
+    filename: '[name].js',
+    publicPath: '/',
+  },
+  module: {
+    rules: [
+      {
+        test: /\.js$/,
+        use: 'babel-loader',
+      },
+      {
+        test: /\.css$/,
+        use: ['style-loader', 'css-loader'],
+      },
+      {
+        test: /\.(png|jpg|gif|svg)$/,
+        loader: 'file-loader',
+        options: {
+          name: 'images/[name].[ext]?[hash]',
+        },
+      },
+    ],
+  },
+  plugins: [
+    new webpack.ContextReplacementPlugin(/moment[\/\\]locale$/, /en/),
+  ],
+  mode: env,
+  optimization: {
+    splitChunks: {
+      cacheGroups: {
+        vendor: {
+          test: /node_modules/,
+          chunks: 'initial',
+          name: 'vendor',
+          enforce: true,
+          priority: 5,
+        },
+        mapboard: {
+          test: /mapboard/,
+          chunks: 'initial',
+          name: 'mapboard',
+          priority: 10,
+        },
+      },
+    },
+  },
+};
+
 ## Setup
 
-To get started, you'll need to add the following tags to your HTML file.
+you'll need to add the following tags to your HTML file.
 
 > A full working example can be found in the `/example` folder in the code base. The following snippets are provided for convenience but may not be as up-to-date as the code.
 
@@ -48,10 +138,10 @@ Before we start configuring a Mapboard, we'll need an empty DOM element for it t
 
 ## Initialization
 
-Now that we've added the Mapboard JavaScript library to our HTML, we have access to the `Mapboard` global variable which allows us to create and configure the Mapboard itself. The basic pattern is:
+Now that we've imported the Mapboard JavaScript library into our main.js, we have access to the `Mapboard` global variable which allows us to create and configure the Mapboard itself. The basic pattern is:
 
-    Mapboard.default({
+    mapboard({
       // config options will go here
     });
 
-You can add that to your existing JavaScript, or create a new file (e.g. `mapboard.js`) and reference it in your HTML. Note that Mapboard won't initialize without some required options, so if you run that code you might get a few errors at this point.
+Note that Mapboard won't initialize without some required options, so if you run that code you might get a few errors at this point.
