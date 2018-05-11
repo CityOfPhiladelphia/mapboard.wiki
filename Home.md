@@ -1,14 +1,19 @@
-### Welcome to the mapboard wiki!
+## Welcome to the mapboard wiki!
 
 ## What is Mapboard?
 
 Mapboard is a drop-in JavaScript component for visualizing and exploring data about addresses. It has two side-by-side elements: the *map panel* and *topic panel*. The map panel is an interactive map for 1) navigating to an address and 2) displaying features of interest such as the bounds of the property, nearby facilities, etc. The topic panel is used to display sections of data grouped by subject matter into "topics". A topic could be property ownership, building permits, nearby schools, or recent crime in the area.
+
+## Tutorials
 
 The following 2 tutorials will walk you through the basic steps of adding a Mapboard component to existing applications:
 
 ### [Getting started with a non-bundled project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started-with-a-non-bundled-project)
 
 ### [Getting started with a bundled project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started-with-a-bundled-project)
+
+
+## Guide
 
 ### [Base Configuration](https://github.com/CityOfPhiladelphia/mapboard/wiki/Base-Configuration)
 
