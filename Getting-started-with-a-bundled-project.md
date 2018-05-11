@@ -3,6 +3,7 @@
 ## Software Installations Needed
 
 Node for using the command line for downloading modules and hosting a development endpoint - https://nodejs.org/en/
+
 Yarn for downloading modules and running webpack - https://yarnpkg.com/en/
 
 ## Yarn
