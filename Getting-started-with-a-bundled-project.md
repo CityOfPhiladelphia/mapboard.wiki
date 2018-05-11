@@ -130,7 +130,7 @@ Create the file webpack.config.js.  Paste in this content:
       },
     };
 
-## Setup
+## index.html
 
 you'll need to add the following tags to your HTML file.
 
