@@ -9,7 +9,7 @@ Yarn for downloading modules and running webpack - https://yarnpkg.com/en/
 ## Yarn
 
 To get started you'll need to create a folder for an app project, and in a command console, from that folder, run:
-yarn init
+    yarn init
 
 This will create a package.json file within the project folder.
 
