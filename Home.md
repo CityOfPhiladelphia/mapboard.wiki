@@ -1,4 +1,4 @@
-# Welcome to the mapboard wiki!
+# Welcome to the Mapboard wiki!
 
 ## What is Mapboard?
 
