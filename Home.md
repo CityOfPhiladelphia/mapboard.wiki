@@ -19,7 +19,7 @@ The following tutorials will walk you through the basic steps of adding a Mapboa
 
 ### [Base Configuration](https://github.com/CityOfPhiladelphia/mapboard/wiki/Base-Configuration)
 
-* [Geocoder](https://github.com/CityOfPhiladelphia/mapboard/wiki/Geocoder)
+* [Geocoder](Geocoder)
 * [Basemaps](https://github.com/CityOfPhiladelphia/mapboard/wiki/Basemaps)
 * [Imagery Types](https://github.com/CityOfPhiladelphia/mapboard/wiki/Imagery-Types)
 * [TiledLayers](https://github.com/CityOfPhiladelphia/mapboard/wiki/Tiled-Layers)
