@@ -1,7 +1,7 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 
 ### Vertical Table
-![](https://s3.amazonaws.com/mapboard-images/TopicPanel/verticalTable.JPG)
+![](https://s3.amazonaws.com/mapboard-images/TopicPanel/verticalTable_2.JPG)
 
 Example:
 
