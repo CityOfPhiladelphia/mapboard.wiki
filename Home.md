@@ -39,7 +39,7 @@ Components:
 * [Callout](https://github.com/CityOfPhiladelphia/mapboard/wiki/Callout)
 * [List](https://github.com/CityOfPhiladelphia/mapboard/wiki/List)
 * [Horizontal Table](https://github.com/CityOfPhiladelphia/mapboard/wiki/Horizontal-Table)
-* [Horizontal Table Row]
+* [Horizontal Table Row] (https://github.com/CityOfPhiladelphia/mapboard/wiki/Horizontal-Table-Row)
 * [Horizontal Table Group]
 * [Vertical Table](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vertical-Table)
 * [Table Group](https://github.com/CityOfPhiladelphia/mapboard/wiki/Table-Group)
