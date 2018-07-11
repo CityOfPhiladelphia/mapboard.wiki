@@ -40,11 +40,9 @@ Example:
         tables: [
           {
             type: 'horizontal-table',
-            options: {
+            options: {...
 
-...
-
-...   }, // end options
+      ...   }, // end options
       slots: {
         // REVIEW should this go in options? maybe not, since it should be
         // reactive.
