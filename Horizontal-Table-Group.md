@@ -4,8 +4,9 @@
 
 ![](https://s3.amazonaws.com/mapboard-images/TopicPanel/horizontalTableGroup.JPG)
 
+Example:
 
-{
+    {
       type: 'horizontal-table-group',
       options: {
         filters: [
