@@ -38,8 +38,10 @@ Components:
 * [Badge-Custom](https://github.com/CityOfPhiladelphia/mapboard/wiki/Badge-Custom)
 * [Callout](https://github.com/CityOfPhiladelphia/mapboard/wiki/Callout)
 * [List](https://github.com/CityOfPhiladelphia/mapboard/wiki/List)
-* [Vertical Table](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vertical-Table)
 * [Horizontal Table](https://github.com/CityOfPhiladelphia/mapboard/wiki/Horizontal-Table)
+* [Horizontal Table Row]
+* [Horizontal Table Group]
+* [Vertical Table](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vertical-Table)
 * [Table Group](https://github.com/CityOfPhiladelphia/mapboard/wiki/Table-Group)
 * [Tab Group](https://github.com/CityOfPhiladelphia/mapboard/wiki/Tab-Group)
 * [Collection Summary](https://github.com/CityOfPhiladelphia/mapboard/wiki/Collection-Summary)
