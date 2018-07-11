@@ -8,6 +8,9 @@ Example:
         {
           type: 'callout',
           slots: {
-            text: 'The information shown includes records marked private by the public, as well as a "Description" field which can not be shared with the public for any record.'
+            text: '\
+              Property assessment and sale information for this address. Source: Office of Property Assessments (OPA). OPA 
+              was formerly a part of the Bureau of Revision of Taxes (BRT) and some City records may still use that name.\
+             '
           }
         }
