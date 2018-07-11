@@ -35,7 +35,7 @@ The following tutorials will walk you through the basic steps of adding a Mapboa
 Components:
 
 * [Badge](https://github.com/CityOfPhiladelphia/mapboard/wiki/Badge)
-* [Badge](https://github.com/CityOfPhiladelphia/mapboard/wiki/Badge-Custom)
+* [Badge-Custom](https://github.com/CityOfPhiladelphia/mapboard/wiki/Badge-Custom)
 * [Callout](https://github.com/CityOfPhiladelphia/mapboard/wiki/Callout)
 * [List](https://github.com/CityOfPhiladelphia/mapboard/wiki/List)
 * [Vertical Table](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vertical-Table)
