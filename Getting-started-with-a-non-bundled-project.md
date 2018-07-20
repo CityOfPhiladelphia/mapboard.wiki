@@ -46,7 +46,6 @@ To get started, you'll need to add the following tags to your HTML file.
     <script src="//cdnjs.cloudflare.com/ajax/libs/react/15.6.1/react-dom.min.js"></script>
     <script src="//cdnjs.cloudflare.com/ajax/libs/ol3/4.1.0/ol.js"></script>
     <script src="//s3.amazonaws.com/cyclomedia-mapboard/cyclomedia-mapboard.js"></script>
-    <!-- <script src="//streetsmart.cyclomedia.com/api/v18.4/StreetSmartApi.js"></script> -->
 
     <!-- JS: Pictometry (optional) -->
     <script src="//unpkg.com/blueimp-md5@2.10.0/js/md5.min.js"></script>
