@@ -17,7 +17,7 @@ The following tutorials will walk you through the basic steps of adding a Mapboa
 
 ## Guide
 
-### [Base Configuration](https://github.com/CityOfPhiladelphia/mapboard/wiki/Base-Configuration)
+## [Base Configuration](https://github.com/CityOfPhiladelphia/mapboard/wiki/Base-Configuration)
 
 * [Geocoder](Geocoder)
 * [Basemaps](https://github.com/CityOfPhiladelphia/mapboard/wiki/Basemaps)
@@ -30,7 +30,7 @@ The following tutorials will walk you through the basic steps of adding a Mapboa
 * Pictometry
 
 
-### [Topic Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Topic-Panel)
+## [Topic Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Topic-Panel)
 
 ### Components -- from the repo [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)
 
@@ -47,7 +47,7 @@ The following tutorials will walk you through the basic steps of adding a Mapboa
 
 
 
-### [Map Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
+## [Map Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
 
 ### Components -- from the repo [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping)
 
