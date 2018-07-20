@@ -8,46 +8,57 @@ To get started, you'll need to add the following tags to your HTML file.
 
 ### CSS
 
-    <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="//cityofphiladelphia.github.io/patterns/dist/1.4.1/css/patterns.css">
+    <link rel="stylesheet" href="//unpkg.com/phila-standards@0.12.0/dist/css/phila-app.min.css">
+    <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/ui-lightness/jquery-ui.css">
     <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/leaflet/1.0.3/leaflet.css">
+    <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="//unpkg.com/leaflet-easybutton@2.0.0/src/easy-button.css">
     <link rel="stylesheet" href="//unpkg.com/Leaflet.vector-markers@0.0.6/dist/leaflet-vector-markers.css">
+    <link rel="stylesheet" href="//s3.amazonaws.com/leaflet-measure-flatfiles/leaflet-measure.css">
 
 ### JavaScript
 
 > These are best added to the bottom of the HTML file, just before the closing `</body>` tag.
-    
-    <!-- JS: Patterns -->
-    <script src="//ajax.googleapis.com/ajax/libs/jquery/2.2.0/jquery.min.js"></script>
-    <script src="//cdnjs.cloudflare.com/ajax/libs/foundation/6.1.2/foundation.min.js"></script>
-    <script src="//cityofphiladelphia.github.io/patterns/dist/1.4.1/js/patterns.min.js"></script>
 
-    <!-- JS: Mapboard -->
-    <script src="//unpkg.com/vue@2.3.3"></script>
+    <!-- JS: Foundation -->
+    <script src="//code.jquery.com/jquery-3.2.1.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/foundation/6.4.3/js/foundation.js"></script>
+
+    <!-- JS: Mapboard dependencies -->
+    <script src="//cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.10/lodash.core.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/vue/2.3.3/vue.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/vuex/3.0.1/vuex.min.js"></script>
     <script src="//code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
     <script src="//unpkg.com/axios@0.16.2/dist/axios.min.js"></script>
     <script src="//cdnjs.cloudflare.com/ajax/libs/moment.js/2.18.1/moment.min.js"></script>
-    <script src="//cdnjs.cloudflare.com/ajax/libs/leaflet/1.0.3/leaflet.js"></script>
-    <script src="//unpkg.com/esri-leaflet@2.0.7"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/leaflet/1.3.1/leaflet.js"></script>
+    <script src="//unpkg.com/esri-leaflet@2.1.3"></script>
     <script src="//unpkg.com/turf@3.0.14/turf.min.js"></script>
     <script src="//cdnjs.cloudflare.com/ajax/libs/proj4js/2.4.4/proj4.js"></script>
     <script src="//unpkg.com/leaflet-easybutton@2.0.0/src/easy-button.js"></script>
+    <script src="//cdn.rawgit.com/CityOfPhiladelphia/leaflet-vector-icon/8419d402/dist/leaflet-vector-icon.js"></script>
     <script src="//unpkg.com/Leaflet.vector-markers@0.0.6"></script>
     <script src="//unpkg.com/leaflet-rotatedmarker@0.2.0"></script>
-    <script src="//unpkg.com/leaflet-measure@2.1.7/dist/leaflet-measure.min.js"></script>
+    <script src="//s3.amazonaws.com/leaflet-measure-flatfiles/leaflet-measure.js"></script>
 
     <!-- JS: Cyclomedia (optional) -->
-    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/react/15.3.0/react.min.js"></script>
-    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/react/15.3.0/react-dom.min.js"></script>
-    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/ol3/3.17.1/ol.js"></script>
-    <script type="text/javascript" src="//streetsmart.cyclomedia.com/api/v16.1/Aperture.js"></script>
-    <script type="text/javascript" src="//streetsmart.cyclomedia.com/api/v16.1/StreetSmartApi.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/react/15.6.1/react.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/react/15.6.1/react-dom.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/ol3/4.1.0/ol.js"></script>
+    <script src="//s3.amazonaws.com/cyclomedia-mapboard/cyclomedia-mapboard.js"></script>
+    <!-- <script src="//streetsmart.cyclomedia.com/api/v18.4/StreetSmartApi.js"></script> -->
 
     <!-- JS: Pictometry (optional) -->
     <script src="//unpkg.com/blueimp-md5@2.10.0/js/md5.min.js"></script>
 
-    <!-- JS: Mapboard core -->
-    <script src="//unpkg.com/@cityofphiladelphia/mapboard@1.2.29/dist/build.js"></script>
+    <!-- JS: Local -->
+    <script src="//cdnjs.cloudflare.com/ajax/libs/accounting.js/0.4.1/accounting.min.js"></script>
+
+    <!-- Mapboard -->
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-datafetch@0.0.7/dist/phila-vue-datafetch.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-mapping@0.0.8/dist/phila-vue-mapping.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-comps@0.0.7/dist/phila-vue-comps.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/mapboard@2.0.23/dist/mapboard.js"></script>
 
 ### Mapboard container
 
