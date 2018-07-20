@@ -32,7 +32,7 @@ The following tutorials will walk you through the basic steps of adding a Mapboa
 
 ### [Topic Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Topic-Panel)
 
-Components:
+Components -- from [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)
 
 * [Badge](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge)
 * [Badge-Custom](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge-Custom)
