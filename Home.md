@@ -6,11 +6,11 @@ Mapboard is a drop-in JavaScript component for visualizing and exploring data ab
 
 Mapboard uses components and functions from other libraries created by the City of Philadelphia, including:
 
-* [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping)
+* ### [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping)
 
-* [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)
+* ### [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)
 
-* [phila-vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch)
+* ### [phila-vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch)
 
 ## Tutorials
 
