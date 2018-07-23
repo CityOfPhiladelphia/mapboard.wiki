@@ -40,6 +40,7 @@ The following tutorials will walk you through the basic steps of adding a Mapboa
 
 ### Components -- from the repo [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)
 
+* [Topic](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic)
 * [Badge](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge)
 * [Badge-Custom](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge-Custom)
 * [Callout](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Callout)
