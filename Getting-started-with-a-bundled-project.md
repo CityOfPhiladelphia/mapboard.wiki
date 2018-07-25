@@ -18,7 +18,7 @@ You will then need to install packages with yarn which are dependencies and deve
 
     yarn add @cityofphiladelphia/mapboard account moment
 
-    yarn add babel-core babel-loader babel-preset-env cross-env css-loader file-loader style-loader webpack webpack-cli 
+    yarn add babel-core babel-loader babel-preset-env cross-env css-loader file-loader style-loader webpack webpack-cli
     webpack-dev-server --dev
 
 Add anything else below to make your package.json look like this:
@@ -149,17 +149,10 @@ you'll need to add the following tags to your HTML file.
 ### JavaScript
 
 > These are best added to the bottom of the HTML file, just before the closing `</body>` tag.
-    
+
     <!-- JS: Foundation -->
     <script src="//code.jquery.com/jquery-3.2.1.min.js"></script>
     <script src="//code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
-
-    <!-- JS: Mapboard dependencies -->
-    <script src="//unpkg.com/axios@0.16.2/dist/axios.min.js"></script>
-    <script src="https://unpkg.com/leaflet@1.3.1/dist/leaflet.js"
-            integrity="sha512-/Nsx9X4HebavoBvEBuyp3I7od5tA0UzAxs+j83KgC8PU0kgB4XiK4Lfe4y4cgBtaRJQEIFCW+oC506aPT2L1zw=="
-            crossorigin="">
-    </script>
 
     <!-- JS: Cyclomedia (optional) -->
     <script src="//cdnjs.cloudflare.com/ajax/libs/react/15.6.1/react.min.js"></script>
