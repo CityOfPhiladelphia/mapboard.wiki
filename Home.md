@@ -41,6 +41,8 @@ The following tutorials will walk you through the basic steps of adding a Mapboa
 ### Components -- from the repo [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)
 
 * [Topic](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic)
+* [Address Input](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/AddressInput)
+* [Address Candidate List](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/AddressCandidateList)
 * [Badge](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge)
 * [Badge-Custom](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge-Custom)
 * [Callout](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Callout)
