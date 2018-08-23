@@ -9,6 +9,12 @@ You can see that code running as a site live [here](http://atlas-dev2.phila.gov.
 
 ## Setup
 
+As you can see in the [nonbundled branch of Atlas](https://github.com/CityOfPhiladelphia/atlas/tree/nonbundled) example, a nonbundled project is essentially just a folder containing "assets" (jpgs and things you want on your site), and 3 flat files:
+
+1. index.html
+2. main.js
+3. styles.css
+
 To get started, you'll need to add the following tags to your HTML file.
 
 > A full working example can be found in the `/example` folder in the code base. The following snippets are provided for convenience but may not be as up-to-date as the code.
