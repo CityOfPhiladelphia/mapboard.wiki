@@ -15,9 +15,12 @@ As you can see in the [nonbundled branch of Atlas](https://github.com/CityOfPhil
 2. main.js
 3. styles.css
 
+
+## index.html
+
 To get started, you'll need to add the following tags to your HTML file.
 
-> A full working example can be found in the `/example` folder in the code base. The following snippets are provided for convenience but may not be as up-to-date as the code.
+> The following snippets are provided for convenience but may not be as up-to-date as the code in the example given above.
 
 ### CSS
 
@@ -80,7 +83,10 @@ Before we start configuring a Mapboard, we'll need an empty DOM element for it t
 
 > You can use a different `id` and specify it in the config. See below for details.
 
-## Initialization
+
+## main.js
+
+### Initialization
 
 Now that we've added the Mapboard JavaScript library to our HTML, we have access to the `Mapboard` global variable which allows us to create and configure the Mapboard itself. The basic pattern is:
 
@@ -91,7 +97,7 @@ Now that we've added the Mapboard JavaScript library to our HTML, we have access
 You can add that to your existing JavaScript, or create a new file (e.g. `mapboard.js`) and reference it in your HTML. Note that Mapboard won't initialize without some required options, so if you run that code you might get a few errors at this point.
 
 
-## Versioning
+### Versioning
 
 In a bundled project, your Mapboard pulls in the correct versions of phila-vue-comps, phila-vue-mapping, and phila-vue-datafetch automatically.  In an unbundled project, where the libraries are incorporated via CDN, you have to use the correct versions which go with your Mapboard version.  You can use this table to determine which versions to use:
 
@@ -110,3 +116,46 @@ In a bundled project, your Mapboard pulls in the correct versions of phila-vue-c
 |2.0.17|0.0.5|0.0.2|0.0.2|
 |2.0.16|0.0.5|0.0.2||
 |2.0.15|0.0.5|0.0.2||
+
+
+## styles.css
+
+    .greeting > h2 {
+      margin-bottom: 30px;
+    }
+
+    .greeting > .callout {
+      border-color: #58c04d;
+      background: #fff;
+      /*margin: 0 0 1rem 0;*/
+      padding: 1rem;
+    }
+
+    .greeting > .callout > ul {
+      margin: 0 0 0 1.42857rem;
+      padding: 0 0 0 1.42857rem;
+    }
+
+    #application .site-header, #application .app-footer {
+    	background: #2176d2;
+    }
+
+    #application .site-header .page-title-container h1 {
+    	font-size: 2.14286rem;
+    }
+
+    /*this fixes an issue with the topic panel scrolling over the footer padding*/
+    #application .app-footer {
+    	position: relative;
+    }
+
+    /*small*/
+    @media screen and (max-width: 39.9375em) {
+    	.logo {
+    		float: left;
+    	}
+
+    	.page-title-container {
+    		float: right;
+    	}
+    }
