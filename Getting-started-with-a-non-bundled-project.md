@@ -1,5 +1,12 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 
+## Example
+
+A nonbundled example is available the [nonbundled branch of Atlas](https://github.com/CityOfPhiladelphia/atlas/tree/nonbundled).
+
+You can see it running live [here]http://atlas-dev2.phila.gov.s3-website-us-east-1.amazonaws.com/).
+
+
 ## Setup
 
 To get started, you'll need to add the following tags to your HTML file.
@@ -26,7 +33,7 @@ To get started, you'll need to add the following tags to your HTML file.
 
     <!-- JS: Mapboard dependencies -->
     <script src="//cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.10/lodash.core.min.js"></script>
-    <script src="//cdnjs.cloudflare.com/ajax/libs/vue/2.3.3/vue.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/vue/2.5.7/vue.min.js"></script>
     <script src="//cdnjs.cloudflare.com/ajax/libs/vuex/3.0.1/vuex.min.js"></script>
     <script src="//code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
     <script src="//unpkg.com/axios@0.16.2/dist/axios.min.js"></script>
@@ -54,10 +61,10 @@ To get started, you'll need to add the following tags to your HTML file.
     <script src="//cdnjs.cloudflare.com/ajax/libs/accounting.js/0.4.1/accounting.min.js"></script>
 
     <!-- Mapboard -->
-    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-datafetch@0.0.7/dist/phila-vue-datafetch.js"></script>
-    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-mapping@0.0.8/dist/phila-vue-mapping.js"></script>
-    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-comps@0.0.7/dist/phila-vue-comps.js"></script>
-    <script src="//unpkg.com/@cityofphiladelphia/mapboard@2.0.23/dist/mapboard.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-datafetch@0.0.9/dist/phila-vue-datafetch.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-mapping@1.0.2/dist/phila-vue-mapping.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-comps@1.0.3/dist/phila-vue-comps.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/mapboard@3.0.2/dist/mapboard.js"></script>
 
 ### Mapboard container
 
@@ -71,7 +78,7 @@ Before we start configuring a Mapboard, we'll need an empty DOM element for it t
 
 Now that we've added the Mapboard JavaScript library to our HTML, we have access to the `Mapboard` global variable which allows us to create and configure the Mapboard itself. The basic pattern is:
 
-    Mapboard.default({
+    mapboard.default({
       // config options will go here
     });
 
