@@ -4,7 +4,7 @@
 
 A nonbundled example is available: the [nonbundled branch of Atlas](https://github.com/CityOfPhiladelphia/atlas/tree/nonbundled).
 
-You can see it running live [here]http://atlas-dev2.phila.gov.s3-website-us-east-1.amazonaws.com/).
+You can see it running live [here](http://atlas-dev2.phila.gov.s3-website-us-east-1.amazonaws.com/).
 
 
 ## Setup
