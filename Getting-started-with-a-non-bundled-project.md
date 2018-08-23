@@ -79,7 +79,7 @@ To get started, you'll need to add the following tags to your HTML file.
 
 In a bundled project, your Mapboard pulls in the correct versions of phila-vue-comps, phila-vue-mapping, and phila-vue-datafetch automatically.  In an unbundled project, where the libraries are incorporated via CDN, you have to use the correct versions which go with your Mapboard version.  You can use this table to determine which versions to use:
 
-|Mapboard|phila-vue-comps|phila-vue-mapping|phila-vue-datafetch|
+|Mapboard|phila-vue-mapping|phila-vue-comps|phila-vue-datafetch|
 |---|---|---|---|
 |3.0.2|1.0.2|1.0.3|0.0.9|
 |3.0.1|1.0.1|1.0.2|0.0.9|
