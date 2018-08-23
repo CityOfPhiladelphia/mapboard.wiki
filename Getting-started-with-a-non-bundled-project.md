@@ -75,6 +75,26 @@ To get started, you'll need to add the following tags to your HTML file.
     <script src="//unpkg.com/@cityofphiladelphia/phila-vue-comps@1.0.3/dist/phila-vue-comps.js"></script>
     <script src="//unpkg.com/@cityofphiladelphia/mapboard@3.0.2/dist/mapboard.js"></script>
 
+### Versioning
+
+In a bundled project, your Mapboard pulls in the correct versions of phila-vue-comps, phila-vue-mapping, and phila-vue-datafetch automatically.  In an unbundled project, where the libraries are incorporated via CDN, you have to use the correct versions which go with your Mapboard version.  You can use this table to determine which versions to use:
+
+|Mapboard|phila-vue-comps|phila-vue-mapping|phila-vue-datafetch|
+|---|---|---|---|
+|3.0.2|1.0.2|1.0.3|0.0.9|
+|3.0.1|1.0.1|1.0.2|0.0.9|
+|3.0.0|1.0.0|1.0.0|0.0.9|
+|2.0.24|0.0.8|0.0.9|0.0.8|
+|2.0.23|0.0.8|0.0.7|0.0.7|
+|2.0.22|0.0.7|0.0.6|0.0.6|
+|2.0.21|0.0.6|0.0.4|0.0.4|
+|2.0.20|0.0.6|0.0.4|0.0.4|
+|2.0.19|0.0.5|0.0.3|0.0.3|
+|2.0.18|0.0.5|0.0.2|0.0.3|
+|2.0.17|0.0.5|0.0.2|0.0.2|
+|2.0.16|0.0.5|0.0.2||
+|2.0.15|0.0.5|0.0.2||
+
 ### Mapboard container
 
 Before we start configuring a Mapboard, we'll need an empty DOM element for it to mount to. Add a tag like this wherever you'd like your Mapboard to appear:
@@ -96,26 +116,6 @@ Now that we've added the Mapboard JavaScript library to our HTML, we have access
 
 You can add that to your existing JavaScript, or create a new file (e.g. `mapboard.js`) and reference it in your HTML. Note that Mapboard won't initialize without some required options, so if you run that code you might get a few errors at this point.
 
-
-### Versioning
-
-In a bundled project, your Mapboard pulls in the correct versions of phila-vue-comps, phila-vue-mapping, and phila-vue-datafetch automatically.  In an unbundled project, where the libraries are incorporated via CDN, you have to use the correct versions which go with your Mapboard version.  You can use this table to determine which versions to use:
-
-|Mapboard|phila-vue-comps|phila-vue-mapping|phila-vue-datafetch|
-|---|---|---|---|
-|3.0.2|1.0.2|1.0.3|0.0.9|
-|3.0.1|1.0.1|1.0.2|0.0.9|
-|3.0.0|1.0.0|1.0.0|0.0.9|
-|2.0.24|0.0.8|0.0.9|0.0.8|
-|2.0.23|0.0.8|0.0.7|0.0.7|
-|2.0.22|0.0.7|0.0.6|0.0.6|
-|2.0.21|0.0.6|0.0.4|0.0.4|
-|2.0.20|0.0.6|0.0.4|0.0.4|
-|2.0.19|0.0.5|0.0.3|0.0.3|
-|2.0.18|0.0.5|0.0.2|0.0.3|
-|2.0.17|0.0.5|0.0.2|0.0.2|
-|2.0.16|0.0.5|0.0.2||
-|2.0.15|0.0.5|0.0.2||
 
 
 ## styles.css
