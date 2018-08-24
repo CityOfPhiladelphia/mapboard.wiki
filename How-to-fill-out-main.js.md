@@ -4,7 +4,7 @@
 
 Mapboard provides a library of options and pre-built components for displaying your data.
 
-### Basic options
+### Required options
 
 #### `baseConfig - REQUIRED`
 
@@ -12,47 +12,11 @@ Allows you to specify the URL of a "base" config file with common settings for y
 
     baseConfig: 'https://gist.githubusercontent.com/githubuser/09b4f35396f97499c4297e2fecaed8e7/raw/3c068090d544f3b6e0e31a94acea652a30621c7e/config.js',
 
-#### `rootStyle - NOT REQUIRED`
-
-Used to pass in CSS styles for the Mapboard container.
-
-    rootStyle: {
-      position: 'absolute',
-      bottom: 0,
-      left: 0,
-      right: 0,
-    }
-
 #### `gatekeeperKey - REQUIRED`
 
 Used to access AIS (Address Information Service).
 
     gatekeeperKey: example gatekeeper key,
-
-#### `router - NOT REQUIRED`
-
-Used to enable routing, which allows the URL to route directly to an address and topic.
-
-    router: {
-      enabled: true
-    },
-
-#### `geolocation - NOT REQUIRED`
-
-Used to enable geolocation for location of the person using the app.
-
-    geolocation: {
-      enabled: false
-    },
-
-#### `panels - NOT REQUIRED`
-
-used to set up whether the app has both a topics panel and a map panel, or leaves one out.
-
-    panels: [
-      'topics',
-      'map'
-    ],
 
 #### `components - REQUIRED`
 
@@ -66,33 +30,6 @@ Used to fill the topics panel with components.  The default for Mapboard is to f
         }
       },
     ],
-
-#### `map`
-
-Used to append more options to the map object which should primarily be held in a base config, but which are highly specific to the current app.
-
-    map: {
-      defaultBasemap: 'pwd',
-      defaultIdentifyFeature: 'address-marker',
-      imagery: {
-        enabled: true
-      },
-      historicBasemaps: {
-        enabled: true
-      },
-    },
-
-#### `addressInput - NOT REQUIRED`
-
-Used to set options for the addressInput, some of which are only used if the map is not included or hidden.
-
-    addressInput: {
-      width: 415,
-      position: 'right',
-      autocompleteEnabled: false,
-      autocompleteMax: 15,
-      placeholder: 'Search the map',
-    },
 
 #### `parcels - REQUIRED`
 
@@ -119,18 +56,6 @@ Used to set which parcels the app uses.
       }
     },
 
-#### `imageOverlayGroups - NOT REQUIRED`
-
-Used to set imageOverlayGroups.
-
-    imageOverlayGroups: {
-      regmaps: {
-        items: function(state) {
-          return state.sources.regmaps.data;
-        }
-      }
-    },
-
 #### `legendControls - REQUIRED`
 
 Used to set up legends for topics which include layers.
@@ -149,68 +74,6 @@ Used to set up legends for topics which include layers.
           'Other Impervious Surface': {
             'background-color': '#F2DCFF',
           }
-        }
-      },
-    },
-
-#### `cyclomedia and pictometry - NOT REQUIRED`
-
-Used to enable cyclomedia or pictometry.
-
-    cyclomedia: {
-      enabled: true,
-      measurementAllowed: false,
-      popoutAble: true,
-    },
-    pictometry: {
-      enabled: true,
-    },
-
-#### `greeting - NOT REQUIRED`
-
-Used to set the text which fills the topic panel when the app starts.
-
-    greeting: {
-      initialMessage: '\
-        <h2>Atlas is your front door to the City of Philadelphia.</h2>\
-        <p>Here are some things you can do with Atlas:</p>\
-        <div class="callout">\
-          <ul>\
-            <li>Get the history of permits, licenses, and inspections at any address</li>\
-            <li>Research real estate information including property values, zoning, and document archives</li>\
-            <li>Get easy access to a variety of hard-to-find City resources</li>\
-            <li>View recent activity around your address, such as crimes, 311 service requests, and more</li>\
-            <li>Explore historical imagery and maps</li>\
-          </ul>\
-        </div>\
-        <p>To get started, click anywhere on the map, or type an address, intersection, property assessment account number, or Department of Records Map Registry number into the search box.</p>\
-      ',
-    },
-
-#### `transforms - NOT REQUIRED`
-
-Used to write transforms used by other components.
-
-    transforms: {
-      currency: {
-        // a list of global objects this transform depends on
-        globals: ['accounting'],
-        // this is the function that gets called to perform the transform
-        transform: function (value, globals) {
-          return accounting.formatMoney(value);
-        }
-      },
-      date: {
-        globals: ['moment'],
-        transform: function (value, globals) {
-          return moment(value).format('MM/DD/YYYY');
-        },
-      },
-      phoneNumber: {
-        transform: function (value) {
-          var s2 = (""+value).replace(/\D/g, '');
-          var m = s2.match(/^(\d{3})(\d{3})(\d{4})$/);
-          return (!m) ? null : "(" + m[1] + ") " + m[2] + "-" + m[3];
         }
       },
     },
@@ -301,6 +164,145 @@ Each component contains named placeholders, called *slots*, that tell Mapboard h
         }
       }
     }
+            
+### Non-required options
+
+#### `map - NOT REQUIRED`
+
+Used to append more options to the map object which should primarily be held in a base config, but which are highly specific to the current app.
+
+map: {
+  defaultBasemap: 'pwd',
+  defaultIdentifyFeature: 'address-marker',
+  imagery: {
+    enabled: true
+    },
+    historicBasemaps: {
+      enabled: true
+      },
+      },
+
+#### `rootStyle - NOT REQUIRED`
+
+Used to pass in CSS styles for the Mapboard container.
+
+    rootStyle: {
+      position: 'absolute',
+      bottom: 0,
+      left: 0,
+      right: 0,
+    }
+
+#### `router - NOT REQUIRED`
+
+Used to enable routing, which allows the URL to route directly to an address and topic.
+
+    router: {
+      enabled: true
+    },
+
+#### `geolocation - NOT REQUIRED`
+
+Used to enable geolocation for location of the person using the app.
+
+    geolocation: {
+      enabled: false
+    },
+
+#### `panels - NOT REQUIRED`
+
+used to set up whether the app has both a topics panel and a map panel, or leaves one out.
+
+    panels: [
+      'topics',
+      'map'
+    ],
+
+#### `addressInput - NOT REQUIRED`
+
+Used to set options for the addressInput, some of which are only used if the map is not included or hidden.
+
+    addressInput: {
+      width: 415,
+      position: 'right',
+      autocompleteEnabled: false,
+      autocompleteMax: 15,
+      placeholder: 'Search the map',
+    },
+
+#### `imageOverlayGroups - NOT REQUIRED`
+
+Used to set imageOverlayGroups.
+
+    imageOverlayGroups: {
+      regmaps: {
+        items: function(state) {
+          return state.sources.regmaps.data;
+        }
+      }
+    },
+
+#### `cyclomedia and pictometry - NOT REQUIRED`
+
+Used to enable cyclomedia or pictometry.
+
+    cyclomedia: {
+      enabled: true,
+      measurementAllowed: false,
+      popoutAble: true,
+    },
+    pictometry: {
+      enabled: true,
+    },
+
+#### `greeting - NOT REQUIRED`
+
+Used to set the text which fills the topic panel when the app starts.
+
+    greeting: {
+      initialMessage: '\
+        <h2>Atlas is your front door to the City of Philadelphia.</h2>\
+        <p>Here are some things you can do with Atlas:</p>\
+        <div class="callout">\
+          <ul>\
+            <li>Get the history of permits, licenses, and inspections at any address</li>\
+            <li>Research real estate information including property values, zoning, and document archives</li>\
+            <li>Get easy access to a variety of hard-to-find City resources</li>\
+            <li>View recent activity around your address, such as crimes, 311 service requests, and more</li>\
+            <li>Explore historical imagery and maps</li>\
+          </ul>\
+        </div>\
+        <p>To get started, click anywhere on the map, or type an address, intersection, property assessment account number, or Department of Records Map Registry number into the search box.</p>\
+      ',
+    },
+
+#### `transforms - NOT REQUIRED`
+
+Used to write transforms used by other components.
+
+    transforms: {
+      currency: {
+        // a list of global objects this transform depends on
+        globals: ['accounting'],
+        // this is the function that gets called to perform the transform
+        transform: function (value, globals) {
+          return accounting.formatMoney(value);
+        }
+      },
+      date: {
+        globals: ['moment'],
+        transform: function (value, globals) {
+          return moment(value).format('MM/DD/YYYY');
+        },
+      },
+      phoneNumber: {
+        transform: function (value) {
+          var s2 = (""+value).replace(/\D/g, '');
+          var m = s2.match(/^(\d{3})(\d{3})(\d{4})$/);
+          return (!m) ? null : "(" + m[1] + ") " + m[2] + "-" + m[3];
+        }
+      },
+    },
 
 #### `defaultAddress - NOT REQUIRED`
 
