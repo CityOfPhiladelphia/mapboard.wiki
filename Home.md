@@ -23,22 +23,11 @@ The following tutorials will walk you through the basic steps of adding a Mapboa
 
 ## Guide
 
-## [Base Configuration](https://github.com/CityOfPhiladelphia/mapboard/wiki/Base-Configuration)
+### [Base Configuration](https://github.com/CityOfPhiladelphia/mapboard/wiki/Base-Configuration)
 
-* [Geocoder](Geocoder)
-* [Basemaps](https://github.com/CityOfPhiladelphia/mapboard/wiki/Basemaps)
-* [Imagery Types](https://github.com/CityOfPhiladelphia/mapboard/wiki/Imagery-Types)
-* [TiledLayers](https://github.com/CityOfPhiladelphia/mapboard/wiki/Tiled-Layers)
-* [Dynamic Map Layers](https://github.com/CityOfPhiladelphia/mapboard/wiki/Dynamic-Map-Layers)
-* [Feature Layers](https://github.com/CityOfPhiladelphia/mapboard/wiki/Feature-Layers)
-* [Tools](https://github.com/CityOfPhiladelphia/mapboard/wiki/Tools)
-* Cyclomedia
-* Pictometry
+### [Topic Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Topic-Panel)
 
-
-## [Topic Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Topic-Panel)
-
-### Components -- from the repo [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)
+#### Components -- from the repo [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)
 
 * [Topic](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic)
 * [Address Input](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/AddressInput)
@@ -56,9 +45,9 @@ The following tutorials will walk you through the basic steps of adding a Mapboa
 
 
 
-## [Map Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
+### [Map Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
 
-### Components -- from the repo [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping)
+#### Components -- from the repo [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping)
 
 Leaflet:
 
