@@ -164,23 +164,23 @@ Each component contains named placeholders, called *slots*, that tell Mapboard h
         }
       }
     }
-            
+
 ### Non-required options
 
 #### `map - NOT REQUIRED`
 
 Used to append more options to the map object which should primarily be held in a base config, but which are highly specific to the current app.
 
-map: {
-  defaultBasemap: 'pwd',
-  defaultIdentifyFeature: 'address-marker',
-  imagery: {
-    enabled: true
+    map: {
+      defaultBasemap: 'pwd',
+      defaultIdentifyFeature: 'address-marker',
+      imagery: {
+        enabled: true
+      },
+      historicBasemaps: {
+        enabled: true
+      },
     },
-    historicBasemaps: {
-      enabled: true
-      },
-      },
 
 #### `rootStyle - NOT REQUIRED`
 
