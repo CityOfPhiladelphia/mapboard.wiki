@@ -2,13 +2,27 @@
 
 ### Map Panel
 
-![](https://s3.amazonaws.com/mapboard-images/MapPanel/MapPanel.JPG)
+The map panel shows a map, with options to add Cyclomedia and Pictometry widgets.
 
-#### Components -- from the repo [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping)
+![](https://s3.amazonaws.com/mapboard-images/MapPanel/MapPanel_02.JPG)
+
+#### Map Components
+Components used in the Map Panel are included from the Github repo [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping).
 
 Leaflet:
 
 * [CircleMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CircleMarker)
+* [ControlCorner](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ControlCorner)
+* [Geojson](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Geojson)
+* [Map](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Map)
+* [PopUp](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PopUp)
+
+
+Esri-Leaflet:
+
+* [EsriDynamicMapLayer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/EsriDynamicMapLayer)
+* [EsriTiledMapLayer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/EsriTiledMapLayer)
+* [EsriWebMap](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/EsriWebMap)
 
 
 Components:
@@ -19,14 +33,25 @@ Components:
 * [BasemapToggleControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/BasemapToggleControl)
 * [BasemapSelectControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/BasemapSelectControl)
 * [LegendControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/LegendControl)
+* [LocationControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/LocationControl)
 * [MeasureControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/MeasureControl)
 * [FullScreenMapToggleTab](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/FullScreenMapToggleTab)
+* [PngMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PngMarker)
+* [VectorMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/VectorMarker)
+
 
 Cyclomedia:
 
+* [Button](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CyclomediaButton)
 * [Widget](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CyclomediaWidget)
+* [RecordingCircle](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CyclomediaRecordingCircle)
+* [SvgViewConeMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/SvgViewConeMarker)
 
 
 Pictometry:
 
+* [Button](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryButton)
 * [Widget](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryWidget)
+* [Layer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryLayer)
+* [PngMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryPngMarker)
+* [ViewCone](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryViewCone)
