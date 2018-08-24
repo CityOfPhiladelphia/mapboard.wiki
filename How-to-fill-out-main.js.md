@@ -17,9 +17,23 @@ Allows you to specify the URL of a "base" config file with common settings for y
 Used to pass in CSS styles for the Mapboard container.
 
     rootStyle: {
-      // give the mapboard a height of 600 pixels
-      height: '600px'
+      position: 'absolute',
+      bottom: 0,
+      left: 0,
+      right: 0,
     }
+
+#### `gatekeeperKey`
+
+Used to access AIS (Address Information Service).
+
+#### `router`
+
+Used to enable routing, which allows the URL to route directly to an address and topic.
+
+    router: {
+      enabled: true
+    },
 
 #### `dataSources`
 
@@ -32,8 +46,8 @@ Defines APIs used to pull data and related records for an address.
         url: 'https://data.phila.gov/resource/w7rb-qrn8.json',
         // query string parameters to be added to the url
         params: {
-          // each param is mapped to a function that gets passed the current 
-          // address feature. use attributes from this feature to form data queries. 
+          // each param is mapped to a function that gets passed the current
+          // address feature. use attributes from this feature to form data queries.
           // in this case, a param of `?parcel_number=<opa_account_num>` will be
           // appended to the url.
           parcel_number: function (feature) { return feature.properties.opa_account_num; }
@@ -59,7 +73,7 @@ Defines topics to be rendered in the topic panel. This takes an array of objects
         icon: 'map-marker',
         // the full name of the topic
         label: 'Property Assessments',
-        // keys for all of the data sources required for this topic (see 
+        // keys for all of the data sources required for this topic (see
         `dataSources` option above).
         dataSources: ['opa'],
         // the key for the basemap to show with this topic. basemaps are
