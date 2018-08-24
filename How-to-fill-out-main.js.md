@@ -56,28 +56,6 @@ Used to set which parcels the app uses.
       }
     },
 
-#### `legendControls - REQUIRED`
-
-Used to set up legends for topics which include layers.
-
-    legendControls: {
-      water: {
-        options: {
-          topics: ['water'],
-          showWithBaseMapOnly: false
-        },
-        // TODO give these an id instead of using the label as a key
-        data: {
-          'Roof': {
-            'background-color': '#FEFF7F',
-          },
-          'Other Impervious Surface': {
-            'background-color': '#F2DCFF',
-          }
-        }
-      },
-    },
-
 #### `dataSources - REQUIRED`
 
 Defines APIs used to pull data and related records for an address.
@@ -179,6 +157,28 @@ Used to append more options to the map object which should primarily be held in 
       },
       historicBasemaps: {
         enabled: true
+      },
+    },
+
+#### `legendControls - REQUIRED`
+
+Used to set up legends for topics which include layers.
+
+    legendControls: {
+      water: {
+        options: {
+          topics: ['water'],
+          showWithBaseMapOnly: false
+        },
+        // TODO give these an id instead of using the label as a key
+        data: {
+          'Roof': {
+            'background-color': '#FEFF7F',
+          },
+          'Other Impervious Surface': {
+            'background-color': '#F2DCFF',
+          }
+        }
       },
     },
 
