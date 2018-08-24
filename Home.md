@@ -24,57 +24,12 @@ The following tutorials will walk you through the basic steps of adding a Mapboa
 
 ### [How to fill out main.js](https://github.com/CityOfPhiladelphia/mapboard/wiki/How-to-fill-out-main.js)
 
-
 ## Guide
+
+The following pages include details and links to further details in other libraries about how to include components in your Mapboard instance:
 
 ### [Base Configuration](https://github.com/CityOfPhiladelphia/mapboard/wiki/Base-Configuration)
 
 ### [Topic Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Topic-Panel)
 
-#### Components -- from the repo [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)
-
-* [Topic](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic)
-* [Address Input](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/AddressInput)
-* [Address Candidate List](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/AddressCandidateList)
-* [Badge](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge)
-* [Badge-Custom](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge-Custom)
-* [Callout](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Callout)
-* [List](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/List)
-* [Horizontal Table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Horizontal-Table)
-* [Horizontal Table Group](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Horizontal-Table-Group)
-* [Vertical Table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Vertical-Table)
-* [Tab Group](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Tab-Group)
-* [Collection Summary](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Collection-Summary)
-* [Overlay Toggle Group](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Overlay-Toggle-Group)
-
-
-
 ### [Map Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
-
-#### Components -- from the repo [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping)
-
-Leaflet:
-
-* [CircleMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CircleMarker)
-
-
-Components:
-
-* [AddressInput](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/AddressInput)
-* [AddressCandidateList](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/AddressCandidateList)
-* [OpacitySlider](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/OpacitySlider)
-* [BasemapToggleControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/BasemapToggleControl)
-* [BasemapSelectControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/BasemapSelectControl)
-* [LegendControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/LegendControl)
-* [MeasureControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/MeasureControl)
-* [FullScreenMapToggleTab](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/FullScreenMapToggleTab)
-
-
-Cyclomedia:
-
-* [Widget](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CyclomediaWidget)
-
-
-Pictometry:
-
-* [Widget](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryWidget)
