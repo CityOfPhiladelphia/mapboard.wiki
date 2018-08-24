@@ -27,7 +27,7 @@ Used to pass in CSS styles for the Mapboard container.
 
 Used to access AIS (Address Information Service).
 
-    gatekeeperKey: *example_gatekeeper_key*,
+    gatekeeperKey: *example* *gatekeeper* *key*,
 
 #### `router`
 
