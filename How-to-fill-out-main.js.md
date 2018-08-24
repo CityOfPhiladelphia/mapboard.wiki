@@ -37,6 +37,37 @@ Used to enable routing, which allows the URL to route directly to an address and
       enabled: true
     },
 
+#### `geolocation`
+
+Used to enable geolocation for location of the person using the app.
+
+    geolocation: {
+      enabled: false
+    },
+
+#### `panels`
+
+used to set up whether the app has both a topics panel and a map panel, or leaves one out.
+
+    panels: [
+      'topics',
+      'map'
+    ],
+
+#### `components`
+
+Used to fill the topics panel with components.  The default for Mapboard is to fill the topics
+panel with topics, which requires entering:
+
+    components: [
+      {
+        type: 'topic-set',
+        options: {
+          defaultTopic: 'property'
+        }
+      },
+    ],
+
 #### `dataSources`
 
 Defines APIs used to pull data and related records for an address.
