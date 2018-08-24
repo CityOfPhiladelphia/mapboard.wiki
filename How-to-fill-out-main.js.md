@@ -302,7 +302,7 @@ Each component contains named placeholders, called *slots*, that tell Mapboard h
       }
     }
 
-#### `defaultAddress`
+#### `defaultAddress - NOT REQUIRED`
 
 Specifies which address to open Mapboard to after initialization.
 
