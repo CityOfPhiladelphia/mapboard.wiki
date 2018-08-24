@@ -5,23 +5,12 @@
 Example:
 
     geocoder: {
-      forward: {
-        url: function (input) {
-          var inputEncoded = encodeURIComponent(input);
-          return '//api.phila.gov/ais/v1/search/' + inputEncoded;
-        },
-        params: {
-          gatekeeperKey: GATEKEEPER_KEY,
-          include_units: true
-        }
+      url: function (input) {
+        var inputEncoded = encodeURIComponent(input);
+        return '//api.phila.gov/ais/v1/search/' + inputEncoded;
       },
-      reverse: {
-        url: function (input) {
-          return '//api.phila.gov/ais/v1/reverse_geocode/' + input;
-        },
-        params: {
-          gatekeeperKey: GATEKEEPER_KEY,
-          include_units: true
-        }
-      }
-    }
+      params: {
+        gatekeeperKey: opts.gatekeeperKey,
+        include_units: true,
+      },
+    },

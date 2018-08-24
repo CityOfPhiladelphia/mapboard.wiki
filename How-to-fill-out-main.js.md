@@ -68,6 +68,155 @@ panel with topics, which requires entering:
       },
     ],
 
+#### `map`
+
+Used to append more options to the map object which should primarily be held in a base config,
+but which are highly specific to the current app.
+
+    map: {
+      defaultBasemap: 'pwd',
+      defaultIdentifyFeature: 'address-marker',
+      imagery: {
+        enabled: true
+      },
+      historicBasemaps: {
+        enabled: true
+      },
+    },
+
+#### `addressInput`
+
+Used to set options for the addressInput, some of which are only used if the map is not included or hidden.
+
+    addressInput: {
+      width: 415,
+      position: 'right',
+      autocompleteEnabled: false,
+      autocompleteMax: 15,
+      placeholder: 'Search the map',
+    },
+
+#### `parcels`
+
+Used to set which parcels the app uses.
+
+    parcels: {
+      pwd: {
+        multipleAllowed: false,
+        geocodeFailAttemptParcel: null,
+        clearStateOnError: false,
+        wipeOutOtherParcelsOnReverseGeocodeOnly: true,
+        geocodeField: 'PARCELID',
+        parcelIdInGeocoder: 'pwd_parcel_id',
+        getByLatLngIfIdFails: false
+      },
+      dor: {
+        multipleAllowed: true,
+        geocodeFailAttemptParcel: 'pwd',
+        clearStateOnError: true,
+        wipeOutOtherParcelsOnReverseGeocodeOnly: false,
+        geocodeField: 'MAPREG',
+        parcelIdInGeocoder: 'dor_parcel_id',
+        getByLatLngIfIdFails: true
+      }
+    },
+
+#### `imageOverlayGroups`
+
+Used to set imageOverlayGroups.
+
+    imageOverlayGroups: {
+      regmaps: {
+        items: function(state) {
+          return state.sources.regmaps.data;
+        }
+      }
+    },
+
+#### `legendControls`
+
+Used to set up legends for topics which include layers.
+
+    legendControls: {
+      water: {
+        options: {
+          topics: ['water'],
+          showWithBaseMapOnly: false
+        },
+        // TODO give these an id instead of using the label as a key
+        data: {
+          'Roof': {
+            'background-color': '#FEFF7F',
+          },
+          'Other Impervious Surface': {
+            'background-color': '#F2DCFF',
+          }
+        }
+      },
+    },
+
+#### `cyclomedia and pictometry`
+
+Used to enable cyclomedia or pictometry.
+
+    cyclomedia: {
+      enabled: true,
+      measurementAllowed: false,
+      popoutAble: true,
+    },
+    pictometry: {
+      enabled: true,
+    },
+
+#### `greeting`
+
+Used to set the text which fills the topic panel when the app starts.
+
+    greeting: {
+      initialMessage: '\
+        <h2>Atlas is your front door to the City of Philadelphia.</h2>\
+        <p>Here are some things you can do with Atlas:</p>\
+        <div class="callout">\
+          <ul>\
+            <li>Get the history of permits, licenses, and inspections at any address</li>\
+            <li>Research real estate information including property values, zoning, and document archives</li>\
+            <li>Get easy access to a variety of hard-to-find City resources</li>\
+            <li>View recent activity around your address, such as crimes, 311 service requests, and more</li>\
+            <li>Explore historical imagery and maps</li>\
+          </ul>\
+        </div>\
+        <p>To get started, click anywhere on the map, or type an address, intersection, property assessment account number, or Department of Records Map Registry number into the search box.</p>\
+      ',
+    },
+
+#### `transforms`
+
+Used to write transforms used by other components.
+
+    transforms: {
+      currency: {
+        // a list of global objects this transform depends on
+        globals: ['accounting'],
+        // this is the function that gets called to perform the transform
+        transform: function (value, globals) {
+          return accounting.formatMoney(value);
+        }
+      },
+      date: {
+        globals: ['moment'],
+        transform: function (value, globals) {
+          return moment(value).format('MM/DD/YYYY');
+        },
+      },
+      phoneNumber: {
+        transform: function (value) {
+          var s2 = (""+value).replace(/\D/g, '');
+          var m = s2.match(/^(\d{3})(\d{3})(\d{4})$/);
+          return (!m) ? null : "(" + m[1] + ") " + m[2] + "-" + m[3];
+        }
+      },
+    },
+
 #### `dataSources`
 
 Defines APIs used to pull data and related records for an address.
@@ -75,23 +224,28 @@ Defines APIs used to pull data and related records for an address.
     dataSources: {
       // each source has a unique key, e.g. `opa`
       opa: {
+        // the type of call to make
+        type: 'http-get',
         // the base url of the api
         url: 'https://data.phila.gov/resource/w7rb-qrn8.json',
-        // query string parameters to be added to the url
-        params: {
-          // each param is mapped to a function that gets passed the current
-          // address feature. use attributes from this feature to form data queries.
-          // in this case, a param of `?parcel_number=<opa_account_num>` will be
-          // appended to the url.
-          parcel_number: function (feature) { return feature.properties.opa_account_num; }
-        },
-        // a callback that unpacks the desired record(s) from the api. this
-        // data will be kept in state and made available in the topic panel.
-        success: function (data) {
-          return data[0];
+        // all options
+        options: {
+          // query string parameters to be added to the url
+          params: {
+            // each param is mapped to a function that gets passed the current
+            // address feature. use attributes from this feature to form data queries.
+            // in this case, a param of `?parcel_number=<opa_account_num>` will be
+            // appended to the url.
+            parcel_number: function (feature) { return feature.properties.opa_account_num; }
+            },
+          // a callback that unpacks the desired record(s) from the api. this
+          // data will be kept in state and made available in the topic panel.
+          success: function (data) {
+            return data[0];
+          }
         }
       }
-    }
+    },
 
 #### `topics`
 
