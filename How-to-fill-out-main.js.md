@@ -6,13 +6,13 @@ Mapboard provides a library of options and pre-built components for displaying y
 
 ### Basic options
 
-#### `baseConfig`
+#### `baseConfig - REQUIRED`
 
 Allows you to specify the URL of a "base" config file with common settings for your organization. Any settings you provide will override these. This removes the need to define basemaps, data sources, and other frequently-used options in every application.
 
     baseConfig: 'https://gist.githubusercontent.com/githubuser/09b4f35396f97499c4297e2fecaed8e7/raw/3c068090d544f3b6e0e31a94acea652a30621c7e/config.js',
 
-#### `rootStyle`
+#### `rootStyle - NOT REQUIRED`
 
 Used to pass in CSS styles for the Mapboard container.
 
@@ -23,13 +23,13 @@ Used to pass in CSS styles for the Mapboard container.
       right: 0,
     }
 
-#### `gatekeeperKey`
+#### `gatekeeperKey - REQUIRED`
 
 Used to access AIS (Address Information Service).
 
     gatekeeperKey: example gatekeeper key,
 
-#### `router`
+#### `router - NOT REQUIRED`
 
 Used to enable routing, which allows the URL to route directly to an address and topic.
 
@@ -37,7 +37,7 @@ Used to enable routing, which allows the URL to route directly to an address and
       enabled: true
     },
 
-#### `geolocation`
+#### `geolocation - NOT REQUIRED`
 
 Used to enable geolocation for location of the person using the app.
 
@@ -45,7 +45,7 @@ Used to enable geolocation for location of the person using the app.
       enabled: false
     },
 
-#### `panels`
+#### `panels - NOT REQUIRED`
 
 used to set up whether the app has both a topics panel and a map panel, or leaves one out.
 
@@ -54,10 +54,9 @@ used to set up whether the app has both a topics panel and a map panel, or leave
       'map'
     ],
 
-#### `components`
+#### `components - REQUIRED`
 
-Used to fill the topics panel with components.  The default for Mapboard is to fill the topics
-panel with topics, which requires entering:
+Used to fill the topics panel with components.  The default for Mapboard is to fill the topics panel with topics, which requires entering:
 
     components: [
       {
@@ -70,8 +69,7 @@ panel with topics, which requires entering:
 
 #### `map`
 
-Used to append more options to the map object which should primarily be held in a base config,
-but which are highly specific to the current app.
+Used to append more options to the map object which should primarily be held in a base config, but which are highly specific to the current app.
 
     map: {
       defaultBasemap: 'pwd',
@@ -84,7 +82,7 @@ but which are highly specific to the current app.
       },
     },
 
-#### `addressInput`
+#### `addressInput - NOT REQUIRED`
 
 Used to set options for the addressInput, some of which are only used if the map is not included or hidden.
 
@@ -96,7 +94,7 @@ Used to set options for the addressInput, some of which are only used if the map
       placeholder: 'Search the map',
     },
 
-#### `parcels`
+#### `parcels - REQUIRED`
 
 Used to set which parcels the app uses.
 
@@ -121,7 +119,7 @@ Used to set which parcels the app uses.
       }
     },
 
-#### `imageOverlayGroups`
+#### `imageOverlayGroups - NOT REQUIRED`
 
 Used to set imageOverlayGroups.
 
@@ -133,7 +131,7 @@ Used to set imageOverlayGroups.
       }
     },
 
-#### `legendControls`
+#### `legendControls - REQUIRED`
 
 Used to set up legends for topics which include layers.
 
@@ -155,7 +153,7 @@ Used to set up legends for topics which include layers.
       },
     },
 
-#### `cyclomedia and pictometry`
+#### `cyclomedia and pictometry - NOT REQUIRED`
 
 Used to enable cyclomedia or pictometry.
 
@@ -168,7 +166,7 @@ Used to enable cyclomedia or pictometry.
       enabled: true,
     },
 
-#### `greeting`
+#### `greeting - NOT REQUIRED`
 
 Used to set the text which fills the topic panel when the app starts.
 
@@ -189,7 +187,7 @@ Used to set the text which fills the topic panel when the app starts.
       ',
     },
 
-#### `transforms`
+#### `transforms - NOT REQUIRED`
 
 Used to write transforms used by other components.
 
@@ -217,7 +215,7 @@ Used to write transforms used by other components.
       },
     },
 
-#### `dataSources`
+#### `dataSources - REQUIRED`
 
 Defines APIs used to pull data and related records for an address.
 
@@ -247,7 +245,7 @@ Defines APIs used to pull data and related records for an address.
       }
     },
 
-#### `topics`
+#### `topics - REQUIRED`
 
 Defines topics to be rendered in the topic panel. This takes an array of objects.
 
