@@ -36,12 +36,12 @@ Right now the only "opt" that Mapboard allows to be passed to the baseconfig is 
 
 A base configuration file should include the following objects:
 
-* [Geocoder](baseconfig_Geocoder)
-* [Basemaps](https://github.com/CityOfPhiladelphia/mapboard/wiki/baseconfig_Basemaps)
-* [Imagery Types](https://github.com/CityOfPhiladelphia/mapboard/wiki/baseconfig_Imagery-Types)
-* [TiledLayers](https://github.com/CityOfPhiladelphia/mapboard/wiki/baseconfig_Tiled-Layers)
-* [Dynamic Map Layers](https://github.com/CityOfPhiladelphia/mapboard/wiki/baseconfig_Dynamic-Map-Layers)
-* [Feature Layers](https://github.com/CityOfPhiladelphia/mapboard/wiki/baseconfig_Feature-Layers)
-* [Tools](https://github.com/CityOfPhiladelphia/mapboard/wiki/baseconfig_Tools)
+* [Geocoder](Geocoder)
+* [Basemaps](https://github.com/CityOfPhiladelphia/mapboard/wiki/Basemaps)
+* [Imagery Types](https://github.com/CityOfPhiladelphia/mapboard/wiki/Imagery-Types)
+* [TiledLayers](https://github.com/CityOfPhiladelphia/mapboard/wiki/Tiled-Layers)
+* [Dynamic Map Layers](https://github.com/CityOfPhiladelphia/mapboard/wiki/Dynamic-Map-Layers)
+* [Feature Layers](https://github.com/CityOfPhiladelphia/mapboard/wiki/Feature-Layers)
+* [Tools](https://github.com/CityOfPhiladelphia/mapboard/wiki/Tools)
 * Cyclomedia
 * Pictometry
