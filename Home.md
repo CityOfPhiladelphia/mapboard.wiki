@@ -26,7 +26,7 @@ The following pages include details and links to further details in other librar
 
 ### [Topic Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Topic-Panel)
 
-### [Map Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel
+### [Map Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
 
 ## Behind the Scenes
 
