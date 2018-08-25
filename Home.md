@@ -32,6 +32,6 @@ The following pages include details and links to further details in other librar
 
 Mapboard uses components and functions from other libraries created by the City of Philadelphia, including:
 
-* #### [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping) - see the [wiki](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki) here
-* #### [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps) - see the [wiki](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki) here
-* #### [phila-vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch) - see the [wiki](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki) here
+* #### [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping) - see the [wiki here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+* #### [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps) - see the [wiki here](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki)
+* #### [phila-vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch) - see the [wiki here](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki)
