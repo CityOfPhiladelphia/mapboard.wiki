@@ -8,6 +8,8 @@ The map panel is an interactive map for 1) navigating to an address and 2) displ
 
 The topic panel is used to display sections of data grouped by subject matter into "topics". A topic could be property ownership, building permits, nearby schools, or recent crime in the area.
 
+Using the Mapboard framework to create a mapping app or drop-in is done by creating a config file (main.js), or pair of config files (main.js and a base config).  All instructions for how to create this configuration are below.
+
 ## Tutorials
 
 The following tutorials will walk you through the basic steps of adding a Mapboard component to existing applications:
@@ -23,6 +25,8 @@ The following tutorials will walk you through the basic steps of adding a Mapboa
 The following pages include details and links to further details in other libraries about how to include components in your Mapboard instance:
 
 ### [Base Configuration](https://github.com/CityOfPhiladelphia/mapboard/wiki/Base-Configuration)
+
+### [main.js](https://github.com/CityOfPhiladelphia/mapboard/wiki/main.js)
 
 ### [Topic Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Topic-Panel)
 

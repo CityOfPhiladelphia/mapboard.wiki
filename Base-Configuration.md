@@ -1,5 +1,7 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 
+If multiple people in your organization may want to use mapboard to make mapping apps, they will probably want to use many of the same aspects of a map, or same datasets. Creating a base configuration file which multiple apps can link to removes the need to define basemaps, data sources, and other frequently-used options in every application.
+
 A base configuration file should include the following objects:
 
 * [Geocoder](Geocoder)

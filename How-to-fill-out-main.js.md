@@ -2,7 +2,7 @@
 
 ## Configuration
 
-Mapboard provides a library of options and pre-built components for displaying your data.
+Mapboard automatically imports a few libraries of options and pre-built components for displaying your data.  You can simply write a configuration file which lists the components and options that you want.
 
 ### Required options
 
