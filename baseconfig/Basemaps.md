@@ -3,6 +3,20 @@
 
 ### Basemaps
 
+Your basemaps object includes objects for each map that you want to include.
+
+Basemaps must be ArcGIS MapServers, hosted in ArcGIS Online (AGO) or a local instance of ArcGIS Server.
+
+### Parameters
+#### url: the URL for the MapServer
+#### type: there are 3
+
+* url: the URL for the MapServer
+* type: there are 3
+  * test
+  * test2
+
+
 Example:
 
       basemaps: {
