@@ -8,12 +8,6 @@ The map panel is an interactive map for 1) navigating to an address and 2) displ
 
 The topic panel is used to display sections of data grouped by subject matter into "topics". A topic could be property ownership, building permits, nearby schools, or recent crime in the area.
 
-Mapboard uses components and functions from other libraries created by the City of Philadelphia, including:
-
-* #### [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping)
-* #### [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)
-* #### [phila-vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch)
-
 ## Tutorials
 
 The following tutorials will walk you through the basic steps of adding a Mapboard component to existing applications:
@@ -32,4 +26,12 @@ The following pages include details and links to further details in other librar
 
 ### [Topic Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Topic-Panel)
 
-### [Map Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
+### [Map Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel
+
+## Behind the Scenes
+
+Mapboard uses components and functions from other libraries created by the City of Philadelphia, including:
+
+* #### [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping) - [wiki](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+* #### [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps) - [wiki](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki)
+* #### [phila-vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch) - [wiki](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki)
