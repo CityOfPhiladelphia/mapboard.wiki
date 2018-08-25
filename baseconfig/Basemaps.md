@@ -12,7 +12,7 @@ The name of a layer object (other than for featuremaps) comes from the parameter
 
 #### Parameters
 * url: the URL for the MapServer
-* type: there is a division between 2 ways basemaps are used, and there are as many "types" as you want
+* type: there is a division between 2 ways basemaps are used, and there are as many "imagery types" ("types") as you want
   * 1:
     * featuremap - a typical drawn basemap
   * 2:
