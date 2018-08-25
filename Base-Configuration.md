@@ -2,7 +2,9 @@
 
 If multiple people in your organization may want to use Mapboard to make mapping apps, they will probably want to use many of the same aspects of a map, or same datasets. Creating a base configuration file which multiple apps can link to removes the need to define basemaps, data sources, and other frequently-used options in every application.
 
-Instead of containing a simple js object, a base configuration must contain an immediately-invoked function expression (IIFE) which contains a js object.  The top of your base configuration may start:
+Instead of containing a simple js object, a base configuration must contain an immediately-invoked function expression (IIFE) which contains a js object.  This allows us to pass values from the config to the baseconfig, as "opts."
+
+The top of your base configuration may start:
 
     (function () {
       return function (opts) {
@@ -28,6 +30,8 @@ and the bottom may look like this:
         };
       }
     })();
+
+Right now the only "opt" that Mapboard allows to be passed to the baseconfig is the gatekeeperKey, but others could be added.
 
 
 A base configuration file should include the following objects:
