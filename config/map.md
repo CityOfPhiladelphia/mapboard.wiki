@@ -11,7 +11,4 @@ Used to append more options to the map object which should primarily be held in 
       imagery: {
         enabled: true
       },
-      historicBasemaps: {
-        enabled: true
-      },
     },
