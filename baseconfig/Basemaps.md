@@ -19,7 +19,7 @@ The name of a layer object (other than for featuremaps) comes from the parameter
     * imagery - an image
     * historic - a historic map
     * anything else you want, BUT USE LOWERCASE ONLY IN THE NAME
-
+Whatever you add here, you have to add to [Imagery Types](https://github.com/CityOfPhiladelphia/mapboard/wiki/Imagery-Types).
 
 featuremaps correspond to different topics, and come on as their corresponding topics are activated
 imagery, historic maps, and any other type you create, are incorporated automatically into the BasemapSelectControl
