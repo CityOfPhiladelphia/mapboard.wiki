@@ -7,14 +7,22 @@ Your basemaps object includes objects for each map that you want to include.
 
 Basemaps must be ArcGIS MapServers, hosted in ArcGIS Online (AGO) or a local instance of ArcGIS Server.
 
+### Name
+The name of a layer object (other than for featuremaps) comes from the parameters, which are described below.  The name HAS to be the type (ALL IN LOWERCASE) and then the label, with no space between them.  For instance 'imagery2017', or 'historic1860'.
+
 #### Parameters
 * url: the URL for the MapServer
-* type: there are 3 types
-  * featuremap - a typical drawn basemap
-  * imagery - an image
-  * historic - a historic map
+* type: there is a division between 2 ways basemaps are used, and there are as many "types" as you want
+  * 1:
+    * featuremap - a typical drawn basemap
+  * 2:
+    * imagery - an image
+    * historic - a historic map
+    * anything else you want, BUT USE LOWERCASE ONLY IN THE NAME
+
+
 featuremaps correspond to different topics, and come on as their corresponding topics are activated
-imagery and historic maps are incorporated automatically into the BasemapSelectControl
+imagery, historic maps, and any other type you create, are incorporated automatically into the BasemapSelectControl
 
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/BasemapSelectControl.JPG)
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/BasemapSelectControl_02.JPG)
