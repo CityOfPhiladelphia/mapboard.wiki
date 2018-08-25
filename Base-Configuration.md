@@ -1,6 +1,34 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 
-If multiple people in your organization may want to use mapboard to make mapping apps, they will probably want to use many of the same aspects of a map, or same datasets. Creating a base configuration file which multiple apps can link to removes the need to define basemaps, data sources, and other frequently-used options in every application.
+If multiple people in your organization may want to use Mapboard to make mapping apps, they will probably want to use many of the same aspects of a map, or same datasets. Creating a base configuration file which multiple apps can link to removes the need to define basemaps, data sources, and other frequently-used options in every application.
+
+Instead of containing a simple js object, a base configuration must contain an immediately-invoked function expression (IIFE) which contains a js object.  The top of your base configuration may start:
+
+    (function () {
+      return function (opts) {
+        return {
+          geocoder: {
+            url: function (input) {
+              var inputEncoded = encodeURIComponent(input);
+              return '//api.phila.gov/ais/v1/search/' + inputEncoded;
+            },
+            params: {
+              gatekeeperKey: opts.gatekeeperKey,
+              include_units: true,
+            },
+          },
+          map: {
+            center: [-75.163471, 39.953338]...
+
+and the bottom may look like this:
+
+    ...carto: {
+            baseUrl: '//phl.carto.com/api/v2/sql',
+          },
+        };
+      }
+    })();
+
 
 A base configuration file should include the following objects:
 
