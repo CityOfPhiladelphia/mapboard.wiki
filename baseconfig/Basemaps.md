@@ -16,6 +16,7 @@ Basemaps must be ArcGIS MapServers, hosted in ArcGIS Online (AGO) or a local ins
 featuremaps correspond to different topics, and come on as their corresponding topics are activated
 imagery and historic maps are incorporated automatically into the BasemapSelectControl
 
+![](https://s3.amazonaws.com/mapboard-images/MapPanel/BasemapSelectControl.JPG)
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/BasemapSelectControl_02.JPG)
 
 * tiledLayers:
