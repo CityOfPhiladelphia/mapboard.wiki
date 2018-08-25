@@ -2,3 +2,16 @@
 ### [Back to main.js page](https://github.com/CityOfPhiladelphia/mapboard/wiki/main.js)
 
 ## map Configuration
+
+Used to append more options to the map object which should primarily be held in a base config, but which are highly specific to the current app.
+
+    map: {
+      defaultBasemap: 'pwd',
+      defaultIdentifyFeature: 'address-marker',
+      imagery: {
+        enabled: true
+      },
+      historicBasemaps: {
+        enabled: true
+      },
+    },

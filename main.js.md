@@ -6,6 +6,11 @@ main.js contains all of the final configuration specific to the app that you are
 
 ### Required options
 * [baseConfig](https://github.com/CityOfPhiladelphia/mapboard/wiki/config_baseconfig)
+* [gatekeeperKey](https://github.com/CityOfPhiladelphia/mapboard/wiki/config_gatekeeperKey)
+* [components](https://github.com/CityOfPhiladelphia/mapboard/wiki/config_components)
+* [parcels](https://github.com/CityOfPhiladelphia/mapboard/wiki/config_parcels)
+* [dataSources](https://github.com/CityOfPhiladelphia/mapboard/wiki/config_dataSources)
+* [topics](https://github.com/CityOfPhiladelphia/mapboard/wiki/config_topics)
 
 
 ### Non-required options
