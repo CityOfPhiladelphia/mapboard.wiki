@@ -27,7 +27,7 @@ imagery, historic maps, and any other type you create, are incorporated automati
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/BasemapSelectControl.JPG)
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/BasemapSelectControl_02.JPG)
 
-* tiledLayers:
+* tiledLayers: list the other layers you want to turn on with this layer
 * label:
 * year:
 * attribution:

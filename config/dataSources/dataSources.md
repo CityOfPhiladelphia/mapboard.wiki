@@ -5,6 +5,12 @@
 
 Defines APIs used to pull data and related records for an address.
 
+There are 4 kinds of dataSource retrievals:
+* [http-get](https://github.com/CityOfPhiladelphia/mapboard/wiki/http-get)
+* [http-get-nearby](https://github.com/CityOfPhiladelphia/mapboard/wiki/http-get-nearby)
+
+
+Example:
     dataSources: {
       // each source has a unique key, e.g. `opa`
       opa: {
