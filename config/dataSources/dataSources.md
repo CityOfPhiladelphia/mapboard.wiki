@@ -3,7 +3,7 @@
 
 ## dataSources Configuration
 
-The dataSources section of main.js defines APIs used to pull data and related records for an address.
+The dataSources section of main.js is where you enter APIs where you will get data and related records for an address.
 
 There are different kinds of dataSource retrievals:
 * [http-get](https://github.com/CityOfPhiladelphia/mapboard/wiki/http-get)
@@ -11,6 +11,7 @@ There are different kinds of dataSource retrievals:
 * [esri](https://github.com/CityOfPhiladelphia/mapboard/wiki/esri)
 * [esri-nearby](https://github.com/CityOfPhiladelphia/mapboard/wiki/esri-nearby)
 
+For instance, Office of Property Assessment (OPA) data for the City of Philadelphia can be accessed through the API with the URL 'https://data.phila.gov/resource/w7rb-qrn8.json'.  To make an 'ajax' call to this URL, you can create a dataSource (which you could call 'opa'), and give it a 'type' of 'http-get' (the generic type for a general 'ajax' call), and a 'url' of the URL above.
 
 Example:
 
