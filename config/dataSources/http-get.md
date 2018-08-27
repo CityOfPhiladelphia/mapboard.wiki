@@ -4,6 +4,10 @@
 
 ## http-get dataSources
 
+'http-get' is the most generic type of dataSource retrieval, and should be used for any simple ajax call which returns json data.
+
+You can add parameters to the ajax call by adding them to 'options-params' in the config.
+
 Example:
 
     dataSources: {
