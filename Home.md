@@ -10,6 +10,16 @@ The topic panel is used to display sections of data grouped by subject matter in
 
 Using the Mapboard framework to create a mapping app or drop-in is done by creating a config file (main.js), or pair of config files (main.js and a base config).  All instructions for how to create this configuration are below.
 
+## Main Ideas
+
+Mapboard is for creating apps that present data related to a single address - a user searches for an address with the address bar, or clicks on a parcel on the map, and data about that address is returned.  Since the ability to click on parcels is the main function of the map, a developer using Mapboard is not given the option of putting other objects on the map that are clickable.
+
+### layers vs dataSources
+
+A developer can set up a Mapboard app with a map layer, and legend for that layer, showing vector data that spans the entire city - the points, lines, or polygons will show on the map.  However, the shapes will not be clickable, and there will be no way to show data about the individual features in the topics panel.
+
+Alternatively, you can add a spatial data as a dataSource.  If you do so, every piece of data will be stored in the app's state.  Since the Mapboard framework is about data individual addresses, and adding citywide data (not related to the geocoded address) as a dataSource could add thousands of data points to the state (which would bog the app down), there is no way to do so.  You CAN add 'nearby' points, lines, or polygons (measured in feet) as a dataSource, using dataSources with type 'http-get-nearby' or 'esri-nearby'.  In these cases, all features found will show on the map and be usable as data in the topics panel.
+
 ## Tutorials
 
 The following tutorials will walk you through the basic steps of adding a Mapboard component to existing applications:

@@ -2,7 +2,7 @@
 ### [Back to main.js page](https://github.com/CityOfPhiladelphia/mapboard/wiki/main.js)
 ### [Back to dataSources page](https://github.com/CityOfPhiladelphia/mapboard/wiki/dataSources)
 
-## http-get dataSources
+## http-get type dataSources
 
 The 'http-get' type for dataSources retrieval is the most generic type of dataSource retrieval, and should be used for any simple 'ajax' call which returns json data.
 

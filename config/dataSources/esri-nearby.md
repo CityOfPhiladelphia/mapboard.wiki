@@ -2,7 +2,7 @@
 ### [Back to main.js page](https://github.com/CityOfPhiladelphia/mapboard/wiki/main.js)
 ### [Back to dataSources page](https://github.com/CityOfPhiladelphia/mapboard/wiki/dataSources)
 
-## esri-nearby dataSources
+## esri-nearby type dataSources
 
 The 'esri-nearby' type for dataSources retrieval is for querying spatial data that IS stored in an ESRI product like ArcGIS Online or ArcGIS Server.  
 

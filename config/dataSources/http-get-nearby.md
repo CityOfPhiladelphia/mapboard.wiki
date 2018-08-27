@@ -2,7 +2,7 @@
 ### [Back to main.js page](https://github.com/CityOfPhiladelphia/mapboard/wiki/main.js)
 ### [Back to dataSources page](https://github.com/CityOfPhiladelphia/mapboard/wiki/dataSources)
 
-## http-get-nearby dataSources
+## http-get-nearby type dataSources
 
 The 'http-get-nearby' type for dataSources retrieval is for querying spatial data that IS NOT stored in an ESRI product like ArcGIS Online or ArcGIS Server.  It works with Carto.
 
