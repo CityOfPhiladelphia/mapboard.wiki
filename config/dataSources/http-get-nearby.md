@@ -8,14 +8,14 @@ The 'http-get-nearby' type for dataSources retrieval is for querying spatial dat
 
 There is a limited set of options that you can put in:
 
-|option|what it does|
-|---|---|
-|table||
-|dateMinNum||
-|dateMinType||
-|dateField||
-|successFn||
-|distances||
+|option|definition|required?|
+|---|---|---|
+|table|the exact Carto table name|Yes|
+|dateMinNum|the number of days, months, or years to look back|No|
+|dateMinType|'day' or 'month or 'year'|Yes if dateMinNum is used, otherwise No|
+|dateField|the exact date field name|Yes if dateMinNum is used, otherwise No|
+|successFn||No|
+|distances|the distance from the geocoded address to search|No|
 
 It finds the features of the dataset you are querying which are within a distance of the current geocoded address.  If you do not put in a "distances" option, it uses 250 feet.
 
@@ -31,7 +31,6 @@ NonBundled Project Example:
           dateMinNum: 1,
           dateMinType: 'year',
           dateField: 'dispatch_date',
-          params: {},
         }
       }
     }
@@ -47,6 +46,5 @@ Bunded Project Example:
         dateMinNum: 1,
         dateMinType: 'year',
         dateField: 'dispatch_date',
-        params: {},
       }
     }
