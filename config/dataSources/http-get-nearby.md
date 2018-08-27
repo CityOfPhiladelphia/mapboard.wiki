@@ -9,6 +9,7 @@ The 'http-get-nearby' type for dataSources retrieval is for querying spatial dat
 There is a limited set of options that you can put in:
 
 |option|what it does|
+|---|---|
 |table||
 |dateMinNum||
 |dateMinType||
