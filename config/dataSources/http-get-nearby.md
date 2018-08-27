@@ -6,6 +6,16 @@
 
 The 'http-get-nearby' type for dataSources retrieval is for querying spatial data that IS NOT stored in an ESRI product like ArcGIS Online or ArcGIS Server.  It works with Carto.
 
+There is a limited set of options that you can put in:
+
+|option|what it does|
+|table||
+|dateMinNum||
+|dateMinType||
+|dateField||
+|successFn||
+|distances||
+
 It finds the features of the dataset you are querying which are within a distance of the current geocoded address.  If you do not put in a "distances" option, it uses 250 feet.
 
 NonBundled Project Example:
