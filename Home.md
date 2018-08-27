@@ -14,7 +14,9 @@ Using the Mapboard framework to create a mapping app or drop-in is done by creat
 
 Mapboard is for creating apps that present data related to a single address - a user searches for an address with the address bar, or clicks on a parcel on the map, and data about that address is returned.  Since the ability to click on parcels is the main function of the map, a developer using Mapboard is not given the option of putting other objects on the map that are clickable.
 
-### layers vs dataSources
+### map layers vs dataSources
+
+2 of the main sections of an individual Mapboard app's config are map layers and dataSources.
 
 A developer can set up a Mapboard app with a map layer, and legend for that layer, showing vector data that spans the entire city - the points, lines, or polygons will show on the map.  However, the shapes will not be clickable, and there will be no way to show data about the individual features in the topics panel.
 
