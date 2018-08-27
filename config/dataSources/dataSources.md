@@ -3,9 +3,9 @@
 
 ## dataSources Configuration
 
-Defines APIs used to pull data and related records for an address.
+The dataSources section of main.js defines APIs used to pull data and related records for an address.
 
-There are 4 kinds of dataSource retrievals:
+There are different kinds of dataSource retrievals:
 * [http-get](https://github.com/CityOfPhiladelphia/mapboard/wiki/http-get)
 * [http-get-nearby](https://github.com/CityOfPhiladelphia/mapboard/wiki/http-get-nearby)
 * [esri](https://github.com/CityOfPhiladelphia/mapboard/wiki/esri)
