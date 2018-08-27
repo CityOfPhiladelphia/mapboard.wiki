@@ -11,6 +11,7 @@ There are 4 kinds of dataSource retrievals:
 
 
 Example:
+
     dataSources: {
       // each source has a unique key, e.g. `opa`
       opa: {
