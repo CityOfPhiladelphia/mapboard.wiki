@@ -4,11 +4,11 @@
 
 ## http-get dataSources
 
-'http-get' is the most generic type of dataSource retrieval, and should be used for any simple ajax call which returns json data.
+The 'http-get' type for dataSources retrieval is the most generic type of dataSource retrieval, and should be used for any simple 'ajax' call which returns json data.
 
-You can add parameters to the ajax call by adding them to 'options-params' in the config.
+You can add parameters to the 'ajax' call by adding them to 'options-params' in the config.
 
-Example:
+NonBundled Project Example:
 
     dataSources: {
       // each source has a unique key, e.g. `opa`
@@ -35,3 +35,19 @@ Example:
         }
       }
     },
+
+Bundled Project Example:
+
+    export default {
+      id: 'opa',
+      type: 'http-get',
+      url: 'https://data.phila.gov/resource/w7rb-qrn8.json',
+      options: {
+        params: {
+          parcel_number: function(feature) { return feature.properties.opa_account_num; }
+        },
+        success: function(data) {
+          return data[0];
+        }
+      }
+    }
