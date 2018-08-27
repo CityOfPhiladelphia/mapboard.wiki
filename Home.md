@@ -18,7 +18,7 @@ Mapboard is for creating apps that present data related to a single address - a 
 
 A developer can set up a Mapboard app with a map layer, and legend for that layer, showing vector data that spans the entire city - the points, lines, or polygons will show on the map.  However, the shapes will not be clickable, and there will be no way to show data about the individual features in the topics panel.
 
-Alternatively, you can add a spatial data as a dataSource.  If you do so, every piece of data will be stored in the app's state.  Since the Mapboard framework is about data individual addresses, and adding citywide data (not related to the geocoded address) as a dataSource could add thousands of data points to the state (which would bog the app down), there is no way to do so.  You CAN add 'nearby' points, lines, or polygons (measured in feet) as a dataSource, using dataSources with type 'http-get-nearby' or 'esri-nearby'.  In these cases, all features found will show on the map and be usable as data in the topics panel.
+Alternatively, you can add a spatial data as a dataSource.  If you do so, every piece of data will be stored in the app's state.  Since the Mapboard framework is about data related to individual addresses, and adding citywide data (not related to the geocoded address) as a dataSource could add thousands of data points to the state (which would bog the app down), there is no way to do so.  You CAN add 'nearby' points, lines, or polygons (measured in feet) as a dataSource, using dataSources with type 'http-get-nearby' or 'esri-nearby'.  In these cases, all features found will show on the map and be usable as data in the topics panel.
 
 ## Tutorials
 
