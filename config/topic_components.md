@@ -35,6 +35,7 @@ Each component contains named placeholders, called *slots*, that tell Mapboard h
 ![](https://s3.amazonaws.com/mapboard-images/TopicPanel/Topic_02.JPG)
 
 Example:
+
     topics: [
       {
         key: 'property-assessments',
