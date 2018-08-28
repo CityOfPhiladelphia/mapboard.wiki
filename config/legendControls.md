@@ -24,7 +24,6 @@ Example:
           topics: ['water'],
           showWithBaseMapOnly: false
         },
-        // TODO give these an id instead of using the label as a key
         data: {
           'Roof': {
             'background-color': '#FEFF7F',
