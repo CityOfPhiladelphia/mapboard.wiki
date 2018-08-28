@@ -3,8 +3,21 @@
 
 ## topics Configuration
 
-Defines topics to be rendered in the topic panel. This takes an array of objects.
+Defines [Topics](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic) to be rendered in the topic panel. This takes an array of objects.
 
+![](https://s3.amazonaws.com/mapboard-images/TopicPanel/Topic_01.JPG)
+
+|param|definition|
+|---|---|
+|key||
+|icon||
+|label||
+|dataSources||
+|identifyFeature||
+|parcels||
+|components||
+
+Example:
     topics: [
       {
         // a unique key for the topic
