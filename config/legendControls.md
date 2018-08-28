@@ -5,6 +5,9 @@
 
 Used to set up [LegendControls](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/LegendControl) for topics which include overlay layers.
 
+![](https://s3.amazonaws.com/mapboard-images/MapPanel/LegendControl_01.JPG)
+![](https://s3.amazonaws.com/mapboard-images/MapPanel/LegendControl_02.JPG)
+
 ### Options
 
 |options|definition|
