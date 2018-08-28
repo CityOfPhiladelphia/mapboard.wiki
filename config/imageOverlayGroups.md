@@ -3,7 +3,7 @@
 
 ## imageOverlayGroups Configuration
 
-##UNDER CONSTRUCTION
+## UNDER CONSTRUCTION
 
 This one is not fully available to Mapboard apps yet.
 
