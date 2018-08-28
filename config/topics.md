@@ -29,7 +29,7 @@ Example:
         // the full name of the topic
         label: 'Property Assessments',
         // keys for all of the data sources required for this topic (see
-        `dataSources` option above).
+        dataSources option).
         dataSources: ['opa'],
         // the key for the basemap to show with this topic. basemaps are
         // usually defined in the base config file.
