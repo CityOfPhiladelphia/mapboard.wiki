@@ -37,7 +37,7 @@ First, define a transform or transforms (or just steal all the ones already writ
       },
     },
 
-Second, when creating topcis, when creating components within the topics such as a [Vertical Table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Vertical-Table) or a [Horizontal Table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Horizontal-Table), use the transforms like so:
+Second, when creating topics, when creating components within the topics such as a [Vertical Table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Vertical-Table) or a [Horizontal Table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Horizontal-Table), use the transforms like so:
 
     {
       type: 'vertical-table',
