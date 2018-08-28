@@ -3,7 +3,11 @@
 
 ## topic components Configuration
 
-Topics are made up of *components* that can be configured to display data in various formats. Some examples are:
+Topics are made up of *components* that can be configured to display data in various formats.
+
+![](https://s3.amazonaws.com/mapboard-images/TopicPanel/Topic_02.JPG)
+
+Some examples examples of components are:
 
 * [horizontal-table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Horizontal-Table): header at top, multiple rows below
 * [vertical-table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Vertical-Table): header on the left, single row of data on the right
@@ -30,9 +34,6 @@ Each component contains named placeholders, called *slots*, that tell Mapboard h
         }
       }
     }
-
-
-![](https://s3.amazonaws.com/mapboard-images/TopicPanel/Topic_02.JPG)
 
 Example:
 
