@@ -2,9 +2,11 @@
 
 ### Topic Panel
 
+The topic panel shows a set of topics, each of which has a set of config parameters, and a list of components.
+
 ![](https://s3.amazonaws.com/mapboard-images/TopicPanel/TopicPanel.JPG)
 
-#### Components -- from the repo [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)
+#### Topic Components -- from the repo [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)
 
 * [Topic](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic)
 * [Topic Set](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicSet)
