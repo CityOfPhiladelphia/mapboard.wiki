@@ -52,18 +52,18 @@ Second, when creating topcis, when creating components within the topics such as
             value: function(state, item) {
               return item.properties.ORIG_DATE;
             },
-            **transforms: [
+            transforms: [
               'date'
-            ]**
+            ]
           },
           {
             label: 'Perimeter',
             value: function (state, item) {
               return (item.properties || {})['TURF_PERIMETER'];
             },
-            **transforms: [
+            transforms: [
               'integer',
               'prettyNumber',
               'feet',
-            ]**
+            ]
           },
