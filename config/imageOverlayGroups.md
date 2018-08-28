@@ -3,7 +3,8 @@
 
 ## imageOverlayGroups Configuration
 
-UNDER CONSTRUCTION
+##UNDER CONSTRUCTION
+
 This one is not fully available to Mapboard apps yet.
 
 If you want to include image overlay layers which are NOT included in the [BasemapSelectControl](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/BasemapSelectControl), but are instead called by buttons in the topics panel, use an imageOverlayGroup.
