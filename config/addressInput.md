@@ -13,15 +13,17 @@ If the developer uses Mapboard to create an app with only a topics panel, or if 
 
 ![](https://s3.amazonaws.com/mapboard-images/TopicPanel/AddressInput_03.JPG)
 
-Note that some of which are only used if the map is not included or hidden:
+### Options
 
-|option|definition|
-|---|---|
-|width|sets the width|
-|position|sets the position|
-|autocompleteEnabled||
-|autocompleteMax||
-|placeholder||
+Note that some of these options are only used if the map is not included or hidden:
+
+|option|definition|only for topic panel|required?|
+|---|---|---|---|
+|width|sets the width|true|no, default is 350px|
+|position|sets the position, options are left, right, center|true|no, default is right|
+|autocompleteEnabled|turns on autocomplete|false|no, default is false|
+|autocompleteMax|if autocomplete is turned on, sets max number of suggestions|false|no|
+|placeholder|sets the placeholder text|false|no, default is "Search the map"|
 
 Example:
 
