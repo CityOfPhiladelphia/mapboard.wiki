@@ -8,3 +8,7 @@ Used to enable geolocation for location of the person using the app.
     geolocation: {
       enabled: false
     },
+
+This will place the [Location Control](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/LocationControl) in the bottomright control corner, and, if clicked, will put a [Circle Marker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CircleMarker) on the map.
+
+![](https://s3.amazonaws.com/mapboard-images/MapPanel/LocationControl_02.JPG)
