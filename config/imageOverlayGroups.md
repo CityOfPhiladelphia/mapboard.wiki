@@ -9,6 +9,17 @@ If you want to include image overlay layers which are NOT included in the [Basem
 
 Example:
 
+1st create a datasource where the url is the image layer URL:
+
+    export default {
+      id: 'regmaps',
+      type: 'esri',
+      url: '//services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/MASTERMAPINDEX/FeatureServer/0',
+      deps: ['parcels.dor'],
+      ...
+
+2nd, include the imageOverlayGroups object:
+
     imageOverlayGroups: {
       regmaps: {
         items: function(state) {
@@ -16,3 +27,7 @@ Example:
         }
       }
     },
+
+3rd, add the following to the topic that you want to control the image overlays from:
+
+    imageOverlayGroup: 'regmaps',
