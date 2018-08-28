@@ -11,7 +11,7 @@ To do so, you can use transforms, which, as the components are built, allows the
 
 Example:
 
-First, define a transform or transforms:
+First, define a transform or transforms (or just steal all the ones already written from [Atlas](https://github.com/CityOfPhiladelphia/atlas/blob/master/src/general/transforms.js)):
 
     transforms: {
       currency: {
