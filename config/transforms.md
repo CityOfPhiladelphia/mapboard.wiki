@@ -3,7 +3,15 @@
 
 ## transforms Configuration
 
-Used to write transforms used by other components.
+When you pull in data from APIs to the dataSources, many of the data fields will not be formatted as you will want to present them in tables and other components.
+
+For instance, if a table show amounts of money, or dates, you may want to format the value as such even if in the dataSource it is not formatted.
+
+To do so, you can use transforms, which, as the components are built, allows them to do on-the-fly formatting.
+
+Example:
+
+First, define a transform or transforms:
 
     transforms: {
       currency: {
@@ -28,3 +36,34 @@ Used to write transforms used by other components.
         }
       },
     },
+
+Second, when creating topcis, when creating components within the topics such as a [Vertical Table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Vertical-Table) or a [Horizontal Table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Horizontal-Table), use the transforms like so:
+
+    {
+      type: 'vertical-table',
+      options: {
+        nullValue: 'None',
+      },
+      slots: {
+        title: 'Parcel Details',
+        fields: [
+          {
+            label: 'Origination Date',
+            value: function(state, item) {
+              return item.properties.ORIG_DATE;
+            },
+            **transforms: [
+              'date'
+            ]**
+          },
+          {
+            label: 'Perimeter',
+            value: function (state, item) {
+              return (item.properties || {})['TURF_PERIMETER'];
+            },
+            **transforms: [
+              'integer',
+              'prettyNumber',
+              'feet',
+            ]**
+          },
