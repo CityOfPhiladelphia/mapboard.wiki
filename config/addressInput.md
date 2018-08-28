@@ -5,6 +5,9 @@
 
 Used to set options for the addressInput, some of which are only used if the map is not included or hidden.
 
+![](https://s3.amazonaws.com/mapboard-images/MapPanel/MapAddressInput_02.JPG)
+![](https://s3.amazonaws.com/mapboard-images/TopicPanel/AddressInput_03.JPG)
+
     addressInput: {
       width: 415,
       position: 'right',

@@ -5,8 +5,6 @@
 
 Used to set up legends for topics which include layers.
 
-![](https://s3.amazonaws.com/mapboard-images/MapPanel/MapAddressInput_02.JPG)
-![](https://s3.amazonaws.com/mapboard-images/TopicPanel/AddressInput_03.JPG)
 
     legendControls: {
       water: {
