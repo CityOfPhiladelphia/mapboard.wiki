@@ -3,8 +3,17 @@
 
 ## legendControls Configuration
 
-Used to set up legends for topics which include layers.
+Used to set up [LegendControls](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/LegendControl) for topics which include overlay layers.
 
+### Options
+
+|options|definition|
+|---|---|
+|topics||
+|showWithBaseMapOnly||
+
+
+Example:
 
     legendControls: {
       water: {
