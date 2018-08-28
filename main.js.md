@@ -11,6 +11,7 @@ main.js contains all of the final configuration specific to the app that you are
 * [parcels](https://github.com/CityOfPhiladelphia/mapboard/wiki/parcels)
 * [dataSources](https://github.com/CityOfPhiladelphia/mapboard/wiki/dataSources)
 * [topics](https://github.com/CityOfPhiladelphia/mapboard/wiki/topics)
+  * [topic components](https://github.com/CityOfPhiladelphia/mapboard/wiki/topic_components)
 
 
 ### Non-required options
