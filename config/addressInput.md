@@ -9,7 +9,7 @@ By default, if the developer sets up the app to use both the topics and map pane
 
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/MapAddressInput_02.JPG)
 
-If the developer uses Mapboard to create an app with only a topics panel, or if a users clicks the [FullScreenTopicsToggleTab](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/FullScreenTopicsToggleTab), the addressInput is placed in the topics panel:
+If the developer uses Mapboard to create an app with only a topics panel, or if a users clicks the [FullScreenTopicsToggleTab](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/FullScreenTopicsToggleTab), the addressInput is placed in the topics panel (if the map is only toggled-off, the addressInput will move back to the map when the user toggles it back on):
 
 ![](https://s3.amazonaws.com/mapboard-images/TopicPanel/AddressInput_03.JPG)
 
