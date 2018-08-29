@@ -70,10 +70,10 @@ To get started, you'll need to add the following tags to your HTML file.
     <script src="//cdnjs.cloudflare.com/ajax/libs/accounting.js/0.4.1/accounting.min.js"></script>
 
     <!-- Mapboard -->
-    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-datafetch@0.0.9/dist/phila-vue-datafetch.js"></script>
-    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-mapping@1.0.2/dist/phila-vue-mapping.js"></script>
-    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-comps@1.0.3/dist/phila-vue-comps.js"></script>
-    <script src="//unpkg.com/@cityofphiladelphia/mapboard@3.0.2/dist/mapboard.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-datafetch@0.0.10/dist/phila-vue-datafetch.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-mapping@1.0.3/dist/phila-vue-mapping.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-comps@1.0.4/dist/phila-vue-comps.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/mapboard@3.0.3/dist/mapboard.js"></script>
 
 ### Versioning
 
