@@ -1,5 +1,21 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 
+## Starting out
+
+In a nonbundled main.js, start with the following text:
+
+    mapboard.default({
+
+    });
+
+In a bundled main.js, start with:
+
+    mapboard({
+
+    });
+
+In either case, in the gap, you have to add objects for each of the required options below (and you *can* add them for the non-required options too).
+
 ## Configuration
 
 main.js contains all of the final configuration specific to the app that you are creating.
