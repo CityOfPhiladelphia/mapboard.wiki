@@ -81,7 +81,7 @@ In a bundled project, your Mapboard pulls in the correct versions of phila-vue-c
 
 |Mapboard|phila-vue-mapping|phila-vue-comps|phila-vue-datafetch|
 |---|---|---|---|
-|3.0.3|1.0.3|1.0.4|0.0.10|
+|3.0.4|1.0.5|1.0.4|0.0.10|
 |3.0.2|1.0.2|1.0.3|0.0.9|
 |3.0.1|1.0.1|1.0.2|0.0.9|
 |3.0.0|1.0.0|1.0.0|0.0.9|
