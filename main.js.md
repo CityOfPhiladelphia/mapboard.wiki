@@ -14,7 +14,7 @@ In a bundled main.js, start with:
 
     });
 
-In either case, in the gap, you have to add objects for each of the required options below (and you *can* add them for the non-required options too).
+In either case, in the gap, you have to add parameters for each of the required options below (and you *can* add them for the non-required options too).
 
 ## Configuration
 
