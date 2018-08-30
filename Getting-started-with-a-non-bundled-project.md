@@ -9,7 +9,7 @@ You can see that code running as a site live [here](http://atlas-dev2.phila.gov.
 
 ## Setup
 
-As you can see in the [nonbundled branch of Atlas](https://github.com/CityOfPhiladelphia/atlas/tree/nonbundled) example, a nonbundled project is essentially just a folder containing "assets" (jpgs and things you want on your site), and 3 flat files:
+As you can see in the [nonbundled branch of Atlas](https://github.com/CityOfPhiladelphia/atlas/tree/nonbundled) example, a nonbundled project is essentially just a folder containing images (jpgs and things you want on your site), and 3 flat files:
 
 1. index.html
 2. main.js
