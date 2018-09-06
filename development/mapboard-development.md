@@ -2,6 +2,7 @@
 
 Development of mapboard is done using the [Git Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow).
 
+### Developing Locally
 Development of a site that uses mapboard (such as [Atlas](https://github.com/CityOfPhiladelphia/atlas)) sometimes requires making changes to mapboard and its City of Philadelphia dependencies ([phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps), [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping), and [phila-vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch)).  While developing a mapboard site (like Atlas), you can link to those projects locally on your computer like this:
 
     yarn link @cityofphiladelphia/mapboard
@@ -11,16 +12,18 @@ Development of a site that uses mapboard (such as [Atlas](https://github.com/Cit
 
 Linking projects locally allows changes you make to a different library, phila-vue-mapping for instance, to be run with the Atlas and mapboard projects on your computer in real time.
 
-However, if you want to push these changes to a development site (such as atlas-dev.phila.gov) to show them to other people, you have to follow one of these processes:
+## Pushing to a development site
+
+To push changes to a development site (such as atlas-dev.phila.gov), you have to follow one of these processes:
 
 ### If the change is to mapboard
 
 1. Make changes to the development branch or a feature branch of mapboard.
 2. Run `yarn build` to compile new files in the dist folder.
 3. Commit all changes (including the files in the dist folder) to that branch of the mapboard Github repo.
-4. Whatever way Atlas imports mapboard, change it to use the new mapboard commit:
+4. Change your mapboard import to use the new mapboard commit:
 
-if using a nonbundled project, in index.html use:
+**if using a nonbundled project, in index.html use:**
 
     <script src="//cdn.rawgit.com/CityOfPhiladelphia/mapboard/develop/dist/mapboard.js"></script>
 
@@ -28,7 +31,7 @@ or use the specfic commit:
 
     <script src="//cdn.rawgit.com/CityOfPhiladelphia/mapboard/1493903d1043ac16e83264fd3d349d02fef3c82b/dist/mapboard.js"></script>
 
-if using a bundled project, in package.json use:
+**if using a bundled project, in package.json use:**
 
     "dependencies": {
       "@cityofphiladelphia/mapboard": "https://github.com/CityOfPhiladelphia/mapboard#1493903d1043ac16e83264fd3d349d02fef3c82b",
