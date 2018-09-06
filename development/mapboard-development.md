@@ -20,7 +20,8 @@ Using the development branch or a feature branch of mapboard:
 1. Run `yarn build` to compile new files in the dist folder.
 2. Commit all changes (including the files in the dist folder) to that branch of the mapboard Github repo.
 3. Whatever way Atlas imports mapboard, change it to use the new mapboard commit:
-    * if using a nonbundled project, in index.html use:
+
+if using a nonbundled project, in index.html use:
 
     <script src="//cdn.rawgit.com/CityOfPhiladelphia/mapboard/develop/dist/mapboard.js"></script>
 
@@ -28,9 +29,7 @@ or use the specfic commit:
 
     <script src="//cdn.rawgit.com/CityOfPhiladelphia/mapboard/1493903d1043ac16e83264fd3d349d02fef3c82b/dist/mapboard.js"></script>
 
-
-
-    * if using a bundled project, in package.json use:
+if using a bundled project, in package.json use:
 
     "dependencies": {
       "@cityofphiladelphia/mapboard": "https://github.com/CityOfPhiladelphia/mapboard#1493903d1043ac16e83264fd3d349d02fef3c82b",
