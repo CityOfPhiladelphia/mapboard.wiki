@@ -43,9 +43,10 @@ or use the specfic commit:
 1. Make changes to the development branch or a feature branch of the mapboard dependency (such as phila-vue-mapping).
 2. Run `yarn build` on the dependency library to compile new files in the dist folder.
 3. Commit all changes (including the files in the dist folder) to the the dependency's Github repo (such as [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping))
-4. Set a mapboard branch (develop or a feature branch only) to use that commit.  Note - never do this in the master branch of mapboard.
+4. Set a mapboard branch (develop or a feature branch only) to use that commit.  
+      _Note - never do this in the master branch of mapboard!_
 
-So the mapboard master branch `package.json` will always look like this:
+The mapboard master branch `package.json` will always look like this:
 
     "dependencies": {
       "@cityofphiladelphia/phila-vue-comps": "1.0.4",
@@ -53,7 +54,7 @@ So the mapboard master branch `package.json` will always look like this:
       "@cityofphiladelphia/phila-vue-mapping": "1.0.5",
       ...
 
-But the mapboard develop branch `package.json` may look like this:
+But, for example, a mapboard develop branch set to use a specific commit of phila-vue-mapping would have a `package.json` that looks like this.
 
     "dependencies": {
       "@cityofphiladelphia/phila-vue-comps": "1.0.4",
