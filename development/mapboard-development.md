@@ -6,9 +6,12 @@ This is complicated by the fact that mapboard uses other currently evolving City
 
 However, if you want to push these changes to a development site to show them to other people, you have to either:
 
-1. Release a new patch or version of the dependency (such as [@cityofphiladelphia/phila-vue-mapping](https://www.npmjs.com/package/@cityofphiladelphia/phila-vue-mapping)) in npmjs.com, and set a mapboard branch (master, develop, or a feature branch) to use that release.
-2.  * Run `yarn build` on the dependency (such as phila-vue-comps).
-    * Commit changes to the the dependency's Github repo (such as [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping)), and set a mapboard branch (develop or a feature branch only) to use that commit.  Note - never do this in the master branch of mapboard.
+1.  * Release a new patch or version of the dependency (such as [@cityofphiladelphia/phila-vue-mapping](https://www.npmjs.com/package/@cityofphiladelphia/phila-vue-mapping)) in npmjs.com.
+    * Set a mapboard branch (master, develop, or a feature branch) to use that release.
+
+2.  * Run `yarn build` on the dependency (such as phila-vue-mapping) to compile new files in the dist folder.
+    * Commit all changes (including the files in the dist folder) to the the dependency's Github repo (such as [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping))
+    * Set a mapboard branch (develop or a feature branch only) to use that commit.  Note - never do this in the master branch of mapboard.
 
 So the mapboard master branch `package.json` will always look like this:
 
