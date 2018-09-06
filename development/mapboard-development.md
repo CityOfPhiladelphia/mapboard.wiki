@@ -2,14 +2,14 @@
 
 Development of mapboard is done using the [Git Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow).
 
-Development of a site that uses mapboard (such as [Atlas](https://github.com/CityOfPhiladelphia/atlas)) sometimes requires making changes to mapboard and its City of Philadelphia dependencies ([phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps), [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping), and [phila-vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch)).  While developing Atlas you can link to those projects locally on your computer:
+Development of a site that uses mapboard (such as [Atlas](https://github.com/CityOfPhiladelphia/atlas)) sometimes requires making changes to mapboard and its City of Philadelphia dependencies ([phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps), [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping), and [phila-vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch)).  While developing a mapboard site (like Atlas), you can link to those projects locally on your computer like this:
 
     yarn link @cityofphiladelphia/mapboard
     yarn link @cityofphiladelphia/phila-vue-comps
     yarn link @cityofphiladelphia/phila-vue-mapping
     yarn link @cityofphiladelphia/phila-vue-datafetch
 
-Then, for instance, changes you make to files in the phila-vue-mapping library will run with the Atlas and mapboard projects on your computer in real time.
+Linking projects locally allows changes you make to a different library, phila-vue-mapping for instance, to be run with the Atlas and mapboard projects on your computer in real time.
 
 However, if you want to push these changes to a development site (such as atlas-dev.phila.gov) to show them to other people, you have to follow one of these processes:
 
