@@ -6,8 +6,8 @@ This is complicated by the fact that mapboard uses other currently evolving City
 
 However, if you want to push these changes to a development site to show them to other people, you have to either:
 
-1. * Release a new patch or version of the dependency (such as [@cityofphiladelphia/phila-vue-mapping](https://www.npmjs.com/package/@cityofphiladelphia/phila-vue-mapping)) in npmjs.com.
-  * Set a mapboard branch (master, develop, or a feature branch) to use that release.
+1.  * Release a new patch or version of the dependency (such as [@cityofphiladelphia/phila-vue-mapping](https://www.npmjs.com/package/@cityofphiladelphia/phila-vue-mapping)) in npmjs.com.
+    * Set a mapboard branch (master, develop, or a feature branch) to use that release.
 
 
 2.  * Run `yarn build` on the dependency (such as phila-vue-mapping) to compile new files in the dist folder.
