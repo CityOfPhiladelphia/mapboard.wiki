@@ -21,7 +21,7 @@ To push changes to a development site (such as atlas-dev.phila.gov), you have to
 1. Make changes to the development branch or a feature branch of mapboard.
 2. Run `yarn build` to compile new files in the dist folder.
 3. Commit all changes (including the files in the dist folder) to that branch of the mapboard Github repo.
-4. Change your mapboard import to use the new mapboard commit:
+4. In Atlas (or whatever project using mapboard), change your mapboard import to use the new mapboard commit:
 
 **if using a nonbundled project, in index.html use:**
 
