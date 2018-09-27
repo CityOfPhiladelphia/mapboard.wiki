@@ -14,7 +14,13 @@ The parameters for any data source include:
 |url|the url endpoint|
 |options|an object for adding details for the ajax call|
 
-|options|an object for adding details for the ajax call|
+You may also have to put in a "success" function at this level (depending on the type of data source you are entering).
+
+|parameter|description or example|
+|---|---|
+|success|a function to return the data|
+
+What you put in the options depends on which type of data source you are using.  These are detailed in the separate pages below.
 
 There are different kinds of dataSource retrievals:
 * [http-get](https://github.com/CityOfPhiladelphia/mapboard/wiki/http-get)

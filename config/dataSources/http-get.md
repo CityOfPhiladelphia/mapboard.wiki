@@ -6,14 +6,7 @@
 
 The 'http-get' type for dataSources retrieval is the most generic type of dataSource retrieval, and should be used for any simple 'ajax' call which returns json data.
 
-|parameter|description or example|
-|---|---|
-|id|an id for the data source|
-|type|'http-get'|
-|url|the url endpoint|
-|options|an object for adding details for the ajax call|
-
-You can add parameters to the 'ajax' call by adding them to 'options-params' in the config.
+You can add parameters to the 'ajax' call by adding them to 'options' in the config.
 
 |parameter|description or example|
 |---|---|
