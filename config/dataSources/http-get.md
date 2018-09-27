@@ -8,9 +8,9 @@ The 'http-get' type for dataSources retrieval is the most generic type of dataSo
 
 |parameter|description or example|
 |---|---|
-|type||
-|url||
-|options||
+|type|'http-get'|
+|url|the url endpoint|
+|options|an object for adding details for the ajax call|
 
 You can add parameters to the 'ajax' call by adding them to 'options-params' in the config.
 
