@@ -15,6 +15,13 @@ For instance, Office of Property Assessment (OPA) data for the City of Philadelp
 
 Further details about options for each type of dataSource retrieval are documented in the individual pages linked above.
 
+|parameter|description or example|
+|---|---|
+|id|an id for the data source|
+|type|'http-get'|
+|url|the url endpoint|
+|options|an object for adding details for the ajax call|
+
 Example:
 
     dataSources: {
