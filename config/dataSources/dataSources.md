@@ -14,6 +14,8 @@ The parameters for any data source include:
 |url|the url endpoint|
 |options|an object for adding details for the ajax call|
 
+|options|an object for adding details for the ajax call|
+
 There are different kinds of dataSource retrievals:
 * [http-get](https://github.com/CityOfPhiladelphia/mapboard/wiki/http-get)
 * [http-get-nearby](https://github.com/CityOfPhiladelphia/mapboard/wiki/http-get-nearby)
