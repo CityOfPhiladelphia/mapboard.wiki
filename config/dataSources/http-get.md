@@ -31,7 +31,7 @@ NonBundled Project Example:
             // in this case, a param of `?parcel_number=<opa_account_num>` will be
             // appended to the url.
             parcel_number: function (feature) { return feature.properties.opa_account_num; }
-            },
+          },
           // a callback that unpacks the desired record(s) from the api. this
           // data will be kept in state and made available in the topic panel.
           success: function (data) {
