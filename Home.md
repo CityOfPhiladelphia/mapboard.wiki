@@ -48,6 +48,8 @@ The following pages include details and links to further details in other librar
 
 ## Behind the Scenes
 
+Info on the Vue instance [Initialization](https://github.com/CityOfPhiladelphia/mapboard/wiki/Initialization).
+
 Mapboard uses components and functions from other libraries created by the City of Philadelphia, including:
 
 * #### [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping) - see the [wiki here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
