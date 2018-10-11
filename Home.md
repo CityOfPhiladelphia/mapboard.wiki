@@ -57,3 +57,5 @@ Mapboard uses components and functions from other libraries created by the City 
 * #### [phila-vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch) - see the [wiki here](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki)
 
 See notes about [development here](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Development)
+
+See notes about [fontawesome here](https://github.com/CityOfPhiladelphia/mapboard/wiki/fontawesome).
