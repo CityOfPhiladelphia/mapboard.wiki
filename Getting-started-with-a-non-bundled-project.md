@@ -24,13 +24,13 @@ To get started, you'll need to add the following tags to your HTML file.
 
 ### CSS
 
-    <link rel="stylesheet" href="//unpkg.com/phila-standards@0.12.0/dist/css/phila-app.min.css">
+    <link rel="stylesheet" href="//unpkg.com/phila-standards@1.0.0/dist/css/phila-app.min.css">
     <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/ui-lightness/jquery-ui.css">
     <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/leaflet/1.0.3/leaflet.css">
-    <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="//use.fontawesome.com/releases/v5.4.1/css/all.css" integrity="sha384-5sAR7xN1Nv6T6+dT2mhtzEpVJvfS3NScPQTrOxhwjIuvcA67KV2R5Jz6kr4abQsz" crossorigin="anonymous">
     <link rel="stylesheet" href="//unpkg.com/leaflet-easybutton@2.0.0/src/easy-button.css">
     <link rel="stylesheet" href="//unpkg.com/Leaflet.vector-markers@0.0.6/dist/leaflet-vector-markers.css">
-    <link rel="stylesheet" href="//s3.amazonaws.com/leaflet-measure-flatfiles/leaflet-measure.css">
+    <link rel="stylesheet" href="https://s3.amazonaws.com/leaflet-measure-flatfiles/leaflet-measure.css">
 
 ### JavaScript
 
@@ -41,18 +41,23 @@ To get started, you'll need to add the following tags to your HTML file.
     <script src="//cdnjs.cloudflare.com/ajax/libs/foundation/6.4.3/js/foundation.js"></script>
 
     <!-- JS: Mapboard dependencies -->
-    <script src="//cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.10/lodash.core.min.js"></script>
-    <script src="//cdnjs.cloudflare.com/ajax/libs/vue/2.5.7/vue.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/vue/2.5.7/vue.js"></script>
     <script src="//cdnjs.cloudflare.com/ajax/libs/vuex/3.0.1/vuex.min.js"></script>
+    <script src="//unpkg.com/@fortawesome/fontawesome-free@5.4.1/js/fontawesome.js"></script>
+    <script src="//unpkg.com/@fortawesome/fontawesome-svg-core@1.2.6/index.js"></script>
+    <script src="//unpkg.com/@fortawesome/vue-fontawesome@0.1.1/index.js"></script>
+    <script>var vueFontAwesome = window['vue-fontawesome'];</script>
+    <script src='//unpkg.com/lodash@4.17.11/lodash.js'></script>
+    <script>var debounce = _.debounce;</script>
     <script src="//code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
     <script src="//unpkg.com/axios@0.16.2/dist/axios.min.js"></script>
-    <script src="//cdnjs.cloudflare.com/ajax/libs/moment.js/2.18.1/moment.min.js"></script>
-    <script src="//cdnjs.cloudflare.com/ajax/libs/leaflet/1.3.1/leaflet.js"></script>
-    <script src="//unpkg.com/esri-leaflet@2.1.3"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/moment.js/2.21.0/moment.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/leaflet/1.4.0/leaflet.js"></script>
+    <script src="//unpkg.com/esri-leaflet@2.2.3"></script>
     <script src="//unpkg.com/turf@3.0.14/turf.min.js"></script>
     <script src="//cdnjs.cloudflare.com/ajax/libs/proj4js/2.4.4/proj4.js"></script>
     <script src="//unpkg.com/leaflet-easybutton@2.0.0/src/easy-button.js"></script>
-    <script src="//cdn.rawgit.com/CityOfPhiladelphia/leaflet-vector-icon/8419d402/dist/leaflet-vector-icon.js"></script>
+    <script src="//cityofphiladelphia.github.io/leaflet-vector-icon/dist/leaflet-vector-icon.js"></script>
     <script src="//unpkg.com/Leaflet.vector-markers@0.0.6"></script>
     <script src="//unpkg.com/leaflet-rotatedmarker@0.2.0"></script>
     <script src="//s3.amazonaws.com/leaflet-measure-flatfiles/leaflet-measure.js"></script>
@@ -70,10 +75,10 @@ To get started, you'll need to add the following tags to your HTML file.
     <script src="//cdnjs.cloudflare.com/ajax/libs/accounting.js/0.4.1/accounting.min.js"></script>
 
     <!-- Mapboard -->
-    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-datafetch@0.0.10/dist/phila-vue-datafetch.js"></script>
-    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-mapping@1.0.3/dist/phila-vue-mapping.js"></script>
-    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-comps@1.0.4/dist/phila-vue-comps.js"></script>
-    <script src="//unpkg.com/@cityofphiladelphia/mapboard@3.0.3/dist/mapboard.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-datafetch@0.0.12/dist/phila-vue-datafetch.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-mapping@1.0.11/dist/phila-vue-mapping.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-comps@1.0.12/dist/phila-vue-comps.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/mapboard@3.0.15/dist/mapboard.js"></script>
 
 ### Versioning
 
@@ -81,6 +86,19 @@ In a bundled project, your Mapboard pulls in the correct versions of phila-vue-c
 
 |Mapboard|phila-vue-mapping|phila-vue-comps|phila-vue-datafetch|
 |---|---|---|---|
+|3.0.17|1.0.12|1.0.15|0.0.13|
+|3.0.16|1.0.11|1.0.14|0.0.12|
+|3.0.15|1.0.11|1.0.12|0.0.12|
+|3.0.14|1.0.8|1.0.11|0.0.12|
+|3.0.13|1.0.7|1.0.9|0.0.11|
+|3.0.12|1.0.7|1.0.9|0.0.11|
+|3.0.11|1.0.7|1.0.9|0.0.11|
+|3.0.10|1.0.7|1.0.9|0.0.11|
+|3.0.9|1.0.7|1.0.9|0.0.11|
+|3.0.8|1.0.7|1.0.9|0.0.11|
+|3.0.7|1.0.6|1.0.8|0.0.11|
+|3.0.6|1.0.5|1.0.6|0.0.10|
+|3.0.5|1.0.5|1.0.5|0.0.10|
 |3.0.4|1.0.5|1.0.4|0.0.10|
 |3.0.2|1.0.2|1.0.3|0.0.9|
 |3.0.1|1.0.1|1.0.2|0.0.9|
