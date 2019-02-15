@@ -27,10 +27,10 @@ To get started, you'll need to add the following tags to your HTML file.
     <link rel="stylesheet" href="//unpkg.com/phila-standards@1.0.0/dist/css/phila-app.min.css">
     <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/ui-lightness/jquery-ui.css">
     <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/leaflet/1.0.3/leaflet.css">
-    <link rel="stylesheet" href="//use.fontawesome.com/releases/v5.4.1/css/all.css" integrity="sha384-5sAR7xN1Nv6T6+dT2mhtzEpVJvfS3NScPQTrOxhwjIuvcA67KV2R5Jz6kr4abQsz" crossorigin="anonymous">
     <link rel="stylesheet" href="//unpkg.com/leaflet-easybutton@2.0.0/src/easy-button.css">
     <link rel="stylesheet" href="//unpkg.com/Leaflet.vector-markers@0.0.6/dist/leaflet-vector-markers.css">
     <link rel="stylesheet" href="https://s3.amazonaws.com/leaflet-measure-flatfiles/leaflet-measure.css">
+    <link rel="stylesheet" href="styles.css">
 
 ### JavaScript
 
@@ -45,13 +45,15 @@ To get started, you'll need to add the following tags to your HTML file.
     <script src="//cdnjs.cloudflare.com/ajax/libs/vuex/3.0.1/vuex.min.js"></script>
     <script src="//unpkg.com/@fortawesome/fontawesome-free@5.4.1/js/fontawesome.js"></script>
     <script src="//unpkg.com/@fortawesome/fontawesome-svg-core@1.2.6/index.js"></script>
+    <script src="//unpkg.com/@fortawesome/free-solid-svg-icons@5.7.2/index.js"></script>
     <script src="//unpkg.com/@fortawesome/vue-fontawesome@0.1.1/index.js"></script>
     <script>var vueFontAwesome = window['vue-fontawesome'];</script>
-    <script src='//unpkg.com/lodash@4.17.11/lodash.js'></script>
+    <script src="//unpkg.com/lodash@4.17.11/lodash.js"></script>
     <script>var debounce = _.debounce;</script>
     <script src="//code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
     <script src="//unpkg.com/axios@0.16.2/dist/axios.min.js"></script>
     <script src="//cdnjs.cloudflare.com/ajax/libs/moment.js/2.21.0/moment.min.js"></script>
+    <script src="http://cdn.date-fns.org/v2.0.0-alpha0/date_fns.min.js"></script>
     <script src="//cdnjs.cloudflare.com/ajax/libs/leaflet/1.4.0/leaflet.js"></script>
     <script src="//unpkg.com/esri-leaflet@2.2.3"></script>
     <script src="//unpkg.com/turf@3.0.14/turf.min.js"></script>
@@ -74,11 +76,12 @@ To get started, you'll need to add the following tags to your HTML file.
     <!-- JS: Local -->
     <script src="//cdnjs.cloudflare.com/ajax/libs/accounting.js/0.4.1/accounting.min.js"></script>
 
+
     <!-- Mapboard -->
-    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-datafetch@0.0.12/dist/phila-vue-datafetch.js"></script>
-    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-mapping@1.0.11/dist/phila-vue-mapping.js"></script>
-    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-comps@1.0.12/dist/phila-vue-comps.js"></script>
-    <script src="//unpkg.com/@cityofphiladelphia/mapboard@3.0.15/dist/mapboard.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-datafetch@0.0.13/dist/phila-vue-datafetch.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-mapping@1.0.17/dist/phila-vue-mapping.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-comps@1.0.18/dist/phila-vue-comps.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/mapboard@3.0.20/dist/mapboard.js"></script>
 
 ### Versioning
 
@@ -86,6 +89,9 @@ In a bundled project, your Mapboard pulls in the correct versions of phila-vue-c
 
 |Mapboard|phila-vue-mapping|phila-vue-comps|phila-vue-datafetch|
 |---|---|---|---|
+|3.0.20|1.0.17|1.0.18|0.0.13|
+|3.0.19|1.0.15|1.0.17|0.0.13|
+|3.0.18|1.0.13|1.0.15|0.0.13|
 |3.0.17|1.0.12|1.0.15|0.0.13|
 |3.0.16|1.0.11|1.0.14|0.0.12|
 |3.0.15|1.0.11|1.0.12|0.0.12|
