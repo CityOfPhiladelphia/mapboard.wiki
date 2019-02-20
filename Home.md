@@ -32,6 +32,8 @@ The following tutorials will walk you through the basic steps of adding a mapboa
 
 ### [Getting started with a bundled project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started-with-a-bundled-project)
 
+### [Beta - Getting started with a Vue Cli 3 bundled project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Bundling Beta)
+
 <!-- ### [How to fill out main.js](https://github.com/CityOfPhiladelphia/mapboard/wiki/How-to-fill-out-main.js) -->
 
 ## Guide
