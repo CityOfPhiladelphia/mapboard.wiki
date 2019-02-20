@@ -52,7 +52,11 @@ Info on the Vue instance [Initialization](https://github.com/CityOfPhiladelphia/
 
 Mapboard uses components and functions from other libraries created by the City of Philadelphia, including:
 
-* #### [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping) - see the [wiki here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+* ### vue-mapping:
+Github: [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping)
+Github wiki: [here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
+npm: [@philly/vue-mapping](https://www.npmjs.com/package/@philly/vue-mapping)
+
 * #### [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps) - see the [wiki here](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki)
 * #### [phila-vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch) - see the [wiki here](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki)
 
