@@ -1,6 +1,6 @@
 # Welcome to the Mapboard wiki!
 
-## What is Mapboard?
+## What is mapboard ([@philly/mapboard](https://www.npmjs.com/package/@philly/mapboard) in [npmjs.com](https://npmjs.com))?
 
 Mapboard is a drop-in JavaScript component for visualizing and exploring data about addresses. It *can* have either of the following two elements alone, or both side-by-side: the *map panel* and *topic panel*.
 
