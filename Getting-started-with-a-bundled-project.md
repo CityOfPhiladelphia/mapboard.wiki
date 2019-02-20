@@ -43,7 +43,7 @@ Add anything else below to make your package.json look like this:
         "dev": "cross-env NODE_ENV=development webpack-dev-server"
       },
       "dependencies": {
-        "@philly/mapboard": "3.0.23",
+        "@philly/mapboard": "^3.0.23",
         "accounting": "^0.4.1",
         "axios": "^0.18.0",
         "moment": "^2.21.0",
