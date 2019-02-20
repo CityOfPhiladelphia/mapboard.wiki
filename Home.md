@@ -54,9 +54,9 @@ mapboard uses components and functions from other libraries created by the City 
 
 |Library|GitHub|GitHub wiki|npmjs.com|
 |---|---|---|---|
-|vue-mapping|[phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping)|[wiki](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)|[@philly/vue-mapping](https://www.npmjs.com/package/@philly/vue-mapping)|
-|vue-comps|[phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)|[wiki](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki)|[@philly/vue-comps](https://www.npmjs.com/package/@philly/vue-comps)|
-|vue-datafetch|[phila-vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch)|[wiki](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki)|[@philly/vue-datafetch](https://www.npmjs.com/package/@philly/vue-datafetch)|
+|pvm|[phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping)|[wiki](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)|[@philly/vue-mapping](https://www.npmjs.com/package/@philly/vue-mapping)|
+|pvc|[phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)|[wiki](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki)|[@philly/vue-comps](https://www.npmjs.com/package/@philly/vue-comps)|
+|pvd|[phila-vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch)|[wiki](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki)|[@philly/vue-datafetch](https://www.npmjs.com/package/@philly/vue-datafetch)|
 
 See notes about [development here](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Development)
 
