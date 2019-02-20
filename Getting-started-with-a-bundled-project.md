@@ -16,16 +16,16 @@ This will create a package.json file within the project folder.
 
 You will then need to install packages with yarn which are dependencies and development dependencies for the project:
 
-    yarn add @cityofphiladelphia/mapboard account moment
+    yarn add @philly/mapboard account moment
 
-    yarn add babel-core babel-loader babel-preset-env cross-env css-loader file-loader style-loader webpack webpack-cli
-    webpack-dev-server --dev
+    yarn add @babel/core babel-loader @babel/preset-env cross-env css-loader file-loader style-loader webpack webpack-cli
+    webpack-dev-server webpack-visualizer-plugin --dev
 
 Add anything else below to make your package.json look like this:
 
     {
       "name": "atlas",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "description": "A map-based data viewer for the City of Philadelphia",
       "main": "",
       "repository": "https://github.com/cityofphiladelphia/atlas",
@@ -37,25 +37,30 @@ Add anything else below to make your package.json look like this:
         "dev": "cross-env NODE_ENV=development webpack-dev-server"
       },
       "dependencies": {
-        "@cityofphiladelphia/mapboard": "2.0.0-17",
+        "@philly/mapboard": "3.0.23",
         "accounting": "^0.4.1",
-        "moment": "^2.21.0"
+        "axios": "^0.18.0",
+        "moment": "^2.21.0",
+        "phila-standards": "^1.0.2"
       },
       "devDependencies": {
-        "babel-core": "^6.26.3",
-        "babel-loader": "^7.1.4",
-        "babel-preset-env": "^1.7.0",
+        "@babel/core": "^7.2.2",
+        "@babel/preset-env": "^7.2.3",
+        "@babel/register": "^7.0.0",
+        "babel-loader": "^8.0.5",
+        "babel-plugin-component": "^1.1.1",
         "cross-env": "^5.1.4",
         "css-loader": "^0.28.11",
         "file-loader": "^1.1.11",
         "style-loader": "^0.20.3",
-        "webpack": "^4.2.0",
+        "webpack": "4.2.0",
         "webpack-cli": "^2.0.13",
-        "webpack-dev-server": "^3.1.1"
+        "webpack-dev-server": "^3.1.1",
+        "webpack-visualizer-plugin": "^0.1.11"
       },
       "babel": {
         "presets": [
-          "env"
+          "@babel/preset-env"
         ]
       }
     }
@@ -65,73 +70,85 @@ Add anything else below to make your package.json look like this:
 
 Create the file webpack.config.js.  Paste in this content:
 
-    const path = require('path');
-    const webpack = require('webpack');
+const path = require('path');
+const webpack = require('webpack');
 
-    const env = process.env.NODE_ENV;
-    const isDevelopment = env === 'development';
+const env = process.env.NODE_ENV;
+const isDevelopment = env === 'development';
 
-    module.exports = {
-      entry: {
-        app: './src/main.js',
-      },
-      resolve: {
-        mainFields: ['module', 'main', 'browser'],
-      },
-      devtool: isDevelopment ? 'inline-source-map' : 'source-map',
-      devServer: {
-        contentBase: './public',
-        host: process.env.WEBPACK_DEV_HOST,
-        port: process.env.WEBPACK_DEV_PORT
-      },
-      output: {
-        path: path.resolve(__dirname, 'public'),
-        filename: '[name].js',
-        publicPath: '/',
-      },
-      module: {
-        rules: [
+const Visualizer = require('webpack-visualizer-plugin');
+
+module.exports = {
+  entry: {
+    app: ['./public/index.html', './public/styles.css', './src/main.js'],
+  },
+  resolve: {
+    mainFields: ['module', 'main', 'browser'],
+  },
+  devtool: isDevelopment ? 'inline-source-map' : 'source-map',
+  devServer: {
+    contentBase: './dist',
+    host: 'localhost',
+    port: 8080
+  },
+  output: {
+    path: path.resolve(__dirname, 'dist'),
+    filename: '[name].js',
+    publicPath: '/',
+  },
+  module: {
+    rules: [
+      {
+        test: /\.js$/,
+        exclude: /(node_modules|bower_components)/,
+        use: [
           {
-            test: /\.js$/,
-            use: 'babel-loader',
-          },
-          {
-            test: /\.css$/,
-            use: ['style-loader', 'css-loader'],
-          },
-          {
-            test: /\.(png|jpg|gif|svg)$/,
-            loader: 'file-loader',
-            options: {
-              name: 'images/[name].[ext]?[hash]',
-            },
-          },
-        ],
+            loader: 'babel-loader'
+          }
+        ]
       },
-      plugins: [
-        new webpack.ContextReplacementPlugin(/moment[\/\\]locale$/, /en/),
-      ],
-      mode: env,
-      optimization: {
-        splitChunks: {
-          cacheGroups: {
-            vendor: {
-              test: /node_modules/,
-              chunks: 'initial',
-              name: 'vendor',
-              enforce: true,
-              priority: 5,
-            },
-            mapboard: {
-              test: /mapboard/,
-              chunks: 'initial',
-              name: 'mapboard',
-              priority: 10,
-            },
-          },
+      {
+        test: /\.html/,
+        loader: 'file-loader?name=[name].[ext]',
+      },
+      {
+        test: /\.css$/,
+        use: ['style-loader', 'css-loader'],
+      },
+      {
+        test: /\.(png|jpg|gif|svg)$/,
+        loader: 'file-loader',
+        options: {
+          name: 'images/[name].[ext]?[hash]',
         },
       },
-    };
+    ],
+    },
+    plugins: [
+      new webpack.ContextReplacementPlugin(/moment[\/\\]locale$/, /en/),
+      new Visualizer({ filename: './statistics.html' })
+    ],
+    mode: env,
+    optimization: {
+    splitChunks: {
+      cacheGroups: {
+        vendor: {
+          test: /node_modules/,
+          chunks: 'initial',
+          name: 'vendor',
+          enforce: true,
+          priority: 5,
+        },
+        mapboard: {
+          test: /mapboard/,
+          chunks: 'initial',
+          name: 'mapboard',
+          priority: 10,
+        },
+      },
+    },
+  },
+};
 
 ## index.html
 
