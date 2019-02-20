@@ -76,85 +76,85 @@ Add anything else below to make your package.json look like this:
 
 Create the file webpack.config.js.  Paste in this content:
 
-const path = require('path');
-const webpack = require('webpack');
+    const path = require('path');
+    const webpack = require('webpack');
 
-const env = process.env.NODE_ENV;
-const isDevelopment = env === 'development';
+    const env = process.env.NODE_ENV;
+    const isDevelopment = env === 'development';
 
-const Visualizer = require('webpack-visualizer-plugin');
+    const Visualizer = require('webpack-visualizer-plugin');
 
-module.exports = {
-  entry: {
-    app: ['./public/index.html', './public/styles.css', './src/main.js'],
-  },
-  resolve: {
-    mainFields: ['module', 'main', 'browser'],
-  },
-  devtool: isDevelopment ? 'inline-source-map' : 'source-map',
-  devServer: {
-    contentBase: './dist',
-    host: 'localhost',
-    port: 8080
-  },
-  output: {
-    path: path.resolve(__dirname, 'dist'),
-    filename: '[name].js',
-    publicPath: '/',
-  },
-  module: {
-    rules: [
-      {
-        test: /\.js$/,
-        exclude: /(node_modules|bower_components)/,
-        use: [
+    module.exports = {
+      entry: {
+        app: ['./public/index.html', './public/styles.css', './src/main.js'],
+      },
+      resolve: {
+        mainFields: ['module', 'main', 'browser'],
+      },
+      devtool: isDevelopment ? 'inline-source-map' : 'source-map',
+      devServer: {
+        contentBase: './dist',
+        host: 'localhost',
+        port: 8080
+      },
+      output: {
+        path: path.resolve(__dirname, 'dist'),
+        filename: '[name].js',
+        publicPath: '/',
+      },
+      module: {
+        rules: [
           {
-            loader: 'babel-loader'
-          }
-        ]
-      },
-      {
-        test: /\.html/,
-        loader: 'file-loader?name=[name].[ext]',
-      },
-      {
-        test: /\.css$/,
-        use: ['style-loader', 'css-loader'],
-      },
-      {
-        test: /\.(png|jpg|gif|svg)$/,
-        loader: 'file-loader',
-        options: {
-          name: 'images/[name].[ext]?[hash]',
+            test: /\.js$/,
+            exclude: /(node_modules|bower_components)/,
+            use: [
+              {
+                loader: 'babel-loader'
+              }
+            ]
+          },
+          {
+            test: /\.html/,
+            loader: 'file-loader?name=[name].[ext]',
+          },
+          {
+            test: /\.css$/,
+            use: ['style-loader', 'css-loader'],
+          },
+          {
+            test: /\.(png|jpg|gif|svg)$/,
+            loader: 'file-loader',
+            options: {
+              name: 'images/[name].[ext]?[hash]',
+            },
+          },
+        ],
+        },
+        plugins: [
+          new webpack.ContextReplacementPlugin(/moment[\/\\]locale$/, /en/),
+          new Visualizer({ filename: './statistics.html' })
+        ],
+        mode: env,
+        optimization: {
+        splitChunks: {
+          cacheGroups: {
+            vendor: {
+              test: /node_modules/,
+              chunks: 'initial',
+              name: 'vendor',
+              enforce: true,
+              priority: 5,
+            },
+            mapboard: {
+              test: /mapboard/,
+              chunks: 'initial',
+              name: 'mapboard',
+              priority: 10,
+            },
+          },
         },
       },
-    ],
-    },
-    plugins: [
-      new webpack.ContextReplacementPlugin(/moment[\/\\]locale$/, /en/),
-      new Visualizer({ filename: './statistics.html' })
-    ],
-    mode: env,
-    optimization: {
-    splitChunks: {
-      cacheGroups: {
-        vendor: {
-          test: /node_modules/,
-          chunks: 'initial',
-          name: 'vendor',
-          enforce: true,
-          priority: 5,
-        },
-        mapboard: {
-          test: /mapboard/,
-          chunks: 'initial',
-          name: 'mapboard',
-          priority: 10,
-        },
-      },
-    },
-  },
-};
+    };
 
 ## index.html
 
