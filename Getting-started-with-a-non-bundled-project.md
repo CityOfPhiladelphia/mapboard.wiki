@@ -78,10 +78,10 @@ To get started, you'll need to add the following tags to your HTML file.
 
 
     <!-- Mapboard -->
-    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-datafetch@0.0.13/dist/phila-vue-datafetch.js"></script>
-    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-mapping@1.0.17/dist/phila-vue-mapping.js"></script>
-    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-comps@1.0.18/dist/phila-vue-comps.js"></script>
-    <script src="//unpkg.com/@cityofphiladelphia/mapboard@3.0.20/dist/mapboard.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-datafetch@0.0.14/dist/phila-vue-datafetch.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-mapping@1.0.19/dist/phila-vue-mapping.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/phila-vue-comps@1.0.21/dist/phila-vue-comps.js"></script>
+    <script src="//unpkg.com/@cityofphiladelphia/mapboard@3.0.23/dist/mapboard.js"></script>
 
 ### Versioning
 
@@ -89,6 +89,9 @@ In a bundled project, your Mapboard pulls in the correct versions of phila-vue-c
 
 |Mapboard|phila-vue-mapping|phila-vue-comps|phila-vue-datafetch|
 |---|---|---|---|
+|3.0.23|1.0.19|1.0.21|0.0.14|
+|3.0.22|1.0.19|1.0.20|0.0.13|
+|3.0.21|1.0.17|1.0.19|0.0.13|
 |3.0.20|1.0.17|1.0.18|0.0.13|
 |3.0.19|1.0.15|1.0.17|0.0.13|
 |3.0.18|1.0.13|1.0.15|0.0.13|
