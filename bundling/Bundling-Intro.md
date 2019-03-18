@@ -4,7 +4,7 @@
 
 OPTIONAL:
 
-* [Command line tool: ConEmu](https://github.com/CityOfPhiladelphia/mapboard/wiki/bundling/ConEmu) - https://conemu.github.io/
+* [Command line tool: ConEmu](https://github.com/CityOfPhiladelphia/mapboard/wiki/ConEmu) - https://conemu.github.io/
 
 OPTIONAL (you can use the simple Windows cmd.exe) but ConEmu is very user friendly (you can paste into it, etc.)
 
