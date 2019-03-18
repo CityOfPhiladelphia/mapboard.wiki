@@ -26,13 +26,15 @@ Alternatively, you can add a spatial data as a dataSource.  If you do so, every 
 
 ## Tutorials
 
-The following tutorials will walk you through the basic steps of adding a mapboard component to existing applications:
+There are 2 main project designs for using mapboard:
 
-### [Getting started with a non-bundled project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started-with-a-non-bundled-project)
+####[a non-bundled project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started-with-a-non-bundled-project)
 
-### [Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
+Use this if you want to use mapboard with a simple set of .html, .js, and .css files
 
-<!-- ### [How to fill out main.js](https://github.com/CityOfPhiladelphia/mapboard/wiki/How-to-fill-out-main.js) -->
+####[a Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
+
+Use this if you want to use a modern structure and bundling process
 
 ## Guide
 
