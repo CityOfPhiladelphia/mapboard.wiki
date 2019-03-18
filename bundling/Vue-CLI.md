@@ -1,7 +1,13 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 ### [Back To Bundling Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Bundling-Intro)
 
-Vue CLI
+Vue CLI lets you run a Graphical User Interface (GUI) in the browser which will:
+
+* keep track of projects for you
+* allow you to do all tasks involving importing packages and bundling with the GUI
+* configure all the parts of the bundling that are really hard for you
+
+![](https://s3.amazonaws.com/mapboard-images/Installation/vueCli_02.JPG)
 
 Once you have yarn installed, you can easily install Vue CLI
 
