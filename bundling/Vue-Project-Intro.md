@@ -21,7 +21,3 @@ NOT OPTIONAL:
 * [Enabling Javascript Package System: Node](https://github.com/CityOfPhiladelphia/mapboard/wiki/Node)
 * [Command line program for working with packages: Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/Yarn)
 * [Browser Based program for developing sites: Vue CLI](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-CLI)
-
-## Vue Cli 3
-
-There is a big update coming to this section in March, as we are going to encourage people to use [Vue Cli 3](https://cli.vuejs.org/guide/).
