@@ -25,4 +25,5 @@ NOT OPTIONAL:
 ### Next Steps
 
 #### [Vue Project Create](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Create)
-#### [Vue Project Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Setup)
+#### [Vue Project Package Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Package-Setup)
+#### [Vue Project Folder Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Folder-Setup)
