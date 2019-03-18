@@ -2,7 +2,9 @@
 
 #### Use the following links to download and install the following free software:
 
-* Command line tool: ConEmu - https://conemu.github.io/
+OPTIONAL:
+
+* [Command line tool: ConEmu](https://github.com/CityOfPhiladelphia/mapboard/wiki/bundling/ConEmu) - https://conemu.github.io/
 
 OPTIONAL (you can use the simple Windows cmd.exe) but ConEmu is very user friendly (you can paste into it, etc.)
 
