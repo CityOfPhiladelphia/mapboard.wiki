@@ -14,14 +14,33 @@ your project on your hard drive, and click "+ Create a new project here" at the 
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Create_02.JPG)
 
-
+In the next set of options:
+* give your project a name
+* choose "yarn" as the package manager
+* make sure Initial git repository is selected
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Create_03.JPG)
 
+In the next set of options, select "Manual - Manually select features" and click Next:
+
 ![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Create_04.JPG)
+
+In the next set of options, the features to enable are:
+* Babel
+* Vuex
+
+ESLint is automatically checked by default.  You can leave it selected IF YOU WANT
+but these instructions will not include anything to help with ESLint.
+
+Then click "Create Project"
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Create_05.JPG)
 
+If you think you will go through this many times, you might want to save your selections as a preset.
+You could call it "babel and vuex only" or something simple, so that you can remember what is selected in it.
+
 ![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Create_06.JPG)
+
+You will get a screen for a few minutes that looks like this:
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Create_07.JPG)
