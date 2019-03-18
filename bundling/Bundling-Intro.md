@@ -20,7 +20,7 @@ NOT OPTIONAL:
 * [Vue.js devtools plugin for chrome](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-DevTools)
 * [Enabling Javascript Package System: Node](https://github.com/CityOfPhiladelphia/mapboard/wiki/Node)
 * [Command line program for working with packages: Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/Yarn)
-* [Browser Based program for developing sites: Vue CLI](https://github.com/CityOfPhiladelphia/mapboard/wiki/VueCLI)
+* [Browser Based program for developing sites: Vue CLI](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-CLI)
 
 ## Vue Cli 3
 
