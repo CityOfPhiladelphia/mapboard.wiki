@@ -6,6 +6,8 @@ After installing Vue CLI, you can open ConEmu, and from anywhere type "vue ui" t
 ![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Create_01.JPG)
 <br>
 <br>
+<br>
+<br>
 
 Then when you go to http://localhost:8000/ in a browser you will see something like this:
 
