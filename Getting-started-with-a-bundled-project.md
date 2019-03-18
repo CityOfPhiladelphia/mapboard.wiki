@@ -4,7 +4,7 @@
 
 There is a big update coming to this section in March, as we are going to encourage people to use [Vue Cli 3](https://cli.vuejs.org/guide/) to  build their bundled projects from now on.  This will simplify all of the instructions below, as this system will handle most of the Webpack issues that are discussed below.
 
-See more info in this [Bundling Beta](https://github.com/CityOfPhiladelphia/mapboard/wiki/bundling/Bundling-Intro) section.
+See more info in this [Bundling Beta](https://github.com/CityOfPhiladelphia/mapboard/wiki/Bundling-Intro) section.
 
 ## Software Installations Needed
 
