@@ -3,7 +3,7 @@
 
 After you have finished creating your project, you should have a folder struction like this:
 
-![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Setup_02.JPG)
+![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Setup_002.JPG)
 <br>
 <br>
 <br>
