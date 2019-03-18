@@ -6,14 +6,11 @@ OPTIONAL:
 
 * [Command line tool: ConEmu](https://github.com/CityOfPhiladelphia/mapboard/wiki/ConEmu)
 * [Text Editor: Atom](https://github.com/CityOfPhiladelphia/mapboard/wiki/Atom)
+
+NOT OPTIONAL:
+
 * [Versioning: Git](https://github.com/CityOfPhiladelphia/mapboard/wiki/Git)
-
-When you make changes to your project, you will use Git for committing the changes, which can also be connected to your changes going into a live site automatically
-
-* Graphical User Interface (GUI) for Git and Github: SourceTree - https://www.sourcetreeapp.com/
-
-This lets you do commits to Github by clicking buttons, rather than using the command line.
-
+* [Graphical User Interface (GUI) for Git and Github: SourceTree](https://github.com/CityOfPhiladelphia/mapboard/wiki/SourceTree)
 * Vue.js devtools plugin for chrome - https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en
 
 This will let you use your browser to look behind the scenes of your site, mainly if you need to debug things
