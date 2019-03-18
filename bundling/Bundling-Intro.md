@@ -4,15 +4,9 @@
 
 OPTIONAL:
 
-* [Command line tool: ConEmu](https://github.com/CityOfPhiladelphia/mapboard/wiki/ConEmu) - https://conemu.github.io/
-
-OPTIONAL (you can use the simple Windows cmd.exe) but ConEmu is very user friendly (you can paste into it, etc.)
-
-* Text Editor: Atom - https://atom.io/
-
-OPTIONAL - it is just a good text editor for code projects
-
-* Versioning: Git - https://git-scm.com/
+* [Command line tool: ConEmu](https://github.com/CityOfPhiladelphia/mapboard/wiki/ConEmu)
+* [Text Editor: Atom](https://github.com/CityOfPhiladelphia/mapboard/wiki/Atom)
+* [Versioning: Git](https://github.com/CityOfPhiladelphia/mapboard/wiki/Git)
 
 When you make changes to your project, you will use Git for committing the changes, which can also be connected to your changes going into a live site automatically
 
