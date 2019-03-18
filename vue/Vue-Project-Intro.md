@@ -6,7 +6,7 @@ BUT it does require you to spend some time installing everything and setting up 
 
 This section will walk you through all of the pieces of this environment.
 
-#### Use the following links to download and install the following free software:
+### Use the following links to download and install the following free software:
 
 OPTIONAL:
 
@@ -22,4 +22,7 @@ NOT OPTIONAL:
 * [Command line program for working with packages: Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/Yarn)
 * [Browser Based program for developing sites: Vue CLI](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-CLI)
 
-[Vue Project Create](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Create)
+### Next Steps
+
+#### [Vue Project Create](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Create)
+#### [Vue Project Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Setup)
