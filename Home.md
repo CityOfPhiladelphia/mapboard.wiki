@@ -28,11 +28,11 @@ Alternatively, you can add a spatial data as a dataSource.  If you do so, every 
 
 There are 2 main project designs for using mapboard:
 
-#### [a non-bundled project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started-with-a-non-bundled-project)
+### [a non-bundled project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started-with-a-non-bundled-project)
 
 Use this if you want to use mapboard with a simple set of .html, .js, and .css files
 
-#### [a Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
+### [a Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
 
 Use this if you want to use a modern structure and bundling process
 
