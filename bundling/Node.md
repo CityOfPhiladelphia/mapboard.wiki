@@ -10,7 +10,9 @@ Node is a little bit like Git - you have to install it, but you're not really go
 Having it installed will allow you use code "packages".  mapboard, for example, is a package.
 
 To "use" mapboard to make a website, you will set up your project in a way that there will
-automatically be a node_modules folder, and mapboard will be downloaded to that folder automatically
+automatically be a node_modules folder, and all of the code in mapboard will be downloaded to that folder automatically
 (inside of the folder "@philly").
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/node_modules.JPG)
+
+A good explanation of how all of this works is the Node Package Manager (NPM) [about section](https://docs.npmjs.com/about-npm/)
