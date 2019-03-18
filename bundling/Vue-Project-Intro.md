@@ -1,8 +1,8 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 
-Setting up your project to be bundled allows you to have your project split into separate files, which helps you keep track
-of everything.  It is easy to make this work, because programs you download will do it for you.
-But it does require you to set up a development environment.
+Setting up a bundled "Vue Project" with Vue CLI allows you to have your project split into separate files, which helps you keep track
+of everything.  It is easy to make this work, because programs you download will do almost all of the work for you.
+BUT it does require you to spend some time installing everything and setting up a development environment.
 
 This section will walk you through all of the pieces of this environment.
 
