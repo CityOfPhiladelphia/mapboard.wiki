@@ -34,7 +34,8 @@ You now have to add "mapboard" as a dependency too.  You can do that 2 ways:
 * in ConEmu, write "yarn add @philly/mapboard"
 * click the "+ Install dependency" button in the top right of the screenshot above
 
-If you use the "+ Install dependency" button, you will see:
+If you use the "+ Install dependency" button, you will get a menu where you can find a dependency.  If you start
+typing "@philly/mapboard", it will filter the options to show you mapboard:
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Setup_04.JPG)
 <br>
