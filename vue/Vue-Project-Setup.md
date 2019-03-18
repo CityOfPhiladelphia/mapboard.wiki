@@ -10,6 +10,8 @@ In the "dependencies" you see "vue" and "vuex", and in the "devDependencies" you
 If you look in the node_modules folder that was created, among many other folders that have been brought in, you will find folders containing these packages:
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Setup_03.JPG)
+
+(the many other folders you see in node_modules are dependencies of dependencies)
 <br>
 <br>
 <br>
@@ -17,9 +19,24 @@ If you look in the node_modules folder that was created, among many other folder
 <br>
 <br>
 
-When you look at the GUI, when you click on the "Dependencies" tab on the left you will see the same :
+When you look at the GUI, when you click on the "Dependencies" tab on the left you will see the same packages:
 
-![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Setup_01.JPG)
+![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Setup_001.JPG)
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+You now have to add "mapboard" as a dependency too.  You can do that 2 ways:
+
+* in ConEmu, write "yarn add @philly/mapboard"
+* click the "+ Install dependency" button in the top right of the screenshot above
+
+If you use the "+ Install dependency" button, you will see:
+
+![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Setup_04.JPG)
 <br>
 <br>
 <br>
