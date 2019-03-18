@@ -11,16 +11,10 @@ NOT OPTIONAL:
 
 * [Versioning: Git](https://github.com/CityOfPhiladelphia/mapboard/wiki/Git)
 * [Graphical User Interface (GUI) for Git and Github: SourceTree](https://github.com/CityOfPhiladelphia/mapboard/wiki/SourceTree)
-* Vue.js devtools plugin for chrome - https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en
-
-This will let you use your browser to look behind the scenes of your site, mainly if you need to debug things
-
-
-#### Other installations
-
-* Managing running your development site: Vue Cli
-
-
+* [Vue.js devtools plugin for chrome](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-DevTools)
+* [Enabling Javascript Package System: Node](https://github.com/CityOfPhiladelphia/mapboard/wiki/Node)
+* [Command line program for working with packages: Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/Yarn)
+* [Browser Based program for developing sites: Vue CLI](https://github.com/CityOfPhiladelphia/mapboard/wiki/VueCLI)
 
 ## Vue Cli 3
 
