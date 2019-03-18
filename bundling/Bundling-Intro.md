@@ -1,7 +1,7 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 
-Setting up your project to be bundled allows you to keep it in separate files, which helps you keep track
-of everything.  It is easy to work, because programs you download will do it for you.
+Setting up your project to be bundled allows you to have your project split into separate files, which helps you keep track
+of everything.  It is easy to make this work, because programs you download will do it for you.
 But it does require you to set up a development environment.
 
 This section will walk you through all of the pieces of this environment.
