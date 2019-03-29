@@ -1,5 +1,11 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 
+## Note
+
+This was offered as a way to get people to use mapboard without adding a number of installations to their computer.
+
+It is no longer possible to use this method with the latest updates of Mapboard.  It can still be used with earlier versions, but it is highly recommended that you follow the Vue Project instructions
+
 ## Example
 
 Code for a nonbundled example is available: the [nonbundled branch of Atlas](https://github.com/CityOfPhiladelphia/atlas/tree/nonbundled).
