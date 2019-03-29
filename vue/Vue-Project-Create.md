@@ -87,4 +87,6 @@ You will get a screen for a few minutes that looks like this:
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Create_07.JPG)
 
+When it has completed creating the project, move onto the next step - the explanation of the default project you have created.
+
 ### [Next Step - Default Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Default-Project)

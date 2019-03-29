@@ -2,4 +2,6 @@
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
 ### [Last Step: Vue Project Create](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Create) ----- [Next Step: Vue Project Package Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Package-Setup)
 
+After you have completed creating a project, your Vue UI Vue Project Manager page will show your project (it may be the only project, the example below has many).
+
 ![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Default_01.JPG)
