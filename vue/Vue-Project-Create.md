@@ -86,3 +86,5 @@ You could call it "babel and vuex only" or something simple, so that you can rem
 You will get a screen for a few minutes that looks like this:
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Create_07.JPG)
+
+### [Next Step - Default Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Default-Project)
