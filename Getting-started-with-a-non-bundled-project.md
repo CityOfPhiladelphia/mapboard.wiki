@@ -4,7 +4,7 @@
 
 This was offered as a way to get people to use mapboard without adding a number of installations to their computer.
 
-It is no longer possible to use this method with the latest updates of Mapboard.  It can still be used with earlier versions, but it is highly recommended that you follow the Vue Project instructions
+It is no longer possible to use this method with the latest updates of Mapboard.  It can still be used with earlier versions, but it is highly recommended that you follow the [Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro) instructions.
 
 ## Example
 
