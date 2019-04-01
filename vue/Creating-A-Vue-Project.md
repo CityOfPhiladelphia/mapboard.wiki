@@ -3,7 +3,7 @@
 
 After installing Vue CLI, you can open ConEmu, and from anywhere type "vue ui" to run the GUI:
 
-![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Create_01.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Create/Vue-Project-Create_01.JPG)
 <br>
 <br>
 <br>
@@ -13,7 +13,7 @@ After installing Vue CLI, you can open ConEmu, and from anywhere type "vue ui" t
 
 Then when you go to http://localhost:8000/ in a browser you will see something like this:
 
-![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Create_01point5.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Create/Vue-Project-Create_01point5.JPG)
 <br>
 <br>
 <br>
@@ -24,7 +24,7 @@ Then when you go to http://localhost:8000/ in a browser you will see something l
 To start creating a project, click on the "+ Create" tab at the top, choose a location to store
 your project on your hard drive, and click "+ Create a new project here" at the bottom:
 
-![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Create_02.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Create/Vue-Project-Create_02.JPG)
 <br>
 <br>
 <br>
@@ -37,7 +37,7 @@ In the next set of options:
 * choose "yarn" as the package manager
 * make sure Initial git repository is selected
 
-![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Create_03.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Create/Vue-Project-Create_03.JPG)
 <br>
 <br>
 <br>
@@ -47,7 +47,7 @@ In the next set of options:
 
 In the next set of options, select "Manual - Manually select features" and click Next:
 
-![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Create_04.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Create/Vue-Project-Create_04.JPG)
 <br>
 <br>
 <br>
@@ -64,7 +64,7 @@ but these instructions will not include anything to help with ESLint.
 
 Then click "Create Project"
 
-![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Create_05.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Create/Vue-Project-Create_05.JPG)
 <br>
 <br>
 <br>
@@ -75,7 +75,7 @@ Then click "Create Project"
 If you think you will go through this many times, you might want to save your selections as a preset.
 You could call it "babel and vuex only" or something simple, so that you can remember what is selected in it.
 
-![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Create_06.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Create/Vue-Project-Create_06.JPG)
 <br>
 <br>
 <br>
@@ -85,7 +85,7 @@ You could call it "babel and vuex only" or something simple, so that you can rem
 
 You will get a screen for a few minutes that looks like this:
 
-![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Create_07.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Create/Vue-Project-Create_07.JPG)
 
 When it has completed creating the project, move onto the next step - the explanation of the default project you have created.
 
