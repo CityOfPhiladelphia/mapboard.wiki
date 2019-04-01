@@ -1,6 +1,6 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 
-## main.js configures what your mapboard contains
+## main.js configures what your mapboard app contains
 
 This is the main file of your app.  You are going to call "mapboard" in one of two ways (addressed below) in this file, and pass it a lot of information about what you want you app to contain.
 
@@ -31,7 +31,7 @@ In a bundled Vue project, you can split all of the code that mapboard needs into
     import opa from './data-sources/opa';
     import pollingPlaces from './data-sources/polling-places';
 
-## Calling Mapboard
+## Calling mapboard
 
 In a Vue Project's main.js (preferred), call mapboard as follows:
 
