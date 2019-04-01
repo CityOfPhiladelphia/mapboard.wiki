@@ -30,7 +30,7 @@ In the Vue UI, double click on the project name to enter it:
 
 On the left, click on "Tasks." In the middle column, click "serve."  To the right, click "Run task":
 
-![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_09.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_09.jpg)
 
 It will take about a minute to build.  It will update you while it builds so you can see it going:
 
