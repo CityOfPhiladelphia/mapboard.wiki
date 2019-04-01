@@ -2,11 +2,11 @@
 
 ## Importing FontAwesome icons
 
-You have to start with the following line:
+You can use any icons from [FontAwesome](https://fontawesome.com/icons?d=gallery).  To do so, start this section of main.js with the following line:
 
     import { library } from '@fortawesome/fontawesome-svg-core';
 
-Then you can import as many icons from Font Awesome that you want.  The packages "free-regular-svg-icons" and "free-solid-svg-icons" are automatically available to you.  (You can add the pro packages to your project if you want.)
+Then you can import as many icons from Font Awesome that you want.  The packages "free-regular-svg-icons" and "free-solid-svg-icons" are automatically available to you as dependencies of other packages you have imported.  (You can add the pro packages to your project if you want.)
 
     import { faDotCircle } from '@fortawesome/free-regular-svg-icons/faDotCircle';
     import { faHome } from '@fortawesome/free-solid-svg-icons/faHome';
