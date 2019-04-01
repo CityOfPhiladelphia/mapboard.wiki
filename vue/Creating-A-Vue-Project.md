@@ -89,4 +89,4 @@ You will get a screen for a few minutes that looks like this:
 
 When it has completed creating the project, move onto the next step - the explanation of the default project you have created.
 
-### [Next Step - Default Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/The-Default-Vue-Project)
+### [Next Step - The Default Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/The-Default-Vue-Project)
