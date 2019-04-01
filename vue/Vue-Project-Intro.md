@@ -25,7 +25,7 @@ NOT OPTIONAL:
 ### Next Steps
 
 #### [Creating A Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Creating-A-Vue-Project)
-#### [Default Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Default-Project)
+#### [The Default Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/The-Default-Vue-Project)
 #### [Putting the Vue Project into Github](https://github.com/CityOfPhiladelphia/mapboard/wiki/Putting-The-Vue-Project-Into-Github)
 #### [Vue Project Package Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Package-Setup)
 #### [Vue Project Folder Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Folder-Setup)
