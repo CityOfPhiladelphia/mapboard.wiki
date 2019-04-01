@@ -14,6 +14,21 @@ Then click "Browse" and find your project in your files:
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/Git/Vue-Project-Git_02.JPG)
 
+After selecting your project, click "Add":
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Git/Vue-Project-Git_03.JPG)
+
+Whenever you make changes to any files in your project, SourceTree will tell you which files have changes in them.
+
+When you have changes that you definitely want to keep, you first "stage" and then "commit" these changes.  SourceTree makes this very easy.  You can highlight a single file and click "Stage Selected".  Or you can click "Stage All" and it will stage all changes in all files:
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Git/Vue-Project-Git_04.JPG)
+
+After your changes are staged, you click "commit" to make the changes part of an official commit of your project:
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Git/Vue-Project-Git_05.JPG)
+
+
 
 
 ### [Next Step: Putting the Vue Project into Github](https://github.com/CityOfPhiladelphia/mapboard/wiki/Putting-The-Vue-Project-Into-Github)
