@@ -6,7 +6,7 @@ You have to start with the following line:
 
     import { library } from '@fortawesome/fontawesome-svg-core';
 
-Then you can import as many icons from Font Awesome that you want
+Then you can import as many icons from Font Awesome that you want.  The packages "free-regular-svg-icons" and "free-solid-svg-icons" are automatically available to you.  (You can add the pro packages to your project if you want.)
 
     import { faDotCircle } from '@fortawesome/free-regular-svg-icons/faDotCircle';
     import { faHome } from '@fortawesome/free-solid-svg-icons/faHome';
@@ -18,7 +18,10 @@ Finally, you have to add the imported icons to the library as follows:
 
 ## Importing your other files
 
+In a bundled Vue project, you can split all of the code that mapboard needs into as many files as you want.  Here is where you would import all of the files that you split your project into.  For example:
 
+    import opa from './data-sources/opa';
+    import pollingPlaces from './data-sources/polling-places';
 
 ## Calling Mapboard
 
