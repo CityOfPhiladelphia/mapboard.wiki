@@ -1,5 +1,6 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
+### [Previous Step: Putting the Vue Project into Github](https://github.com/CityOfPhiladelphia/mapboard/wiki/Putting-The-Vue-Project-Into-Github)
 
 After you have finished creating your project, you should have the same folder and file structure which you can see in
 the picture below.  If you open the file "package.json", you will also see what is below:
@@ -52,3 +53,5 @@ folder in node_modules:
 ![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Setup_05.JPG)
 ![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Setup_06.JPG)
 ![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Setup_07.JPG)
+
+### [Next Step: Vue Project Folder Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Folder-Setup)
