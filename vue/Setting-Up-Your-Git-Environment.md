@@ -1,6 +1,6 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
-### [Previous Step - The Default Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/The-Default-Vue-Project)
+### [Previous Step - Try Out Vue DevTools](https://github.com/CityOfPhiladelphia/mapboard/wiki/Try-Out-Vue-DevTools)
 
 When you created the vue project with Vue CLI, it initialized a Git repository for you.
 
