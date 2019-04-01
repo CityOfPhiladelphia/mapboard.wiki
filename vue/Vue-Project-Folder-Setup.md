@@ -1,6 +1,17 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
-### [Previous Setup: Vue Project Package Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Package-Setup)
+### [Previous Step: Vue Project Package Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Package-Setup)
 
 
-The basic setup of a mapboard project is different than the basic project that Vue CLI sets up.
+The basic setup of a mapboard project is different than the default project that Vue CLI sets up.
+
+You can right away delete the following folders:
+* src/assets
+* src/components
+
+You can also right away delete the following files:
+* public/favicon.ico
+* src/App.vue
+* src/store.js
+
+You are also going to completely replace everything in main.js using the following [guide to main.js](https://github.com/CityOfPhiladelphia/mapboard/wiki/main.js)
