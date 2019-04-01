@@ -1,18 +1,40 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 
-## Starting out
+## Importing FontAwesome icons
 
-In a nonbundled main.js, start with the following text:
+You have to start with the following line:
+
+    import { library } from '@fortawesome/fontawesome-svg-core';
+
+Then you can import as many icons from Font Awesome that you want
+
+    import { faDotCircle } from '@fortawesome/free-regular-svg-icons/faDotCircle';
+    import { faHome } from '@fortawesome/free-solid-svg-icons/faHome';
+    import { faBook } from '@fortawesome/free-solid-svg-icons/faBook';
+
+Finally, you have to add the imported icons to the library as follows:
+
+    library.add(faDotCircle, faHome, faBook);
+
+## Importing your other files
+
+
+
+## Calling Mapboard
+
+In a Vue Project's main.js (preferred), call mapboard as follows:
+
+mapboard({
+
+  });
+
+
+In a nonbundled project main.js, call mapboard with the following text:
 
     mapboard.default({
 
     });
 
-In a bundled main.js, start with:
-
-    mapboard({
-
-    });
 
 In either case, in the gap, you have to add parameters for each of the required options below (and you *can* add them for the non-required options too).
 
