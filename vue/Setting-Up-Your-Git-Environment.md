@@ -4,6 +4,12 @@
 
 When you created the vue project, you initialized a git repository.
 
+You should have downloaded the program [SourceTree](https://github.com/CityOfPhiladelphia/mapboard/wiki/SourceTree) already.
+
+Open SourceTree, and add your project by clicking "Add":
+
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/Git/Vue-Project-Git_01.JPG)
+
+
 
 ### [Next Step: Putting the Vue Project into Github](https://github.com/CityOfPhiladelphia/mapboard/wiki/Putting-The-Vue-Project-Into-Github)
