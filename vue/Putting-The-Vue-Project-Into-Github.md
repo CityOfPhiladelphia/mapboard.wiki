@@ -10,7 +10,7 @@ If you do not have one, create a Github account.
 
 If you work for the City of Philadelphia, send a request to be included as a contributor to the [City of Philadelphia Github account](https://github.com/CityOfPhiladelphia):
 
-![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Github_01.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Github/Vue-Github_01.JPG)
 
 Once you are admitted to the City of Philadelphia account,
 
