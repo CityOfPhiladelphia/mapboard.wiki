@@ -10,6 +10,10 @@ Open SourceTree, and add your project by clicking "Add":
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/Git/Vue-Project-Git_01.JPG)
 
+Then click "Browse" and find your project in your files:
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Git/Vue-Project-Git_02.JPG)
+
 
 
 ### [Next Step: Putting the Vue Project into Github](https://github.com/CityOfPhiladelphia/mapboard/wiki/Putting-The-Vue-Project-Into-Github)
