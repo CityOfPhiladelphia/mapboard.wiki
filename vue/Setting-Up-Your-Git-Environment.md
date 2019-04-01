@@ -4,4 +4,6 @@
 
 When you created the vue project, you initialized a git repository.
 
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Git/Vue-Project-Git_01.JPG)
+
 ### [Next Step: Putting the Vue Project into Github](https://github.com/CityOfPhiladelphia/mapboard/wiki/Putting-The-Vue-Project-Into-Github)
