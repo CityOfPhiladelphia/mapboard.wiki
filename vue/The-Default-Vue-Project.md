@@ -47,4 +47,4 @@ Go to localhost:8080 to see the default app that it built:
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_13.jpg)
 
 
-### [Previous Step - Try Out Vue DevTools](https://github.com/CityOfPhiladelphia/mapboard/wiki/Try-Out-Vue-DevTools)
+### [Next Step - Try Out Vue DevTools](https://github.com/CityOfPhiladelphia/mapboard/wiki/Try-Out-Vue-DevTools)
