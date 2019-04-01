@@ -12,6 +12,10 @@ If you work for the City of Philadelphia, send a request to be included as a con
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/Github/Vue-Github_01.JPG)
 
-Once you are admitted to the City of Philadelphia account,
+Once you are admitted to the City of Philadelphia account, create the remote repo by clicking the "New" button:
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Github/Vue-Github_02.JPG)
+
+
 
 ### [Next Step: Vue Project Package Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Package-Setup)
