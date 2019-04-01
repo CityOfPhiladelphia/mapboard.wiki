@@ -2,11 +2,11 @@
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
 ### [Previous Step - The Default Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/The-Default-Vue-Project)
 
-When you created the vue project, you initialized a git repository.
+When you created the vue project with Vue CLI, it initialized a Git repository for you.
 
-You should have downloaded the program [SourceTree](https://github.com/CityOfPhiladelphia/mapboard/wiki/SourceTree) already.
+Working with Git can be done from your command line program [ConEmu](https://github.com/CityOfPhiladelphia/mapboard/wiki/ConEmu), but you should also have downloaded the program [SourceTree](https://github.com/CityOfPhiladelphia/mapboard/wiki/SourceTree) already.
 
-Open SourceTree, and add your project by clicking "Add":
+Open SourceTree, and begin the process of adding your project by clicking "Add" near the top:
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/Git/Vue-Project-Git_01.JPG)
 
@@ -14,7 +14,7 @@ Then click "Browse" and find your project in your files:
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/Git/Vue-Project-Git_02.JPG)
 
-After selecting your project, click "Add":
+After selecting your project folder, click "Add":
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/Git/Vue-Project-Git_03.JPG)
 
