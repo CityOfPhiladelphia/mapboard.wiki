@@ -6,4 +6,6 @@ After you have completed creating a project, your Vue UI Vue Project Manager pag
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Default_01.JPG)
 
+![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Project-Default_02.JPG)
+
 ### [Next Step: Putting the Vue Project into Github](https://github.com/CityOfPhiladelphia/mapboard/wiki/Putting-The-Vue-Project-Into-Github)
