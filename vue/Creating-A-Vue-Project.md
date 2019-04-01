@@ -35,7 +35,7 @@ your project on your hard drive, and click "+ Create a new project here" at the 
 In the next set of options:
 * give your project a name
 * choose "yarn" as the package manager
-* make sure Initial git repository is selected
+* make sure "Initialize git repository" is selected
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/Create/Vue-Project-Create_03.JPG)
 <br>
