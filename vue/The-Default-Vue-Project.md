@@ -22,6 +22,29 @@ Find the project's folder in your files, and click "Select Folder" to add it to 
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_06.JPG)
 
-Here you can see that the default project created by Vue CLI has a number of important pieces:
+Here you can see that the default project created by Vue CLI has a number of folders and files.
 
-### [Next Step: Putting the Vue Project into Github](https://github.com/CityOfPhiladelphia/mapboard/wiki/Putting-The-Vue-Project-Into-Github)
+In the Vue UI, double click on the project name to enter it:
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_08.JPG)
+
+On the left, click on "Tasks." In the middle column, click "serve."  To the right, click "Run task":
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_09.JPG)
+
+It will take about a minute to build.  It will update you while it builds so you can see it going:
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_10.JPG)
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_11.JPG)
+
+Click on the "Output" tab to see instructions on how to visit the app that it built and is serving:
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_12.JPG)
+
+Go to localhost:8080 to see the default app that it built:
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_13.JPG)
+
+
+### [Next Step: Setting Up Your Git Environment](https://github.com/CityOfPhiladelphia/mapboard/wiki/Setting-Up-Your-Git-Environment)
