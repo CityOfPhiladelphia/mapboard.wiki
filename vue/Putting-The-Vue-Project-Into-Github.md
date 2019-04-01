@@ -1,6 +1,10 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
-### [Last Step - Default Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Default-Project)
+### [Previous Step - Default Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Default-Project)
+
+When you created the vue project, you initialized a git repository.
+
+You should create a remote git repository in Github, and push your code up to it.
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/Vue-Github_01.JPG)
 
