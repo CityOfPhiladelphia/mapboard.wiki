@@ -1,5 +1,13 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 
+## main.js configures what your mapboard contains
+
+This is the main file of your app.  You are going to call "mapboard" in one of two ways (addressed below) in this file, and pass it a lot of information about what you want you app to contain.
+
+At the top of the file, before you call "mapboard", you can put any other javascript you need to make things work - import statements, functions, variables...
+
+If you have split much of the information for the config out into other files, you will have to start this file by importing those other files.
+
 ## Importing FontAwesome icons
 
 You can use any icons from [FontAwesome](https://fontawesome.com/icons?d=gallery).  To do so, start this section of main.js with the following line:
