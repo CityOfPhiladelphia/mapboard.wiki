@@ -28,7 +28,19 @@ After your changes are staged, you click "commit" to make the changes part of an
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/Git/Vue-Project-Git_05.JPG)
 
+When you work on a project for a long time, you may create many "branches" of the project using git, and there may be a long history of commits of the different branches.  SourceTree also helps to see these things.  If you click to the "History" Workspace, you can see all of the previous commits listed:
 
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Git/Vue-Project-Git_06.JPG)
+
+You can use SourceTree to see all branches and switch between them:
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Git/Vue-Project-Git_07.JPG)
+
+You can also see info about a remote location that you can set your project to "push" the code to
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Git/Vue-Project-Git_08.JPG)
+
+In the next step, we will set up a remote repo in the website Github, which you will push your code to from your computer using Git and SourceTree.
 
 
 ### [Next Step: Putting the Vue Project into Github](https://github.com/CityOfPhiladelphia/mapboard/wiki/Putting-The-Vue-Project-Into-Github)
