@@ -34,17 +34,17 @@ On the left, click on "Tasks." In the middle column, click "serve."  To the righ
 
 It will take about a minute to build.  It will update you while it builds so you can see it going:
 
-![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_10.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_10.jpg)
 
-![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_11.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_11.jpg)
 
 Click on the "Output" tab to see instructions on how to visit the app that it built and is serving:
 
-![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_12.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_12.jpg)
 
 Go to localhost:8080 to see the default app that it built:
 
-![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_13.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_13.jpg)
 
 
 ### [Next Step: Setting Up Your Git Environment](https://github.com/CityOfPhiladelphia/mapboard/wiki/Setting-Up-Your-Git-Environment)
