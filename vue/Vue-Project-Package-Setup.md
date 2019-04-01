@@ -33,7 +33,9 @@ When you look at the GUI, when you click on the "Dependencies" tab on the left y
 You now have to add "mapboard" as a dependency too.  You can do that 2 ways:
 
 * in ConEmu, write "yarn add @philly/mapboard"
+
 OR
+
 * click the "+ Install dependency" button in the top right of the screenshot above
 
 If you use the "+ Install dependency" button, you will get a menu where you can find a dependency.  If you start
