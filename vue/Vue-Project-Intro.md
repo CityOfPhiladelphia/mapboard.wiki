@@ -24,10 +24,11 @@ NOT OPTIONAL:
 
 ### Next Steps
 
-#### [Creating A Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Creating-A-Vue-Project)
-#### [The Default Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/The-Default-Vue-Project)
-#### [Try Out Vue DevTools](https://github.com/CityOfPhiladelphia/mapboard/wiki/Try-Out-Vue-DevTools)
-#### [Setting Up Your Git Environment](https://github.com/CityOfPhiladelphia/mapboard/wiki/Setting-Up-Your-Git-Environment)
-#### [Putting the Vue Project into Github](https://github.com/CityOfPhiladelphia/mapboard/wiki/Putting-The-Vue-Project-Into-Github)
-#### [Vue Project Package Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Package-Setup)
-#### [Vue Project Folder Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Folder-Setup)
+* [Creating A Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Creating-A-Vue-Project)
+* [The Default Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/The-Default-Vue-Project)
+* [Try Out Vue DevTools](https://github.com/CityOfPhiladelphia/mapboard/wiki/Try-Out-Vue-DevTools)
+* [Setting Up Your Git Environment](https://github.com/CityOfPhiladelphia/mapboard/wiki/Setting-Up-Your-Git-Environment)
+* [Putting the Vue Project into Github](https://github.com/CityOfPhiladelphia/mapboard/wiki/Putting-The-Vue-Project-Into-Github)
+* [Vue Project Package Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Package-Setup)
+* [Vue Project Folder Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Folder-Setup)
+* [Creating a Vue Configuration File](https://github.com/CityOfPhiladelphia/mapboard/wiki/Creating-A-Vue-Configuration-File)
