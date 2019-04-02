@@ -21,3 +21,14 @@ By hitting save, even when you have no changes to save, the Vue CLI will create 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/VueConfig/Vue_Config_03.JPG)
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/VueConfig/Vue_Config_04.JPG)
+
+Copy the following text and add it to your file within the "{}":
+
+    transpileDependencies: [
+      '@philly/mapboard',
+      '@philly/vue-comps',
+      '@philly/vue-mapping',
+      '@philly/vue-datafetch',
+    ]
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/VueConfig/Vue_Config_05.JPG)
