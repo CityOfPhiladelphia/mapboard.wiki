@@ -9,3 +9,15 @@ There is also a VUE config file, which you need to make the Vue UI create to mak
 In the Vue UI, click on "Configuration" on the left, and "Vue CLI Configure your Vue project" in the middle column:
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/VueConfig/Vue_Config_01.JPG)
+
+If you just temporarily change any value, the buttons at the bottom will change so that you will have the opportunity to click on "Save changes" at the bottom:
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/VueConfig/Vue_Config_02.JPG)
+
+Note - you can erase your changes 1 second after you make them, and you will still have the option of "Save changes" at the bottom, which is all we need.  In the diagram above the example of a change was in the name of the Output directory, but you should not actually rename and save the change to the name of the Output directory.
+
+By hitting save, even when you have no changes to save, the Vue CLI will create an empty "vue.config.js" file in your project:
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/VueConfig/Vue_Config_03.JPG)
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/VueConfig/Vue_Config_04.JPG)
