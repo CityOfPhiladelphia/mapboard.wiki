@@ -4,11 +4,13 @@
 ![](https://s3.amazonaws.com/mapboard-images/Installation/RapidEnvironmentalEditor.JPG)
 
 This can be very useful if you:
-1. work for the City of Philadelphia and are always using our web proxy while at work
-2. use a laptop you take home from work in other places not on the proxy
+1. work for the City of Philadelphia and are usually using our web proxy while at work
 
-A lot of the development process described here requires a lot of programs (node, git) talking to the web, and if you go on and off the proxy
-a lot of the time, you have to change your environmental variables a lot so that they work.
+BUT ALSO
+
+2. use a laptop at work that you take other places that are not on the proxy (or you just use wifi at work sometimes like in meetings)
+
+A lot of the development process described here requires a lot of programs (node, git, sourceTree) talking to the web, and if you go on and off the proxy a lot of the time, you have to change your environmental variables a lot so that they work.
 
 When you are on the City of Philadelphia network, you need these 2 System Variables:
 
@@ -17,7 +19,7 @@ When you are on the City of Philadelphia network, you need these 2 System Variab
 
 When you are on wifi, you need them to NOT be in your variables.
 
-This program just makes it really easy to add and delete System Variables.
+This program just makes it really easy to add and delete System Variables, especially these 2.
 
 download here - https://www.rapidee.com/en/about
 
