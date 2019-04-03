@@ -1,6 +1,8 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
 
+![](https://s3.amazonaws.com/mapboard-images/Installation/RapidEnvironmentalEditor.JPG)
+
 This can be very useful if you:
 1. work for the City of Philadelphia and are always using our web proxy while at work
 2. use a laptop you take home from work in other places not on the proxy
@@ -19,4 +21,4 @@ This program just makes it really easy to add and delete System Variables.
 
 download here - https://www.rapidee.com/en/about
 
-Note - any program that is giving you a network error (like ConEmu) has to be restarted after you change and save your variable settings.
+Note - any program that is giving you a network error (like ConEmu or SourceTree) has to be restarted after you change and save your variable settings.
