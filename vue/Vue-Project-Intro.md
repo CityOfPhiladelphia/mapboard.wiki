@@ -8,6 +8,10 @@ This section will walk you through all of the pieces of this environment.
 
 ### 1. Installations
 
+If you work for the City of Philadelpiha, before you start trying to install things, make sure you read this so you have a way to troubleshoot installation errors you may get while on the city's proxy:
+
+* [Setting your System Variables](https://github.com/CityOfPhiladelphia/mapboard/wiki/Setting-Your-System-Variables)
+
 Use the following links to download and install the following free software:
 
 OPTIONAL:

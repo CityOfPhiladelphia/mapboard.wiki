@@ -1,0 +1,13 @@
+### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
+### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
+
+If you are on the City of Philadelphia network, installations you do using the command line will probably not work automatically, and you may get network or proxy errors.  You should add these 2 lines to your computer's System Variables in your Environmental Variables:
+
+http_proxy=http://proxy.phila.gov:8080
+https_proxy=http://proxy.phila.gov:8080
+
+The easiest way to do that is to download and use [Rapid Environmental Error](https://github.com/CityOfPhiladelphia/mapboard/wiki/Rapid-Environmental-Editor).
+
+Note: if you've already been getting errors, so you add those to your System Variables, you have to restart your command line tool after adding the Variables.
+
+Also note: if you go off the city network and use wifi, you have to remove those lines from your System Variables, or you will get network errors again in your command prompt.
