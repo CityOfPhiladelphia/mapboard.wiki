@@ -3,8 +3,8 @@
 
 If you are on the City of Philadelphia network, installations you do using the command line will probably not work automatically, and you may get network or proxy errors.  You should add these 2 lines to your computer's System Variables in your Environmental Variables:
 
-http_proxy=http://proxy.phila.gov:8080
-https_proxy=http://proxy.phila.gov:8080
+    http_proxy=http://proxy.phila.gov:8080
+    https_proxy=http://proxy.phila.gov:8080
 
 The easiest way to do that is to download and use [Rapid Environmental Error](https://github.com/CityOfPhiladelphia/mapboard/wiki/Rapid-Environmental-Editor).
 
