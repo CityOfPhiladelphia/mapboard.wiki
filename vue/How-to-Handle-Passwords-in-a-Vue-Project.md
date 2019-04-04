@@ -33,3 +33,8 @@ Since .env.local can't be put into Github, this will break the process which get
 The way to fix this is to put the passwords into Travis' Environmental Variables:
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/Passwords/Travis_Env_Variables.JPG)
+
+Then you add the following lines to your travis.yml file:
+
+    env:
+      - VUE_APP_CYCLOMEDIA_API_KEY=$CYCLOMEDIA_API_KEY VUE_APP_CYCLOMEDIA_PASSWORD=$CYCLOMEDIA_PASSWORD VUE_APP_CYCLOMEDIA_USERNAME=$CYCLOMEDIA_USERNAME VUE_APP_DEV_PICTOMETRY_API_KEY=$DEV_PICTOMETRY_API_KEY VUE_APP_PICTOMETRY_API_KEY=$PICTOMETRY_API_KEY VUE_APP_DEV_PICTOMETRY_SECRET_KEY=$DEV_PICTOMETRY_SECRET_KEY VUE_APP_PICTOMETRY_SECRET_KEY=$PICTOMETRY_SECRET_KEY
