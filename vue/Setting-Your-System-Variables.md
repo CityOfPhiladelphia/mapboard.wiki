@@ -6,7 +6,7 @@ If you are on the City of Philadelphia network, installations you do using the c
     http_proxy=http://proxy.phila.gov:8080
     https_proxy=http://proxy.phila.gov:8080
 
-The easiest way to do that is to download and use [Rapid Environmental Error](https://github.com/CityOfPhiladelphia/mapboard/wiki/Rapid-Environmental-Editor).
+The easiest way to do that is to download and use [Rapid Environmental Editor](https://github.com/CityOfPhiladelphia/mapboard/wiki/Rapid-Environmental-Editor).
 
 Note: if you've already been getting errors, so you add those to your System Variables, you have to restart your command line tool after adding the Variables.
 
