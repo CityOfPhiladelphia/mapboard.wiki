@@ -1,5 +1,6 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
+### [Previous Step - Text Editor: Atom](https://github.com/CityOfPhiladelphia/mapboard/wiki/Atom)
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/RapidEnvironmentalEditor.JPG)
 
@@ -24,3 +25,5 @@ This program just makes it really easy to add and delete System Variables, espec
 download here - https://www.rapidee.com/en/about
 
 Note - any program that is giving you a network error (like ConEmu or SourceTree) has to be restarted after you change and save your variable settings.
+
+### [Next Step - Versioning: Git](https://github.com/CityOfPhiladelphia/mapboard/wiki/Git)
