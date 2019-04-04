@@ -8,7 +8,7 @@ If you are on the City of Philadelphia network, installations you do using the c
 
 The easiest way to do that is to download and use [Rapid Environmental Editor](https://github.com/CityOfPhiladelphia/mapboard/wiki/Rapid-Environmental-Editor).
 
-Note: if you've already been getting errors, so you add those to your System Variables, you have to restart your command line tool after adding the Variables.
+Note: if you've already been getting errors, and then you add those to your System Variables, you have to restart your command line tool after adding the variables - the currently running command prompt will not know about the new additions to System Variables.
 
 Also note: if you go off the city network and use wifi, you have to remove those lines from your System Variables, or you will get network errors again in your command prompt.
 
