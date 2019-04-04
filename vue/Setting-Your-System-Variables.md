@@ -16,3 +16,5 @@ TBD: are these commands required?:
 
     npm config set proxy http://proxy.phila.gov:8080
     npm config set https-proxy http://proxy.phila.gov:8080
+
+They can't hurt, but I do not know if this process works without them.
