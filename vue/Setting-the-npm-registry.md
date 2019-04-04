@@ -1,5 +1,6 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
+### [Previous Step - Setting Your System Variables](https://github.com/CityOfPhiladelphia/mapboard/wiki/Setting-Your-System-Variables)
 
 You can't do this until you have installed Node and Yarn, but there is a command you have to write out in your ConEmu prompt after installing Node and Yarn:
 
