@@ -7,7 +7,7 @@ If you work for the City of Philadelphia, you can add Cyclomedia and Pictometry 
 
 These widgets require passwords for those services to be passed within your code.  You can't put the City of Philadelphia's passwords for these services directly into your code and push it up to Github however.
 
-The trick is to create a file at the base of your project called .env.local
+To get hidden passwords into your project, create a file at the base of your project called .env.local
 
 If you check your .gitignore file, .env.local should already be in it automatically.  If it is not, add it to the .gitignore
 
@@ -19,4 +19,17 @@ In your .env.local file, add passwords like this (with no spaces, quotes, or sem
     VUE_APP_PICTOMETRY_API_KEY=*your-api-key*
     VUE_APP_PICTOMETRY_SECRET_KEY=*your-secret-key*
 
+Now the passwords will be available anywhere in your vue code as:
+
+    process.env.VUE_APP_CYCLOMEDIA_API_KEY
+    process.env.VUE_APP_CYCLOMEDIA_PASSWORD...
+
 Vue's instructions for this are here: https://cli.vuejs.org/guide/mode-and-env.html#environment-variables
+
+If you are using Travis to push the files to Amazon S3, it will only have access to files that are in Github.
+
+Since .env.local can't be put into Github, this will break the process which gets the passwords into your code.
+
+The way to fix this is to put the passwords into Travis' Environmental Variables:
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Passwords/Travis_Env_Variables.JPG)
