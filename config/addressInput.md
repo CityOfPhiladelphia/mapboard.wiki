@@ -23,8 +23,8 @@ Note that some of these options are only used if the map is not included or hidd
 
 |option|definition|only for topic panel?|required?|
 |---|---|---|---|
-|width|sets the width|true|no, default is 350px|
-|mapWidth||||
+|width|sets the width when the input is in the topic panel|true|no, default is 350px|
+|mapWidth|sets the width when the input is in the topic panel|false|no, there is a default|
 |position|sets the position, options are left, right, center|true|no, default is right|
 |autocompleteEnabled|turns on autocomplete|false|no, default is false|
 |autocompleteMax|if autocomplete is turned on, sets max number of suggestions|false|no|
@@ -34,6 +34,7 @@ Example:
 
     addressInput: {
       width: 415,
+      mapWidth: 300,
       position: 'right',
       autocompleteEnabled: false,
       autocompleteMax: 15,
