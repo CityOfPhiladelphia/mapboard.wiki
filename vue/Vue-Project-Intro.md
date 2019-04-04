@@ -40,3 +40,4 @@ NOT OPTIONAL:
 * [Vue Project Package Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Package-Setup)
 * [Vue Project Folder Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Folder-Setup)
 * [Creating a Vue Configuration File](https://github.com/CityOfPhiladelphia/mapboard/wiki/Creating-A-Vue-Configuration-File)
+* [How to Handle Passwords in a Vue Project]((https://github.com/CityOfPhiladelphia/mapboard/wiki/How-to-Handle-Passwords-in-a-Vue-Project)

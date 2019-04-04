@@ -30,9 +30,9 @@ When you look at the GUI, when you click on the "Dependencies" tab on the left y
 <br>
 <br>
 
-You now have to add "mapboard" as a dependency too.  You can do that in either of 2 ways:
+You now have to add "mapboard" (or, if you working on a project using layerboard, you have to add "layerboard") as a dependency too.  You can do that in either of 2 ways:
 
-* in ConEmu, write "yarn add @philly/mapboard"
+* in ConEmu, write "yarn add @philly/mapboard" (or @philly/layerboard)
 
 OR
 
@@ -48,6 +48,8 @@ typing "@philly/mapboard", it will filter the options to show you mapboard:
 <br>
 <br>
 <br>
+
+If you are using layerboard instead of mapboard, all of this should work for layerboard too.
 
 Whichever way you do it, after it has installed, you will see the @philly/mapboard package in both
 package.json and the dependencies list of the GUI, and you will see mapboard in an @philly
