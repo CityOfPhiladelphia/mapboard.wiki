@@ -11,3 +11,8 @@ The easiest way to do that is to download and use [Rapid Environmental Error](ht
 Note: if you've already been getting errors, so you add those to your System Variables, you have to restart your command line tool after adding the Variables.
 
 Also note: if you go off the city network and use wifi, you have to remove those lines from your System Variables, or you will get network errors again in your command prompt.
+
+TBD: are these commands required?:
+
+    npm config set proxy http://proxy.phila.gov:8080
+    npm config set https-proxy http://proxy.phila.gov:8080
