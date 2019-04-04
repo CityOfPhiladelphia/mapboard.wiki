@@ -33,4 +33,4 @@ Copy the following text and add it to your file within the "{}":
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/VueConfig/Vue_Config_05.JPG)
 
-### [Next Step - How to Handle Passwords in a Vue Project]((https://github.com/CityOfPhiladelphia/mapboard/wiki/How-to-Handle-Passwords-in-a-Vue-Project)
+### [Next Step - How to Handle Passwords in a Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/How-to-Handle-Passwords-in-a-Vue-Project)
