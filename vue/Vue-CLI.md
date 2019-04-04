@@ -18,3 +18,5 @@ If you work for the City of Philadelphia and run into network issues with this i
 
 * [Setting your System Variables](https://github.com/CityOfPhiladelphia/mapboard/wiki/Setting-Your-System-Variables)
 * [Setting the npm registry](https://github.com/CityOfPhiladelphia/mapboard/wiki/Setting-the-npm-registry)
+
+### [Next Step: Creating A Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Creating-A-Vue-Project)
