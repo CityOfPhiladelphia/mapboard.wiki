@@ -6,12 +6,14 @@ BUT it does require you to spend some time installing everything and setting up 
 
 This section will walk you through all of the pieces of this environment.
 
-### 1. Installations
+### 1. City of Philadelphia Network, Proxy, and Firewall Considerations
 
 If you work for the City of Philadelpiha, before you start trying to install things, make sure you read this so you have a way to troubleshoot installation errors you may get while on the city's proxy:
 
 * [Setting your System Variables](https://github.com/CityOfPhiladelphia/mapboard/wiki/Setting-Your-System-Variables)
 * [Setting the npm registry](https://github.com/CityOfPhiladelphia/mapboard/wiki/Setting-the-npm-registry)
+
+### 2. Installations
 
 Use the following links to download and install the following free software:
 
@@ -30,7 +32,7 @@ NOT OPTIONAL:
 * [Command line program for working with packages: Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/Yarn)
 * [Browser Based program for developing sites: Vue CLI](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-CLI)
 
-### 2. Setting up a Project
+### 3. Setting up a Project
 
 * [Creating A Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Creating-A-Vue-Project)
 * [The Default Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/The-Default-Vue-Project)
