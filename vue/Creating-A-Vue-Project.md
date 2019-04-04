@@ -87,6 +87,11 @@ You will get a screen for a few minutes that looks like this:
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/Create/Vue-Project-Create_07.JPG)
 
+If you work for the City of Philadelphia and run into network issues with this installation make sure you have checked out:
+
+* [Setting your System Variables](https://github.com/CityOfPhiladelphia/mapboard/wiki/Setting-Your-System-Variables)
+* [Setting the npm registry](https://github.com/CityOfPhiladelphia/mapboard/wiki/Setting-the-npm-registry)
+
 When it has completed creating the project, move onto the next step - the explanation of the default project you have created.
 
 ### [Next Step - The Default Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/The-Default-Vue-Project)
