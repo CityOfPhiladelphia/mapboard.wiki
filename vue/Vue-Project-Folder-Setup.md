@@ -14,6 +14,8 @@ You can also right away delete the following files:
 * src/App.vue
 * src/store.js
 
-You are also going to completely replace everything in main.js using the following [guide to main.js](https://github.com/CityOfPhiladelphia/mapboard/wiki/main.js)
+You are also going to completely replace everything in main.js using the following [mapboard guide to main.js](https://github.com/CityOfPhiladelphia/mapboard/wiki/main.js)
+
+If you are using layerboard, use this [layerboard guide to main.js](https://github.com/CityOfPhiladelphia/layerboard/wiki/main.js)
 
 ### [Next Step: Creating a Vue Configuration File](https://github.com/CityOfPhiladelphia/mapboard/wiki/Creating-A-Vue-Configuration-File)
