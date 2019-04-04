@@ -12,3 +12,8 @@ Vue CLI lets you run a Graphical User Interface (GUI) in the browser which will:
 Once you have yarn installed, you can easily install Vue CLI
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/vueCli_01.JPG)
+
+If you work for the City of Philadelphia and run into network issues with this installation make sure you have checked out:
+
+* [Setting your System Variables](https://github.com/CityOfPhiladelphia/mapboard/wiki/Setting-Your-System-Variables)
+* [Setting the npm registry](https://github.com/CityOfPhiladelphia/mapboard/wiki/Setting-the-npm-registry)
