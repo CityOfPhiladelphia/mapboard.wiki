@@ -19,7 +19,9 @@ In your .env.local file, add passwords like this (with no spaces, quotes, or sem
     VUE_APP_PICTOMETRY_API_KEY=*your-api-key*
     VUE_APP_PICTOMETRY_SECRET_KEY=*your-secret-key*
 
-Now the passwords will be available anywhere in your vue code as:
+They have to start "VUE_APP_...", or they won't be available in your code.
+
+As long as they do start that way, the passwords will be available anywhere in your vue code as:
 
     process.env.VUE_APP_CYCLOMEDIA_API_KEY
     process.env.VUE_APP_CYCLOMEDIA_PASSWORD...
