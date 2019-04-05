@@ -2,14 +2,18 @@
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
 ### [Previous Step: Putting the Vue Project into Github](https://github.com/CityOfPhiladelphia/mapboard/wiki/Putting-The-Vue-Project-Into-Github)
 
+Note for understanding this section: there is a brief description of what the "package.json" file is and what "node_modules" folder is in the [wiki page for Node](https://github.com/CityOfPhiladelphia/mapboard/wiki/Node), and a more complete intro is the Node Package Manager (NPM) [about section](https://docs.npmjs.com/about-npm/), if you need a review.
+
 After you have finished creating your project, you should have the same folder and file structure which you can see in
 the picture below.  If you open the file "package.json", you will also see what is below:
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_002.JPG)
 
-A brief description of what the "package.json" file is and what "node_modules" is in the [wiki page for Node](https://github.com/CityOfPhiladelphia/mapboard/wiki/Node), and a more complete intro is the Node Package Manager (NPM) [about section](https://docs.npmjs.com/about-npm/), if you need a review.
+In your package.json "dependencies" you see "vue" and "vuex".  That is because "writing a vue project" or "using vue in your project" means downloading the Vue package (made by the Vue team) off the web, and then writing parts of your code that "import" it.
 
-In your package.json "dependencies" you see "vue" and "vuex", and in the "devDependencies" you see "vue-template-compiler."  These are all packages that Node has already downloaded for you.  If you look in the node_modules folder that was created, among many other folders that have been brought in, you will find folders containing these packages:
+Also, in the "devDependencies" section of package.json, you see "vue-template-compiler."
+
+Node has already downloaded all dependencies and devDependencies for you.  If you look in the node_modules folder that was created, among many other folders that have been brought in, you will find folders containing these packages:
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_03.JPG)
 
@@ -25,7 +29,9 @@ When you look at the GUI, when you click on the "Dependencies" tab on the left y
 <br>
 <br>
 
-You now have to add "mapboard" (or, if you working on a project using layerboard, you have to add "layerboard") as a dependency too.  You can do that in either of 2 ways:
+You now have to add "@philly/mapboard" (or, if you working on a project using layerboard, you have to add "@philly/layerboard") as a dependency too.  Just like Vue is a package you get from the web (and which was made by the Vue team), "@philly/mapboard" is a package you get from the web.  It is made by people at the City of Philadelphia instead of a private company or non-profit, but using you get it into your project and use this code the same way.
+
+You can do that in either of 2 ways:
 
 * in ConEmu, write "yarn add @philly/mapboard" (or @philly/layerboard)
 
