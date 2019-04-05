@@ -52,8 +52,8 @@ If you are using layerboard instead of mapboard, all of this should work for lay
 Whichever way you do it, after it has installed, you will see the @philly/mapboard package in both
 the dependencies list of the Vue CLI GUI and your package.json, and you will see mapboard in the folder node_modules/@philly:
 
-![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_06.JPG)
-![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_08.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_06_02.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_08_02.JPG)
 
 Note that in your node_modules/@philly folder, you also see vue-comps, vue-mapping, and vue-datafetch.  Even though you did not make them dependencies of your project, they have been downloaded for you because they are dependencies of mapboard (or layerboard).
 
