@@ -54,6 +54,7 @@ the dependencies list of the Vue CLI GUI and your package.json, and you will see
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_06_02.JPG)
 <br>
+<br>
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_08_02.JPG)
 
 Note that in your node_modules/@philly folder, you also see vue-comps, vue-mapping, and vue-datafetch.  Even though you did not make them dependencies of your project, they have been downloaded for you because they are dependencies of mapboard (or layerboard).
