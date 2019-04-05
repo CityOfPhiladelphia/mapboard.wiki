@@ -5,8 +5,8 @@
 Vue CLI lets you run a Graphical User Interface (GUI) in your browser ([Chrome or Firefox only](https://github.com/CityOfPhiladelphia/mapboard/wiki/Chrome-or-Firefox)) which will:
 
 * keep track of projects for you
-* allow you to do all tasks involving importing packages and bundling with the GUI
-* configure all the parts of the bundling that are really hard for you
+* allow you to do all tasks involving importing packages and bundling
+* automatically configure all the parts of bundling that are traditionally difficult
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/vueCli_02.JPG)
 
