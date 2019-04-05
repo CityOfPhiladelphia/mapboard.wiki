@@ -8,7 +8,7 @@ It does not work in Internet Explorer.
 
 Download and use either Chrome or Firefox:
 
-Chrome - https://www.google.com/chrome/
-Firefox - https://www.mozilla.org/en-US/firefox/?v=a
+* Chrome - https://www.google.com/chrome/
+* Firefox - https://www.mozilla.org/en-US/firefox/?v=a
 
 ### [Next Step - Versioning: Git](https://github.com/CityOfPhiladelphia/mapboard/wiki/Git)
