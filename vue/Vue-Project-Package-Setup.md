@@ -15,7 +15,7 @@ Also, in the "devDependencies" section of package.json, you see a package called
 
 Node has already downloaded all dependencies and devDependencies for you.  If you look in the node_modules folder that was created, among many other folders that have been brought in, you will find folders containing these packages:
 
-![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_03_02.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_03_02.jpg)
 
 (the many other folders you see in node_modules are dependencies of dependencies)
 <br>
