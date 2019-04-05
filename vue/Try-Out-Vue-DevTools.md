@@ -2,9 +2,9 @@
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
 ### [Previous Step - The Default Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/The-Default-Vue-Project)
 
-You should have installed the [Chrome DevTools for Vue](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-DevTools) plugin.
+You should have installed the [Vue Devtools](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-DevTools) plugin.
 
-While you are running the Vue Default page, you can see how the DevTools plugin works.
+While you are running the Vue Default page, you can see how the Devtools plugin works.
 
 Hit F12 to open Chrome's developer tools.  It will open on the "Console" tab:
 
