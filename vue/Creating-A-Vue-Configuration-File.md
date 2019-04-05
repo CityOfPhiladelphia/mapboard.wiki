@@ -33,7 +33,7 @@ Copy the following text and add it to your file within the "{}":
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/VueConfig/Vue_Config_05.JPG)
 
-What is going on here?
+#### Why do you have to do this?
 
 The packages above all have modern es6 javascript in them.  This kind of js does not work in old Internet Explorer versions, including IE 11.
 
