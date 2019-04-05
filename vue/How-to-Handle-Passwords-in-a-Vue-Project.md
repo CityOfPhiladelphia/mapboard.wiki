@@ -1,9 +1,8 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
-
 ### [Previous Step: Creating a Vue Configuration File](https://github.com/CityOfPhiladelphia/mapboard/wiki/Creating-A-Vue-Configuration-File)
 
-### .env.local
+## .env.local
 
 If you work for the City of Philadelphia, you can add Cyclomedia and Pictometry widgets to your mapboard (or layerboard) app.
 
@@ -30,7 +29,7 @@ As long as they do start that way, the passwords will be available anywhere in y
 
 Vue's instructions for this are here: https://cli.vuejs.org/guide/mode-and-env.html#environment-variables
 
-### Travis
+## Travis
 
 If you are using Travis to push the files to Amazon S3, it will only have access to files that are in Github.
 
