@@ -29,7 +29,7 @@ When you look at the GUI, when you click on the "Dependencies" tab on the left y
 <br>
 <br>
 
-You now have to add "@philly/mapboard" (or, if you working on a project using layerboard, you have to add "@philly/layerboard") as a dependency too.  Just like Vue is a package you get from the web (and which was made by the Vue team), "@philly/mapboard" is a package you get from the web.  It is made by people at the City of Philadelphia instead of a private company or non-profit, but using you get it into your project and use this code the same way.
+You now have to add "@philly/mapboard" (or, if you working on a project using layerboard, you have to add "@philly/layerboard") as a dependency too.  Just like Vue is a package you get from the web (and which was made by the Vue team), "@philly/mapboard" is a package you get from the web.  It is made by people at the City of Philadelphia instead of a private company or non-profit, but you get it into your project and use this code the same way.
 
 You can do that in either of 2 ways:
 
