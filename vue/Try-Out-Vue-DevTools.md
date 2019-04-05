@@ -2,7 +2,7 @@
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
 ### [Previous Step - The Default Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/The-Default-Vue-Project)
 
-You should have installed the [Vue Devtools](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-DevTools) plugin.
+You should have installed the [Vue Devtools](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Devtools) plugin.
 
 While you are running the Vue Default page, you can see how the Devtools plugin works.
 
