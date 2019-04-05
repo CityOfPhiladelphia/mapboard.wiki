@@ -53,13 +53,9 @@ Whichever way you do it, after it has installed, you will see the @philly/mapboa
 package.json and the dependencies list of the GUI, and you will see mapboard in an @philly
 folder in node_modules:
 
-![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_05.JPG)
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_06.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_08.JPG)
 
-Note that in your node_modules/@philly folder, you will also see vue-comps, vue-mapping, and vue-datafetch:
-
-![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_07.JPG)
-
-Even though you did not make them dependencies of your project, they have been downloaded for you because they are dependencies of mapboard (or layerboard).
+Note that in your node_modules/@philly folder, you also see vue-comps, vue-mapping, and vue-datafetch.  Even though you did not make them dependencies of your project, they have been downloaded for you because they are dependencies of mapboard (or layerboard).
 
 ### [Next Step: Vue Project Folder Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Folder-Setup)
