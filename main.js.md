@@ -28,7 +28,7 @@ Finally, you have to add the imported icons to the library as follows:
 
     library.add(faDotCircle, faHome, faBook);
 
-Instructions for using [Font Awesome Pro icons are here](https://github.com/CityOfPhiladelphia/mapboard/wiki/Using-Free-and-Pro-Font-Awesome-Icons)
+If you work for the City of Philadelphia, instructions for using the city account to use [Font Awesome Pro icons are here](https://github.com/CityOfPhiladelphia/mapboard/wiki/Using-Free-and-Pro-Font-Awesome-Icons)
 
 ## Importing your other files
 
