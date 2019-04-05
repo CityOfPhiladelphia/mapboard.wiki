@@ -22,7 +22,7 @@ OPTIONAL:
 * [Command line tool: ConEmu](https://github.com/CityOfPhiladelphia/mapboard/wiki/ConEmu)
 * [Text Editor: Atom](https://github.com/CityOfPhiladelphia/mapboard/wiki/Atom)
 * [Rapid Environmental Editor](https://github.com/CityOfPhiladelphia/mapboard/wiki/Rapid-Environmental-Editor)
-* [Vue.js devtools plugin for chrome](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-DevTools)
+* [Vue.js devtools browser plugin](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-DevTools)
 
 NOT OPTIONAL:
 
