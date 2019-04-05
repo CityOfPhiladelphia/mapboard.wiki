@@ -61,5 +61,3 @@ mapboard uses components and functions from other libraries created by the City 
 |pvd|[phila-vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch)|[wiki](https://github.com/CityOfPhiladelphia/phila-vue-datafetch/wiki)|[@philly/vue-datafetch](https://www.npmjs.com/package/@philly/vue-datafetch)|
 
 See notes about [development here](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Development)
-
-See notes about [fontawesome here](https://github.com/CityOfPhiladelphia/mapboard/wiki/fontawesome).
