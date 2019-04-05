@@ -9,7 +9,7 @@ the picture below.  If you open the file "package.json", you will see something 
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_002.JPG)
 
-In your package.json "dependencies" you see "vue" and "vuex".  That is because "writing a vue project" or "using vue in your project" means downloading the Vue package (made by the Vue team) off the web (and then writing parts of your code that "import" the package from your node_modules folder).
+In your package.json "dependencies" you see "vue" and "vuex".  That is because "writing a vue project" or "using vue in your project" means downloading the Vue package (made by the Vue team) off the web, and then writing parts of your code that "import" the package from your node_modules folder.
 
 Also, in the "devDependencies" section of package.json, you see a package called "vue-template-compiler."
 
