@@ -2,7 +2,7 @@
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
 ### [Previous Step: Vue Project Folder Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Folder-Setup)
 
-We already have and will continue in this wiki to refer to a MAPBOARD config file that you create to configure mapboard.
+We already have and will continue in this wiki to refer to a MAPBOARD config file (main.js) that you create to configure a project that uses mapboard.
 
 There is also a VUE config file, which you need to make the Vue UI create to make your app work in Internet Explorer 11.
 
@@ -32,5 +32,13 @@ Copy the following text and add it to your file within the "{}":
     ]
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/VueConfig/Vue_Config_05.JPG)
+
+What is going on here?
+
+The packages above all have modern es6 javascript in them.  This kind of js does not work in old Internet Explorer versions, including IE 11.
+
+You included Babel when you created your project.  Babel is a system that replaces all of your es6 code with older js when your project gets compiled, so that it will work with IE 11.  But it is only set up originally to apply Babel to the things in your code, not in the dependencies your project uses, including mapboard, vue-comps, vue-mapping, and vue-datafetch.
+
+By adding those lines to your vue.config.js, you tell it to also use Babel on those packages.
 
 ### [Next Step - How to Handle Passwords in a Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/How-to-Handle-Passwords-in-a-Vue-Project)
