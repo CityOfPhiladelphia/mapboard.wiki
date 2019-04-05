@@ -49,7 +49,7 @@ but these instructions will not include anything to help with ESLint.
 
 Then click "Create Project"
 
-![](https://s3.amazonaws.com/mapboard-images/VueProject/Create/Vue-Project-Create_05.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Create/Vue-Project-Create_05_2.JPG)
 <br>
 <br>
 <br>
