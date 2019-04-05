@@ -9,13 +9,13 @@ the picture below.  If you open the file "package.json", you will see something 
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_002.JPG)
 
-In your package.json "dependencies" you see "vue" and "vuex".  That is because "writing a vue project" or "using vue in your project" means downloading the Vue package (made by the Vue team) off the web, and then writing parts of your code that "import" the package from your node_modules folder.  The Vue CLI included the package "vue" by default, and you told it to include "vuex."
+In your package.json "dependencies" you should just see "vue" - when the Vue CLI created the project, it included this by default.  That is because "writing a vue project" or "using vue in your project" means downloading the vue package (made by the vue team) off the web, and then writing parts of your code that "import" the package from your node_modules folder.
 
 Also, in the "devDependencies" section of package.json, you see a package called "vue-template-compiler."  Vue CLI also included that automatically.
 
 Node has already downloaded all dependencies and devDependencies for you.  If you look in the node_modules folder that was created, among many other folders that have been brought in, you will find folders containing these packages:
 
-![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_03.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_03_02.JPG)
 
 (the many other folders you see in node_modules are dependencies of dependencies)
 <br>
@@ -24,7 +24,7 @@ Node has already downloaded all dependencies and devDependencies for you.  If yo
 
 When you look at the GUI, when you click on the "Dependencies" tab on the left you will see the same packages:
 
-![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_001.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_001_02.JPG)
 <br>
 <br>
 <br>
@@ -42,7 +42,7 @@ OR
 If you use the "+ Install dependency" button, you will get a menu where you can find a dependency.  If you start
 typing "@philly/mapboard", it will filter the options to show you mapboard:
 
-![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_04.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_04_02.JPG)
 <br>
 <br>
 <br>
