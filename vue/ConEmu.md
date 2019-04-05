@@ -7,7 +7,7 @@ download here - https://conemu.github.io/
 
 this is OPTIONAL because you can use the simple Windows cmd.exe, but ConEmu is more user friendly:
 
-* you can paste into it
+* you can copy from it and paste into it
 * you can open multiple consoles in the single window
 
 ### [Next Step - Text Editor: Atom](https://github.com/CityOfPhiladelphia/mapboard/wiki/Atom)
