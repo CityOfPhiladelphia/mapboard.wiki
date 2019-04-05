@@ -7,7 +7,7 @@ Note for understanding this section: there is a brief description of what the "p
 After you have finished creating your project, you should have the same folder and file structure which you can see in
 the picture below.  If you open the file "package.json", you will see something similar to what is below:
 
-![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_002.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_002_02.JPG)
 
 In your package.json "dependencies" you should just see "vue" - when the Vue CLI created the project, it included this by default.  That is because "writing a vue project" or "using vue in your project" means downloading the vue package (made by the vue team) off the web, and then writing parts of your code that "import" the package from your node_modules folder.
 
