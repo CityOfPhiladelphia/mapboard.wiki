@@ -37,7 +37,7 @@ What is going on here?
 
 The packages above all have modern es6 javascript in them.  This kind of js does not work in old Internet Explorer versions, including IE 11.
 
-You included Babel when you created your project.  Babel is a system that replaces all of your es6 code with older js when your project gets compiled, so that it will work with IE 11.  But it is only set up originally to apply Babel to the things in your code, not in the dependencies your project uses, including mapboard, vue-comps, vue-mapping, and vue-datafetch.
+You included the devDependency Babel when you created your project.  Babel is a system that replaces all of your es6 code with older js when your project gets compiled, so that it will work with IE 11.  But it is only set up originally to apply Babel to the things in your code, not in the dependencies your project uses, including mapboard, vue-comps, vue-mapping, and vue-datafetch.
 
 By adding those lines to your vue.config.js, you tell it to also use Babel on those packages.
 
