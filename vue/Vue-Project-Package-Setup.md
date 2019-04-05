@@ -50,8 +50,7 @@ typing "@philly/mapboard", it will filter the options to show you mapboard:
 If you are using layerboard instead of mapboard, all of this should work for layerboard too.
 
 Whichever way you do it, after it has installed, you will see the @philly/mapboard package in both
-the dependencies list of the Vue CLI GUI and your package.json, and you will see mapboard in an @philly
-folder in node_modules:
+the dependencies list of the Vue CLI GUI and your package.json, and you will see mapboard in the folder node_modules/@philly:
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_06.JPG)
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_08.JPG)
