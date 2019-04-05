@@ -20,7 +20,7 @@ This works because both of those libraries include the following as dependencies
 * @fortawesome/free-solid-svg-icons
 * @fortawesome/vue-fontawesome
 
-To use this infrastructure, you have to add the following line:
+To use this infrastructure, you have to add the following line at the top of your main.js:
 
     import { library } from '@fortawesome/fontawesome-svg-core';
 
@@ -36,4 +36,32 @@ Finally, you have to add the imported icons to the library as follows:
 
 ## Pro Icons
 
-If you work for the City of Philadelphia, you can use the city's Pro Font Awesome account to add pro icons to your project.
+If you work for the City of Philadelphia, you can use the city's Pro Font Awesome account to add pro icons to your project.  You have to add a pro library to your project.  In ConEmu write:
+
+    yarn add @fortawesome/pro-light-svg-icons
+
+Then in your main.js include anything from that package:
+
+    import { faAcorn } from '@fortawesome/pro-light-svg-icons/faAcorn';
+
+Then add your icons to your library:
+
+    library.add(faAcorn);
+
+
+You then have to get create a file called .npmrc, put it in the .gitignore, and include the City of Philadelphia's Font Awesome key:
+
+    @fortawesome:registry=https://npm.fontawesome.com/
+    //npm.fontawesome.com/:_authToken=*the City of Philadelphia Font Awesome key_*
+
+
+## Travis
+
+Since your .npmrc cannot go into GitHub, Travis will not be able to get the City of Philadelphia Font Awesome key when you push to S3.  You have to put the City's key into the project in Travis:
+
+![](https://s3.amazonaws.com/mapboard-images/VueProject/FontAwesome/Travis.JPG)
+
+Then add this line to your travis.yml file:
+
+    before_install:
+    - printf "@fortawesome:registry=https://npm.fontawesome.com/\n//npm.fontawesome.com/:_authToken=${FA_AUTH_TOKEN}" >> ~/.npmrc
