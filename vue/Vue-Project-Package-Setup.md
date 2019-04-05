@@ -2,16 +2,16 @@
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
 ### [Previous Step: Putting the Vue Project into Github](https://github.com/CityOfPhiladelphia/mapboard/wiki/Putting-The-Vue-Project-Into-Github)
 
-Note for understanding this section: there is a brief description of what the "package.json" file is and what "node_modules" folder is in the [wiki page for Node](https://github.com/CityOfPhiladelphia/mapboard/wiki/Node), and a more complete intro is the Node Package Manager (NPM) [about section](https://docs.npmjs.com/about-npm/), if you need a review.
+Note for understanding this section: there is a brief description of what the "package.json" file and the "node_modules" folder are in the [wiki page for Node](https://github.com/CityOfPhiladelphia/mapboard/wiki/Node), and a more complete intro is the Node Package Manager (NPM) [about section](https://docs.npmjs.com/about-npm/), if you need a review.
 
 After you have finished creating your project, you should have the same folder and file structure which you can see in
-the picture below.  If you open the file "package.json", you will also see what is below:
+the picture below.  If you open the file "package.json", you will see something similar to what is below:
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_002.JPG)
 
-In your package.json "dependencies" you see "vue" and "vuex".  That is because "writing a vue project" or "using vue in your project" means downloading the Vue package (made by the Vue team) off the web, and then writing parts of your code that "import" it.
+In your package.json "dependencies" you see "vue" and "vuex".  That is because "writing a vue project" or "using vue in your project" means downloading the Vue package (made by the Vue team) off the web (and then writing parts of your code that "import" the package from your node_modules folder).
 
-Also, in the "devDependencies" section of package.json, you see "vue-template-compiler."
+Also, in the "devDependencies" section of package.json, you see a package called "vue-template-compiler."
 
 Node has already downloaded all dependencies and devDependencies for you.  If you look in the node_modules folder that was created, among many other folders that have been brought in, you will find folders containing these packages:
 
