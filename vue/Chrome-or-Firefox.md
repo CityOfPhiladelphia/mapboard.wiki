@@ -1,6 +1,6 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
-### [Previous Step - Rapid Environmental Editor](https://github.com/CityOfPhiladelphia/mapboard/wiki/Rapid-Environmental-Editor)
+### [Previous Step - Vue.js devtools plugin for chrome](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-DevTools)
 
 Using Vue CLI means that you will be organizing projects using a GUI that the program runs in a page of your own browser.
 

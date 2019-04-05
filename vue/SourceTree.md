@@ -8,4 +8,4 @@ download here - https://www.sourcetreeapp.com/
 
 This lets you do commits to Github by clicking buttons, rather than using the command line.
 
-### [Next Step - Vue.js devtools plugin for chrome](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-DevTools)
+### [Next Step - Enabling Javascript Package System: Node](https://github.com/CityOfPhiladelphia/mapboard/wiki/Node)

@@ -26,4 +26,4 @@ download here - https://www.rapidee.com/en/about
 
 Note - any program that is giving you a network error (like ConEmu or SourceTree) has to be restarted after you change and save your variable settings.
 
-### [Next Step - Chrome or Firefox](https://github.com/CityOfPhiladelphia/mapboard/wiki/Chrome-or-Firefox)
+### [Next Step - Vue.js devtools plugin for chrome](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-DevTools)
