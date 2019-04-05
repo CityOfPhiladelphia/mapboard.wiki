@@ -57,7 +57,7 @@ Then click "Create Project"
 If you think you will go through this many times, you might want to save your selections as a preset.
 You could call it "babel only" or something simple, so that you can remember what is selected in it.
 
-![](https://s3.amazonaws.com/mapboard-images/VueProject/Create/Vue-Project-Create_06.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/Create/Vue-Project-Create_06_02.JPG)
 <br>
 <br>
 <br>
