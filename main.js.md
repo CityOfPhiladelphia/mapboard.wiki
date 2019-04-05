@@ -8,7 +8,7 @@ At the top of the file, before you call "mapboard", you can put any other javasc
 
 If you have split much of the information for the config out into other files, you will have to start this file by importing those other files.
 
-## Importing FontAwesome icons
+## Importing Font Awesome icons
 
 You can automatically use any icons from two free [Font Awesome](https://fontawesome.com/icons?d=gallery) libraries:
   * @fortawesome/free-regular-svg-icons
