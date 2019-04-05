@@ -18,6 +18,8 @@ Node has already downloaded all dependencies and devDependencies for you.  If yo
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_03_02.jpg)
 
 (the many other folders you see in node_modules are dependencies of dependencies)
+
+Note: it can be useful to look at packages in the node_modules folder, to make sure they are there and check their versions.  You should never edit or delete files in the node_modules folder.  If you want to change anything in your node_modules, you should use Yarn commands or the Vue CLI GUI to do it, since those programs are built to take care of node_modules correctly.
 <br>
 <br>
 <br>
