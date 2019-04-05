@@ -10,7 +10,11 @@ If you have split much of the information for the config out into other files, y
 
 ## Importing FontAwesome icons
 
-You can use any icons from [FontAwesome](https://fontawesome.com/icons?d=gallery).  To do so, start this section of main.js with the following line:
+You can automatically use any icons from 2 free [FontAwesome](https://fontawesome.com/icons?d=gallery) libraries:
+  * @fortawesome/free-regular-svg-icons
+  * @fortawesome/free-solid-svg-icons
+
+To do so, start this section of main.js with the following line:
 
     import { library } from '@fortawesome/fontawesome-svg-core';
 
