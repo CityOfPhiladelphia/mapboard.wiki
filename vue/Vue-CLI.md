@@ -2,7 +2,7 @@
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
 ### [Previous Step - Command line program for working with packages: Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/Yarn)
 
-Vue CLI lets you run a Graphical User Interface (GUI) in the browser which will:
+Vue CLI lets you run a Graphical User Interface (GUI) in your browser ([Chrome or Firefox only](https://github.com/CityOfPhiladelphia/mapboard/wiki/Chrome-or-Firefox)) which will:
 
 * keep track of projects for you
 * allow you to do all tasks involving importing packages and bundling with the GUI
