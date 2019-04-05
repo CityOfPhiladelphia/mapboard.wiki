@@ -20,4 +20,6 @@ To "use" mapboard to make a website, you will run something which will put it in
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/node_modules.JPG)
 
+Note: if something is a dependency of @philly/mapboard (like @philly/vue-comps, @phily/vue-mapping, and @philly/vue-datafetch) then you do not have to make them dependencies of your project, since they will automatically be downloaded to your node_modules when you make @philly/mapboard a dependency of your project.
+
 ### [Next Step - Command line program for working with packages: Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/Yarn)
