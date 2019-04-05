@@ -6,16 +6,18 @@ download here - https://nodejs.org/en/
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/node.png)
 
-Node is a little bit like Git - you have to install it, but you're not really going to actively use it.
+Node is a program you have to install, but you never open a GUI and see a program - it is more like a service that runs in the background.  You can use it from the command line, but mostly you need it so that your other installations ([Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/Yarn), [Vue CLI](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-CLI)) can use it.
 
-Having it installed will allow you use code "packages".  mapboard, for example, is a package.
-
-To "use" mapboard to make a website, you will set up your project in a way that there will
-automatically be a node_modules folder, and all of the code in mapboard will be downloaded to that folder automatically
-(inside of the folder "@philly").
-
-![](https://s3.amazonaws.com/mapboard-images/Installation/node_modules.JPG)
+Node sets up a system within your project that allows you to import and use code "modules" or "packages" that other people wrote.
 
 A good explanation of how all of this works is the Node Package Manager (NPM) [about section](https://docs.npmjs.com/about-npm/)
+
+Briefly: a code "module" or "package" is a project that is on the web and that you can automatically download and use easily.  Every package has a file within it called "package.json."  That file lists all of the dependencies (which are just other modules) of the module.  So if you make a module a dependency of your project, all of the dependencies of that module automatically become dependencies of your project.
+
+All of the dependencies (and dependencies of dependencies) of your project get stored in the folder "node_modules".
+
+To "use" mapboard to make a website, you will run something which will put it into your package.json as a dependency (there are 2 ways to do this), and all of the code in mapboard (and all of its dependencies) will be downloaded to your "node_modules" folder automatically.
+
+![](https://s3.amazonaws.com/mapboard-images/Installation/node_modules.JPG)
 
 ### [Next Step - Command line program for working with packages: Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/Yarn)
