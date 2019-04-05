@@ -3,6 +3,8 @@
 
 ### [Previous Step: Creating a Vue Configuration File](https://github.com/CityOfPhiladelphia/mapboard/wiki/Creating-A-Vue-Configuration-File)
 
+### .env.local
+
 If you work for the City of Philadelphia, you can add Cyclomedia and Pictometry widgets to your mapboard (or layerboard) app.
 
 These widgets require passwords for those services to be passed within your code.  You can't put the City of Philadelphia's passwords for these services directly into your code and push it up to Github however.
@@ -27,6 +29,8 @@ As long as they do start that way, the passwords will be available anywhere in y
     process.env.VUE_APP_CYCLOMEDIA_PASSWORD...
 
 Vue's instructions for this are here: https://cli.vuejs.org/guide/mode-and-env.html#environment-variables
+
+### Travis
 
 If you are using Travis to push the files to Amazon S3, it will only have access to files that are in Github.
 
