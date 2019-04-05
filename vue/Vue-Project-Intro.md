@@ -25,6 +25,7 @@ OPTIONAL:
 
 NOT OPTIONAL:
 
+* [Chrome or Firefox](https://github.com/CityOfPhiladelphia/mapboard/wiki/Chrome-or-Firefox)
 * [Versioning: Git](https://github.com/CityOfPhiladelphia/mapboard/wiki/Git)
 * [Graphical User Interface (GUI) for Git and Github: SourceTree](https://github.com/CityOfPhiladelphia/mapboard/wiki/SourceTree)
 * [Vue.js devtools plugin for chrome](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-DevTools)

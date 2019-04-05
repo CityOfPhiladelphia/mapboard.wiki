@@ -1,6 +1,6 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
-### [Previous Step - Rapid Environmental Editor](https://github.com/CityOfPhiladelphia/mapboard/wiki/Rapid-Environmental-Editor)
+### [Previous Step - Chrome or Firefox](https://github.com/CityOfPhiladelphia/mapboard/wiki/Chrome-or-Firefox)
 
 download here - https://git-scm.com/
 
