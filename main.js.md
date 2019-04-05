@@ -10,7 +10,7 @@ If you have split much of the information for the config out into other files, y
 
 ## Importing FontAwesome icons
 
-You can automatically use any icons from 2 free [FontAwesome](https://fontawesome.com/icons?d=gallery) libraries:
+You can automatically use any icons from two free [Font Awesome](https://fontawesome.com/icons?d=gallery) libraries:
   * @fortawesome/free-regular-svg-icons
   * @fortawesome/free-solid-svg-icons
 
@@ -27,6 +27,8 @@ Then you can import as many icons from Font Awesome that you want.  The packages
 Finally, you have to add the imported icons to the library as follows:
 
     library.add(faDotCircle, faHome, faBook);
+
+Instructions for using [Pro Icons are here](https://github.com/CityOfPhiladelphia/mapboard/wiki/Using-Free-and-Pro-Font-Awesome-Icons)
 
 ## Importing your other files
 
