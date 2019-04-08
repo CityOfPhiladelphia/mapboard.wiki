@@ -2,6 +2,13 @@
 
 If multiple people in your organization may want to use Mapboard to make mapping apps, they will probably want to use many of the same aspects of a map, or same datasets. Creating a base configuration file which multiple apps can link to removes the need to define basemaps, data sources, and other frequently-used options in every application.
 
+There is one in the City of Philadelphia's Github account that anyone can use: [mapboard-default-base-config](https://github.com/CityOfPhiladelphia/mapboard-default-base-config)
+
+You access it using [jsdelivr](https://www.jsdelivr.com/) and a Github commit:
+
+    var BASE_CONFIG_URL = 'https://cdn.jsdelivr.net/gh/cityofphiladelphia/mapboard-default-base-config@d3ad38f050cf55b4ab0dc2ff68e6f18025690246/config.js';
+
+
 Instead of containing a simple js object, a base configuration must contain an immediately-invoked function expression (IIFE) which contains a js object.  This allows us to pass values from the config to the baseconfig, as "opts."
 
 The top of your base configuration may start:
@@ -31,7 +38,7 @@ and the bottom may look like this:
       }
     })();
 
-Right now the only "opt" that Mapboard allows to be passed to the baseconfig is the gatekeeperKey, but others could be added.
+Right now the only "opt" that that is passed to the baseconfig is the gatekeeperKey, but others could be added.
 
 
 A base configuration file should include the following objects:
