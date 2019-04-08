@@ -4,7 +4,7 @@ If multiple people in your organization may want to use Mapboard to make mapping
 
 There is one in the City of Philadelphia's Github account that anyone can use: [mapboard-default-base-config](https://github.com/CityOfPhiladelphia/mapboard-default-base-config)
 
-You access it using [jsdelivr](https://www.jsdelivr.com/) and a Github commit:
+You access it using [jsDelivr](https://www.jsdelivr.com/) and a Github commit:
 
     var BASE_CONFIG_URL = 'https://cdn.jsdelivr.net/gh/cityofphiladelphia/mapboard-default-base-config@d3ad38f050cf55b4ab0dc2ff68e6f18025690246/config.js';
 
