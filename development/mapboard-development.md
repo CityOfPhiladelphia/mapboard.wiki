@@ -1,16 +1,24 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 
+This section is only appicable to people at the City of Philadelphia who have Github permission to edit the mapboard repo, or the phila-vue-comps, -mapping, and -datafetch repos.
+
 Development of mapboard is done using the [Git Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow).
 
 ### Developing Locally
-Development of a site that uses mapboard (such as [Atlas](https://github.com/CityOfPhiladelphia/atlas)) sometimes requires making changes to mapboard and its City of Philadelphia dependencies ([phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps), [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping), and [phila-vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch)).  While developing a mapboard site (like Atlas), you can link to those projects locally on your computer like this:
+Development of a site that uses mapboard (such as [Atlas](https://github.com/CityOfPhiladelphia/atlas)) sometimes requires making changes to mapboard and its City of Philadelphia dependencies ([@philly/vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps), [@philly/vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping), and [@philly/vue-datafetch](https://github.com/CityOfPhiladelphia/phila-vue-datafetch)).  While developing a mapboard site (like Atlas), you can link to those projects locally on your computer like this:
 
-    yarn link @cityofphiladelphia/mapboard
-    yarn link @cityofphiladelphia/phila-vue-comps
-    yarn link @cityofphiladelphia/phila-vue-mapping
-    yarn link @cityofphiladelphia/phila-vue-datafetch
+    yarn link @philly/mapboard
+    yarn link @philly/vue-comps
+    yarn link @philly/vue-mapping
+    yarn link @philly/vue-datafetch
 
-Linking projects locally allows changes you make to a different library, phila-vue-mapping for instance, to be run with the Atlas and mapboard projects on your computer in real time.
+If working on -comps, -mapping, or -datafetch, you also have to link from the mapboard project to them:
+
+    yarn link @philly/vue-comps
+    yarn link @philly/vue-mapping
+    yarn link @philly/vue-datafetch
+
+Linking projects locally allows changes you make to a different library, @philly/vue-mapping for instance, to be run with the Atlas and mapboard projects on your computer in real time.
 
 ## Pushing to a development site
 
