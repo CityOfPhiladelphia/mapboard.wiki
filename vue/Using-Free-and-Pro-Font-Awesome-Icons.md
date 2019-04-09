@@ -65,3 +65,5 @@ Then add this line to your travis.yml file:
 
     before_install:
     - printf "@fortawesome:registry=https://npm.fontawesome.com/\n//npm.fontawesome.com/:_authToken=${FA_AUTH_TOKEN}" >> ~/.npmrc
+
+### [Next Step: Get a Gatekeeper Key](https://github.com/CityOfPhiladelphia/mapboard/wiki/Get-a-Gatekeeper-Key)

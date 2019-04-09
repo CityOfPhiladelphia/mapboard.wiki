@@ -45,3 +45,4 @@ NOT OPTIONAL:
 * [Creating a Vue Configuration File](https://github.com/CityOfPhiladelphia/mapboard/wiki/Creating-A-Vue-Configuration-File)
 * [How to Handle Passwords in a Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/How-to-Handle-Passwords-in-a-Vue-Project)
 * [Using Free and Pro Font Awesome Icons](https://github.com/CityOfPhiladelphia/mapboard/wiki/Using-Free-and-Pro-Font-Awesome-Icons)
+* [Get a Gatekeeper Key](https://github.com/CityOfPhiladelphia/mapboard/wiki/Get-a-Gatekeeper-Key)
