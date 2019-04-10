@@ -35,7 +35,7 @@ If you are using Travis to push the files to Amazon S3, it will only have access
 
 Since .env.local can't be put into Github, this will break the process which gets the passwords into your code.
 
-The way to fix this is to also put passwords into Travis' Environmental Variables:
+The way to fix this is to also put passwords into Travis' Environmental Variables.  You have to use the same long names that start with "VUE_APP_...":
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/Passwords/Travis_Env_Variables_02.JPG)
 
