@@ -48,6 +48,10 @@ The following pages include details and links to further details in other librar
 
 ### [Map Panel](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Map-Panel)
 
+## Setting up AWS
+
+click [here](https://github.com/CityOfPhiladelphia/mapboard/wiki/AWS) to see info about AWS.
+
 ## Behind the Scenes
 
 mapboard uses components and functions from other packages created by the City of Philadelphia; these packages are all dependencies of the mapboard package, so they are automatically included in any project that uses mapboard.  They are:
