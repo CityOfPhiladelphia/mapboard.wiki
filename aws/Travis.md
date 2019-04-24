@@ -16,3 +16,7 @@ After you have signed in, https://travis-ci.org/account/repositories will list a
 If you click to it, it should take you to https://travis-ci.org/organizations/CityOfPhiladelphia/repositories
 
 ![](https://s3.amazonaws.com/mapboard-images/AWS/Travis/Travis_03.JPG)
+
+Find the repository that you want to push to S3 on commits, and click the switch to turn it on.  Then click the Settings button for the repo:
+
+![](https://s3.amazonaws.com/mapboard-images/AWS/Travis/Travis_04.JPG)
