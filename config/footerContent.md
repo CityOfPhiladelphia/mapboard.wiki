@@ -3,6 +3,12 @@
 
 ## footerContent configuration
 
+In order to make a site's footer able to call components such as Popovers, you can configure your footer in the site config.
+
+![](https://mapboard-images.s3.amazonaws.com/Framework/footerContent.JPG)
+
+Example:
+
     footerContent: {
       components: [
         {
