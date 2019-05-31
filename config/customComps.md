@@ -15,6 +15,8 @@ To add a Vue component of your own design to a Mapboard or Layerboard project, c
 
 Then in your config, import the .vue component, and include it in an object called "customComps" which you add as a parameter to include with the mapboard or layerboard function call.
 
+Mapboard and Layerboard will then recognize the component anywhere you use it.  So any file where you are including an array of components can also include the components in your own project.
+
 Example:
 
 main.js:
