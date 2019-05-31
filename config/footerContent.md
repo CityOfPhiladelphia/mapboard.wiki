@@ -1,5 +1,5 @@
-### [Back To Home](https://github.com/CityOfPhiladelphia/layerboard/wiki)
-### [Back to main.js page](https://github.com/CityOfPhiladelphia/layerboard/wiki/main.js)
+### [Back to Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
+### [Back to main.js page](https://github.com/CityOfPhiladelphia/mapboard/wiki/main.js)
 
 ## footerContent configuration
 
