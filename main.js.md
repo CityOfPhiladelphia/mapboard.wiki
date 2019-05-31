@@ -85,3 +85,5 @@ main.js contains all of the final configuration specific to the app that you are
 * [defaultAddress](https://github.com/CityOfPhiladelphia/mapboard/wiki/defaultAddress)
 * [defaultAddressTextPlaceholder](https://github.com/CityOfPhiladelphia/mapboard/wiki/defaultAddressTextPlaceholder)
 * [addressHeaderAdditionalInfo](https://github.com/CityOfPhiladelphia/mapboard/wiki/addressHeaderAdditionalInfo)
+* [footerContent](https://github.com/CityOfPhiladelphia/mapboard/wiki/footerContent)
+* [customComps](https://github.com/CityOfPhiladelphia/mapboard/wiki/customComps)
