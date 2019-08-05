@@ -18,6 +18,7 @@ Once you have installed Git, you will be able to write commands in ConEmu like:
 * 'git push'
 
 You can also install [Sourcetree](https://github.com/CityOfPhiladelphia/mapboard/wiki/SourceTree) or another Graphical User Interface (GUI) for Git and Github, which will allow you to run these commands more easily, without the command line.
+
 Even if you use a GUI for everything and never write "git..." in the command line, you still have to have the program Git installed for the GUI to work.
 
 ### [Next Step - Enabling Javascript Package System: Node](https://github.com/CityOfPhiladelphia/mapboard/wiki/Node)
