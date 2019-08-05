@@ -1,6 +1,6 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
-### [Previous Step - Graphical User Interface (GUI) for Git and Github: SourceTree](https://github.com/CityOfPhiladelphia/mapboard/wiki/SourceTree)
+### [Previous Step - Versioning: Git](https://github.com/CityOfPhiladelphia/mapboard/wiki/Git)
 
 download here - https://nodejs.org/en/
 

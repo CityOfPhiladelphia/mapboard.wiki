@@ -1,6 +1,6 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
-### [Previous Step - Versioning: Git](https://github.com/CityOfPhiladelphia/mapboard/wiki/Git)
+### [Previous Step - Vue.js Devtools browser plugin](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Devtools)
 
 download here - https://www.sourcetreeapp.com/
 
