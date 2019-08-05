@@ -21,4 +21,4 @@ You should also install a [Graphical User Interface (GUI) for Git and Github](ht
 which will allow you to run these commands more easily, without the command line.
 Even if you use a GUI for everything and never write "git..." in the command line, you still have to have the program Git installed for the GUI to work.
 
-### [Next Step - Graphical User Interface (GUI) for Git and Github: SourceTree](https://github.com/CityOfPhiladelphia/mapboard/wiki/SourceTree)
+### [Next Step - Enabling Javascript Package System: Node](https://github.com/CityOfPhiladelphia/mapboard/wiki/Node)

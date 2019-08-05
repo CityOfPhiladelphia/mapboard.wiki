@@ -10,4 +10,4 @@ This will let you use your browser to look behind the scenes of your site, mainl
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/VueTools.JPG)
 
-### [Next Step - Chrome or Firefox](https://github.com/CityOfPhiladelphia/mapboard/wiki/Chrome-or-Firefox)
+### [Next Step - Graphical User Interface (GUI) for Git and Github: SourceTree](https://github.com/CityOfPhiladelphia/mapboard/wiki/SourceTree)
