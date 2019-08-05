@@ -2,7 +2,7 @@
 
 ## main.js configures what your mapboard app contains
 
-This is the main file of your app.  You are going to call "mapboard" in one of two ways (addressed below) in this file, and pass it a lot of information about what you want you app to contain.
+This is the main file of your app.  You are going to call "mapboard" in this file, and pass it a lot of information about what you want you app to contain.
 
 At the top of the file, before you call "mapboard", you can put any other javascript you need to make things work - import statements, functions, variables...
 
@@ -39,21 +39,13 @@ In a bundled Vue project, you can split all of the code that mapboard needs into
 
 ## Calling mapboard
 
-In a Vue Project's main.js (preferred), call mapboard as follows:
+In a Vue Project's main.js, call mapboard as follows:
 
-mapboard({
-
-  });
-
-
-In a nonbundled project main.js, call mapboard with the following text:
-
-    mapboard.default({
+    mapboard({
 
     });
 
-
-In either case, in the gap, you have to add parameters for each of the required options below (and you *can* add them for the non-required options too).
+In the gap, you add parameters for each of the required options below (and you *can* add them for the non-required options too).
 
 ## Configuration
 
