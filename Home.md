@@ -24,17 +24,9 @@ A developer can set up a mapboard app with a map layer, and legend for that laye
 
 Alternatively, you can add a spatial data as a dataSource.  If you do so, every piece of data will be stored in the app's state.  Since the mapboard framework is about data related to individual addresses, and adding citywide data (not related to the geocoded address) as a dataSource could add thousands of data points to the state (which would bog the app down), there is no way to do so.  You CAN add 'nearby' points, lines, or polygons (measured in feet) as a dataSource, using dataSources with type 'http-get-nearby' or 'esri-nearby'.  In these cases, all features found will show on the map and be usable as data in the topics panel.
 
-## Tutorials for Getting Set Up
+## Tutorial for Getting Set Up
 
-There are 2 main project designs for using mapboard:
-
-### [a Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro) - recommended
-
-Use this if you want to use a modern structure and bundling process
-
-### [a non-bundled project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Getting-started-with-a-non-bundled-project) - not recommended
-
-Use this if you want to use mapboard with a simple set of .html, .js, and .css files
+### [Set up a Vue Project](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
 
 ## Reference Guide for Building an App
 
