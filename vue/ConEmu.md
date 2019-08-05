@@ -10,4 +10,4 @@ this is OPTIONAL because you can use the simple Windows cmd.exe, but ConEmu is m
 * you can copy from it and paste into it
 * you can open multiple consoles in the single window
 
-### [Next Step - Text Editor: Atom](https://github.com/CityOfPhiladelphia/mapboard/wiki/Atom)
+### [Next Step - Text Editor: Atom or VSCode](https://github.com/CityOfPhiladelphia/mapboard/wiki/Atom-Or-VSCode)

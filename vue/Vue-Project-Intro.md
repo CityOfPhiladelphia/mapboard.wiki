@@ -20,7 +20,7 @@ Use the following links to download and install the following free software:
 OPTIONAL:
 
 * [Command line tool: ConEmu](https://github.com/CityOfPhiladelphia/mapboard/wiki/ConEmu)
-* [Text Editor: Atom](https://github.com/CityOfPhiladelphia/mapboard/wiki/Atom)
+* [Text Editor: Atom or VSCode](https://github.com/CityOfPhiladelphia/mapboard/wiki/Atom-Or-VSCode)
 * [Rapid Environmental Editor](https://github.com/CityOfPhiladelphia/mapboard/wiki/Rapid-Environmental-Editor)
 * [Vue.js Devtools browser plugin](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Devtools)
 

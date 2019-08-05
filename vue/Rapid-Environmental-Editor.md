@@ -1,6 +1,6 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
-### [Previous Step - Text Editor: Atom](https://github.com/CityOfPhiladelphia/mapboard/wiki/Atom)
+### [Previous Step - Text Editor: Atom or VSCode](https://github.com/CityOfPhiladelphia/mapboard/wiki/Atom-Or-VSCode)
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/RapidEnvironmentalEditor.JPG)
 

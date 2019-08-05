@@ -10,7 +10,7 @@ You will also see it in your file folders:
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_03.JPG)
 
-If you downloaded [Atom](https://github.com/CityOfPhiladelphia/mapboard/wiki/Atom) open it:
+If you downloaded [Atom or VSCode](https://github.com/CityOfPhiladelphia/mapboard/wiki/Atom-Or-VSCode) open whichever one you use:
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/Default/Vue-Project-Default_04.JPG)
 
