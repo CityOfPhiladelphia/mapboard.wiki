@@ -6,7 +6,7 @@ download here - https://nodejs.org/en/
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/node.png)
 
-Node is a program you have to install, but you never open a GUI and see a program - it is more like a service that runs in the background.  You can use it from the command line, but mostly you need it so that your other installations ([Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/Yarn), [Vue CLI](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-CLI)) can use it.
+Node is a program you have to install, but you never open a GUI and see a program - it is more like a service that runs in the background.  You can use it from the command line, but mostly you need it so that your other installations ([npm or Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/npm-or-Yarn), [Vue CLI](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-CLI)) can use it.
 
 Node sets up a system within your project that allows you to import and use code "modules" or "packages" that other people wrote.
 
@@ -22,4 +22,4 @@ To "use" mapboard to make a website, you will run something which will put it in
 
 Note: if something is a dependency of @philly/mapboard (like @philly/vue-comps, @philly/vue-mapping, and @philly/vue-datafetch) then you do not have to make them dependencies of your project, since they will automatically be downloaded to your node_modules when you make @philly/mapboard a dependency of your project.
 
-### [Next Step - Command line program for working with packages: Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/Yarn)
+### [Next Step - Command line program for working with packages: npm or Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/npm-or-Yarn)

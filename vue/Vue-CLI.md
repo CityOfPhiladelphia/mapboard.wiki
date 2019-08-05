@@ -1,6 +1,6 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
-### [Previous Step - Command line program for working with packages: Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/Yarn)
+### [Previous Step - Command line program for working with packages: npm or Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/npm-or-Yarn)
 
 Vue CLI lets you run a Graphical User Interface (GUI) in your browser ([Chrome or Firefox only](https://github.com/CityOfPhiladelphia/mapboard/wiki/Chrome-or-Firefox)) which will:
 

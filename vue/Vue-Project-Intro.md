@@ -30,7 +30,7 @@ NOT OPTIONAL:
 * [Chrome or Firefox](https://github.com/CityOfPhiladelphia/mapboard/wiki/Chrome-or-Firefox)
 * [Versioning: Git](https://github.com/CityOfPhiladelphia/mapboard/wiki/Git)
 * [Enabling Javascript Package System: Node](https://github.com/CityOfPhiladelphia/mapboard/wiki/Node)
-* [Command line program for working with packages: Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/Yarn)
+* [Command line program for working with packages: npm or Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/npm-or-Yarn)
 * [Browser Based program for developing sites: Vue CLI](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-CLI)
 
 ### 3. Setting up a Project
