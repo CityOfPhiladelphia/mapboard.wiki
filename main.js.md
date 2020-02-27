@@ -80,3 +80,4 @@ main.js contains all of the final configuration specific to the app that you are
 * [footerContent](https://github.com/CityOfPhiladelphia/mapboard/wiki/footerContent)
 * [customComps](https://github.com/CityOfPhiladelphia/mapboard/wiki/customComps)
 * [initialPopover](https://github.com/CityOfPhiladelphia/mapboard/wiki/initialPopover)
+* [healthChecks](https://github.com/CityOfPhiladelphia/mapboard/wiki/healthChecks)
