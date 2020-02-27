@@ -8,7 +8,7 @@ Used to set up conditions for an app to show a maintenance page.
     healthChecks: [
       {
         type: 'maintenanceHours',
-        maintenanceHours: [
+        condition: [
           {
             'day': 7,
             'startTime': '11:00',
@@ -23,6 +23,6 @@ Used to set up conditions for an app to show a maintenance page.
       },
       {
         type: 'maintenanceAPI',
-        endpoint: 'https://real-estate-tax-monitors.s3.amazonaws.com/status_down.json',
+        condition: 'https://real-estate-tax-monitors.s3.amazonaws.com/status_down.json',
       },
     ],
