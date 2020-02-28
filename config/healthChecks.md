@@ -22,7 +22,7 @@ The condition parameter takes an array, and each array item must be an object wi
 |startTime|a time (in military time), which will be interpreted by the app to be in East Coast Timezone|
 |endTime|a time (in military time), which will be interpreted by the app to be in East Coast Timezone|
 
-![](https://mapboard-images.s3.amazonaws.com/Framework/Health_check_hours.JPG)
+![](https://mapboard-images.s3.amazonaws.com/Framework/Health_check_type_hours.JPG)
 
 ### maintenanceAPI
 
@@ -30,7 +30,7 @@ A maintenanceAPI healthCheck will use an axios call to check an API status, to d
 
 The condition parameter takes a string, which should be the url to hit.
 
-![](https://mapboard-images.s3.amazonaws.com/Framework/Health_check_api.JPG)
+![](https://mapboard-images.s3.amazonaws.com/Framework/Health_check_type_api.JPG)
 
 ### Example
 
