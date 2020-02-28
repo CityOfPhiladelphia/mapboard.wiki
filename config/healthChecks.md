@@ -3,7 +3,7 @@
 
 ## healthChecks Configuration
 
-Used to set up conditions for an app to show a maintenance page or multiple maintenance pages.
+Used to set up conditions for an app to show a [customComp]((https://github.com/CityOfPhiladelphia/mapboard/wiki/customComps) maintenance page or multiple maintenance pages.
 
 |param|definition|
 |---|---|
