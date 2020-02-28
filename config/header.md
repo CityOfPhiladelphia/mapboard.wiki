@@ -27,3 +27,5 @@ Another advantage of doing so, is that you can add a [customComp](https://github
       enabled: true,
       text: 'Real Estate Tax Balance Search',
     },
+
+See [alert](https://github.com/CityOfPhiladelphia/mapboard/wiki/alerts) for an example with an alert.
