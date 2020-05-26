@@ -11,11 +11,11 @@ Or the contents that you want to put in a [Popover](https://github.com/CityOfPhi
 
 ![](https://mapboard-images.s3.amazonaws.com/TopicPanel/Popover.JPG)
 
-To add a Vue component of your own design to a Mapboard or Layerboard project, create a .vue file in your own src files.
+To add a Vue component of your own design to a Mapboard, Pinboard, or Layerboard project, create a .vue file in your own src files.
 
 Then in your config, import the .vue component, and include it in an object called "customComps" which you add as a parameter to include with the mapboard or layerboard function call.
 
-Mapboard and Layerboard will then recognize the component anywhere you use it.  So any file where you are including an array of components can also include the components in your own project.
+Mapboard, Pinboard, and Layerboard will then recognize the component anywhere you use it.  So any file where you are including an array of components can also include the components in your own project.
 
 Example:
 
