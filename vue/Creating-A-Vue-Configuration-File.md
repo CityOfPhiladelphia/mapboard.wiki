@@ -31,7 +31,7 @@ Copy the following text and add it to your file within the "{}":
       '@philly/vue-datafetch',
     ]
 
-![](https://s3.amazonaws.com/mapboard-images/VueProject/VueConfig/Vue_Config_05.JPG)
+![](https://s3.amazonaws.com/mapboard-images/VueProject/VueConfig/Vue_Config_06.JPG)
 
 #### Why do you have to do this?
 
