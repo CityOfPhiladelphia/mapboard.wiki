@@ -25,10 +25,11 @@ By hitting save, even when you have no changes to save, the Vue CLI will create 
 Copy the following text and add it to your file within the "{}":
 
     transpileDependencies: [
-      '@philly/mapboard',
-      '@philly/vue-comps',
-      '@philly/vue-mapping',
-      '@philly/vue-datafetch',
+      '@phila/mapboard',
+      '@phila/vue-comps',
+      '@phila/vue-mapping',
+      '@phila/vue-datafetch',
+      'arcgis-to-geojson-utils',
     ]
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/VueConfig/Vue_Config_06.JPG)

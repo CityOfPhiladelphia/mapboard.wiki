@@ -4,13 +4,13 @@
 
 ## Free Icons
 
-Some @philly/vue-comps and @philly/vue-mapping components are build to include a Font Awesome icon.
+Some @phila/vue-comps and @phila/vue-mapping components are build to include a Font Awesome icon.
 
 For instance, the [Topic](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic) component takes an icon prop to show on the left of the Topic heading box:
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/FontAwesome/topicIcons.JPG)
 
-Also, the [VectorMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/VectorMarker) component of @philly/vue-mapping can take an icon prop, and it will put that icon on the map:
+Also, the [VectorMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/VectorMarker) component of @phila/vue-mapping can take an icon prop, and it will put that icon on the map:
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/FontAwesome/vectorMarker.JPG)
 

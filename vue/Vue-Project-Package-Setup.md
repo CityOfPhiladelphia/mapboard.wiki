@@ -31,18 +31,18 @@ When you look at the GUI, when you click on the "Dependencies" tab on the left y
 <br>
 <br>
 
-You now have to add "@philly/mapboard" (or, if you working on a project using layerboard, you have to add "@philly/layerboard") as a dependency too.  Just like Vue is a package you get from the web (and which was made by the Vue team), "@philly/mapboard" is a package you get from the web.  It is made by people at the City of Philadelphia instead of a private company or non-profit, but you get it into your project and use this code the same way.
+You now have to add "@phila/mapboard" (or, if you working on a project using layerboard, you have to add "@phila/layerboard") as a dependency too.  Just like Vue is a package you get from the web (and which was made by the Vue team), "@phila/mapboard" is a package you get from the web.  It is made by people at the City of Philadelphia instead of a private company or non-profit, but you get it into your project and use this code the same way.
 
 You can do that in either of 2 ways:
 
-* in ConEmu, write "yarn add @philly/mapboard" (or @philly/layerboard)
+* in ConEmu, write "yarn add @phila/mapboard" (or @phila/layerboard)
 
 OR
 
 * click the "+ Install dependency" button in the top right of the screenshot above
 
 If you use the "+ Install dependency" button, you will get a menu where you can find a dependency.  If you start
-typing "@philly/mapboard", it will filter the options to show you mapboard:
+typing "@phila/mapboard", it will filter the options to show you mapboard:
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_04_02.JPG)
 <br>
@@ -51,14 +51,14 @@ typing "@philly/mapboard", it will filter the options to show you mapboard:
 
 If you are using layerboard instead of mapboard, all of this should work for layerboard too.
 
-Whichever way you do it, after it has installed, you will see the @philly/mapboard package in both
-the dependencies list of the Vue CLI GUI and your package.json, and you will see mapboard in the folder node_modules/@philly:
+Whichever way you do it, after it has installed, you will see the @phila/mapboard package in both
+the dependencies list of the Vue CLI GUI and your package.json, and you will see mapboard in the folder node_modules/@phila:
 
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_06_02.JPG)
 <br>
 <br>
 ![](https://s3.amazonaws.com/mapboard-images/VueProject/ProjectSetup/Vue-Project-Setup_08_02.JPG)
 
-Note that in your node_modules/@philly folder, you also see vue-comps, vue-mapping, and vue-datafetch.  Even though you did not make them dependencies of your project, they have been downloaded for you because they are dependencies of mapboard (or layerboard).
+Note that in your node_modules/@phila folder, you also see vue-comps, vue-mapping, and vue-datafetch.  Even though you did not make them dependencies of your project, they have been downloaded for you because they are dependencies of mapboard (or layerboard).
 
 ### [Next Step: Vue Project Folder Setup](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Folder-Setup)

@@ -1,4 +1,4 @@
-### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
+phila### [Back To Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 ### [Back To Vue Project Intro](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
 ### [Previous Step - Versioning: Git](https://github.com/CityOfPhiladelphia/mapboard/wiki/Git)
 
@@ -20,6 +20,6 @@ To "use" mapboard to make a website, you will run something which will put it in
 
 ![](https://s3.amazonaws.com/mapboard-images/Installation/node_modules.JPG)
 
-Note: if something is a dependency of @philly/mapboard (like @philly/vue-comps, @philly/vue-mapping, and @philly/vue-datafetch) then you do not have to make them dependencies of your project, since they will automatically be downloaded to your node_modules when you make @philly/mapboard a dependency of your project.
+Note: if something is a dependency of @phila/mapboard (like @phila/vue-comps, @phila/vue-mapping, and @phila/vue-datafetch) then you do not have to make them dependencies of your project, since they will automatically be downloaded to your node_modules when you make @phila/mapboard a dependency of your project.
 
 ### [Next Step - Command line program for working with packages: npm or Yarn](https://github.com/CityOfPhiladelphia/mapboard/wiki/npm-or-Yarn)

@@ -18,7 +18,7 @@ You can also delete everything in the file main.js - don't delete the file becau
 
 Our main.js just has to import one of those libraries and call the function it exports:
 
-    import mapboard from '@philly/mapboard/src/main.js';
+    import mapboard from '@phila/mapboard/src/main.js';
 
     mapboard({ ...
 
@@ -26,7 +26,7 @@ Our main.js just has to import one of those libraries and call the function it e
 
 OR
 
-    import layerboard from '@philly/layerboard/src/main.js';
+    import layerboard from '@phila/layerboard/src/main.js';
 
     layerboard({ ...
 
