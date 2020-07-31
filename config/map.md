@@ -6,9 +6,11 @@
 Used to append more options to the map object which should primarily be held in a base config, but which are highly specific to the current app.
 
     map: {
+      type: 'mapbox',
       defaultBasemap: 'pwd',
       defaultIdentifyFeature: 'address-marker',
       imagery: {
         enabled: true
       },
+      initialImagery: 'imagery2019',
     },
