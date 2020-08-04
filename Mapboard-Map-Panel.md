@@ -8,6 +8,8 @@ Mapboard can now use a [mapbox-gl](https://docs.mapbox.com/mapbox-gl-js/api/) ma
 
 ![](https://mapboard-images.s3.amazonaws.com/MapPanel/MapboxMapPanel_01.JPG)
 
+This is set by setting the [map.type](https://github.com/CityOfPhiladelphia/mapboard/wiki/map) to "mapbox" your main config.
+
 Originally mapboard only used [leaflet](https://leafletjs.com/) maps.  We do not recommend using the leaflet option any more.
 
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/MapPanel_02.JPG)
