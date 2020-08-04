@@ -4,6 +4,12 @@
 
 The map panel shows a map, with options to add Cyclomedia and Pictometry widgets.
 
+Mapboard can now use a [mapbox-gl](https://docs.mapbox.com/mapbox-gl-js/api/) map, which is recommended.
+
+![](https://mapboard-images.s3.amazonaws.com/MapPanel/MapboxMapPanel_01.JPG)
+
+Originally mapboard only used [leaflet](https://leafletjs.com/) maps.  We do not recommend using the leaflet option any more.
+
 ![](https://s3.amazonaws.com/mapboard-images/MapPanel/MapPanel_02.JPG)
 
 #### Map Components
