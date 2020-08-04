@@ -15,23 +15,9 @@ Originally mapboard only used [leaflet](https://leafletjs.com/) maps.  We do not
 #### Map Components
 Components used in the Map Panel are included from the Github repo [phila-vue-mapping](https://github.com/CityOfPhiladelphia/phila-vue-mapping).
 
-Leaflet:
+detail about anything offered by phila-vue-mapping can be seen in that [wiki](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki)
 
-* [Map_](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Map_)
-* [CircleMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CircleMarker)
-* [ControlCorner](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ControlCorner)
-* [Geojson](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Geojson)
-* [PopUp](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PopUp)
-
-
-Esri-Leaflet:
-
-* [EsriDynamicMapLayer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/EsriDynamicMapLayer)
-* [EsriTiledMapLayer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/EsriTiledMapLayer)
-* [EsriWebMap](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/EsriWebMap)
-
-
-Components:
+<!-- Components:
 
 * [AddressInput](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/AddressInput)
 * [AddressCandidateList](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/AddressCandidateList)
@@ -61,3 +47,18 @@ Pictometry:
 * [Layer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryLayer)
 * [PngMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryPngMarker)
 * [ViewCone](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PictometryViewCone)
+
+Leaflet:
+
+* [Map_](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Map_)
+* [CircleMarker](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/CircleMarker)
+* [ControlCorner](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ControlCorner)
+* [Geojson](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/Geojson)
+* [PopUp](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/PopUp)
+
+
+Esri-Leaflet:
+
+* [EsriDynamicMapLayer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/EsriDynamicMapLayer)
+* [EsriTiledMapLayer](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/EsriTiledMapLayer)
+* [EsriWebMap](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/EsriWebMap) -->
