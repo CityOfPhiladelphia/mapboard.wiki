@@ -44,11 +44,12 @@ Right now the only "opt" that that is passed to the baseconfig is the gatekeeper
 A base configuration file should include the following objects:
 
 * [Geocoder](Geocoder)
-* [Basemaps](https://github.com/CityOfPhiladelphia/mapboard/wiki/Basemaps)
+* [Mapbox Sources and Layers](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapbox-Sources-and-Layers)
+* [Leaflet Basemaps](https://github.com/CityOfPhiladelphia/mapboard/wiki/Leaflet-Basemaps)
 * [Imagery Types](https://github.com/CityOfPhiladelphia/mapboard/wiki/Imagery-Types)
-* [TiledLayers](https://github.com/CityOfPhiladelphia/mapboard/wiki/Tiled-Layers)
-* [Dynamic Map Layers](https://github.com/CityOfPhiladelphia/mapboard/wiki/Dynamic-Map-Layers)
-* [Feature Layers](https://github.com/CityOfPhiladelphia/mapboard/wiki/Feature-Layers)
+* [Leaflet Tiled Layers](https://github.com/CityOfPhiladelphia/mapboard/wiki/Leaflet-Tiled-Layers)
+* [Leaflet Dynamic Map Layers](https://github.com/CityOfPhiladelphia/mapboard/wiki/Leaflet-Dynamic-Map-Layers)
+* [Leaflet Feature Layers](https://github.com/CityOfPhiladelphia/mapboard/wiki/Leaflet-Feature-Layers)
 * [Tools](https://github.com/CityOfPhiladelphia/mapboard/wiki/Tools)
 * Cyclomedia
 * Pictometry

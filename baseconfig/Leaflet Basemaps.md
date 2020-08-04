@@ -1,9 +1,9 @@
 ### [Back to Home](https://github.com/CityOfPhiladelphia/mapboard/wiki)
 ### [Back to Base Configuration page](https://github.com/CityOfPhiladelphia/mapboard/wiki/Base-Configuration)
 
-### Basemaps
+### Leaflet Basemaps
 
-Your basemaps object includes objects for each map that you want to include.
+If you are using a leaflet basemap, you need a basemaps object includes objects for each map that you want to include.
 
 Basemaps must be ArcGIS MapServers, hosted in ArcGIS Online (AGO) or a local instance of ArcGIS Server.
 
